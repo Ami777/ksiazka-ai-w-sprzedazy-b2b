@@ -1,4 +1,3 @@
-import {CONFIG} from "../../../src/config/config";
 import {conf} from "../../../src/utils/conf";
 
 export const updateChapterUsingTranscriptPrompt = (

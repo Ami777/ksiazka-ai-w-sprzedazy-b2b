@@ -27,7 +27,7 @@ const App = observer(() => {
         document.title = `(${CONFIG.lang} - ${appStore.realMedia}) ${conf().bookInfo.title} - ${conf().isbn[appStore.realMedia]}`;
     }, [appStore.realMedia]);
 
-    if (sections.length === 0 || !spine || !backCover) {
+    if (sections.length === 0) {
         return <p>Loading book in language {CONFIG.lang}...</p>;
     }
 
@@ -36,7 +36,7 @@ const App = observer(() => {
             <Tools/>
 
             {
-                appStore.mode === 'cover'
+                appStore.mode === 'cover' && spine && backCover
                     ? <CoverGenerator frontCover={sections[0]} spine={spine} backCover={backCover}/>
                     : sections.map((section) => {
                         const Component = section.content as ElementType;

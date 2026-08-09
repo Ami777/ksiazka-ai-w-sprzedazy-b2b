@@ -4,7 +4,6 @@ import {readFileSync} from "fs";
 import {aiObjReq} from "./utils/ai-req";
 import {fullSummarizePrompt} from "./full-summarize/prompts/full-summarize.prompt";
 import {z} from "zod";
-import { join } from "node:path";
 
 run()
     .then(() => {

@@ -28,3 +28,8 @@ dist-ssr
 
 transcript.wav
 instructions.txt
+
+# Generated QA and extraction intermediates
+/tmp/
+/research/source-extracts/
+/output/pdf/tmp-*.pdf

@@ -18,8 +18,8 @@ const filesPerLang = {
 export async function loadSections(lang: string): Promise<{
     sections: Section[];
     texts: Record<string, string>;
-    spine: Section;
-    backCover: Section;
+    spine?: Section;
+    backCover?: Section;
 }> {
     const modules = (filesPerLang as unknown as Record<string, Record<string, () => Promise<{
         default: ReactNode
@@ -65,7 +65,7 @@ export async function loadSections(lang: string): Promise<{
     return {
         sections: entries.filter(e => e !== null).sort((a, b) => a.index - b.index) as Section[],
         texts,
-        spine: spine!,
-        backCover: backCover!,
+        spine: spine ?? undefined,
+        backCover: backCover ?? undefined,
     };
 }

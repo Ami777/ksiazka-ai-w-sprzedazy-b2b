@@ -29,5 +29,18 @@
       ]
     }
   },
-  "include": ["src"]
+  "include": ["src"],
+  "exclude": [
+    "src/content/examples",
+    "src/components/book-layout.tsx",
+    "src/components/checklist-page.tsx",
+    "src/components/content-page-with-sidebar.tsx",
+    "src/components/content-page.tsx",
+    "src/components/decision-tree-page.tsx",
+    "src/components/numbered-list-page.tsx",
+    "src/components/profile-page.tsx",
+    "src/components/prompt-page.tsx",
+    "src/components/table-page.tsx",
+    "src/components/tweet-page.tsx"
+  ]
 }

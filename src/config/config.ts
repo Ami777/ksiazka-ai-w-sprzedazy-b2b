@@ -4,13 +4,13 @@ export const CONFIG = {
     byLang: {
         'pl-PL': {
             bookInfo: {
-                title: 'Sztuka Inteligentnej Sprzedaży - praktyczny przewodnik po AI',
-                description: 'Przewodnik odpowiada na najważniejsze pytania dotyczące wykorzystania sztucznej inteligencji w sprzedaży. Ta książka jest przeznaczona dla wszystkich osób, które profesjonalnie zajmują się handlem i sprzedażą. Szczególnie polecana jest dyrektorom handlowym, ale również każdemu, kto chce wykorzystać AI w swoich procesach. Książka została napisana przez kilka osób, z których każda wnosi praktyczne spojrzenie, wiedzę i konkretne wskazówki do wdrożeń.',
+                title: 'AI w sprzedaży B2B',
+                description: 'Praktyczna publikacja o projektowaniu, mierzeniu i bezpiecznym wdrażaniu AI w sprzedaży B2B.',
                 infoForAi: 'Zawsze używaj komponentu AiPrompt, aby pokazać przykładowy prompt.',
             },
             isbn: {
-                print: '000-000-00000-0-1',
-                ebook: '000-000-00000-0-2',
+                print: '000-000-000',
+                ebook: '000-000-000',
             },
             additionalGuidelinesForEditor:
                 `- Wszystkie zdania powinny kończyć się kropką, nawet te w krótkich wypunktowaniach
