@@ -1,0 +1,18 @@
+{
+  "updatedAt": "2025-03-31T21:11:19.100Z",
+  "hash": "f3836a88",
+  "data": {
+    "overallTopic": "Rozdział poświęcony jest monitorowaniu i analityce aplikacji po jej uruchomieniu, aby zapewnić jej sprawne działanie i zrozumieć zachowania użytkowników.",
+    "valueProposition": "Dowiesz się, jak monitorować swoją aplikację, aby na bieżąco śledzić jej stan, reagować na problemy i optymalizować jej działanie. Poznasz narzędzia do analityki, monitoringu i logowania błędów, co pozwoli Ci utrzymać aplikację w dobrej kondycji i zapewnić zadowolenie użytkowników.",
+    "contentOverview": "Rozdział omawia znaczenie monitorowania aplikacji po jej uruchomieniu, przedstawiając narzędzia do śledzenia stanu aplikacji, zachowań użytkowników i błędów. Porównuje popularne narzędzia takie jak Google Analytics, Grafana, PostHog, Sentry, DataDog i New Relic, sugerując rozpoczęcie od \"Świętej Trójcy\" monitoringu: analityki produktowej, zużycia zasobów i logowania błędów. Szczegółowo opisuje PostHog, Grafanę i Sentry, prezentując ich funkcje, korzyści i zastosowania, a także instrukcję naprawy błędów z Sentry za pomocą AI. Na koniec rozdział zawiera checklistę monitoringu.",
+    "keyPoints": [
+      "Monitoring aplikacji jest kluczowy do zrozumienia zachowań użytkowników i reagowania na problemy.",
+      "Istnieje wiele narzędzi do monitorowania, każde z unikalnymi funkcjami.",
+      "PostHog to kompleksowa platforma analityczna typu open source.",
+      "Grafana jest standardem w monitoringu, wspierającym wizualizację danych z różnych źródeł.",
+      "Sentry służy do monitorowania błędów i wydajności aplikacji, umożliwiając szybkie ich wykrywanie i naprawianie.",
+      "Błędy wykryte przez Sentry można próbować naprawić za pomocą asystenta AI.",
+      "Ważne jest zintegrowanie analityki biznesowej, logowanie zdarzeń biznesowych, monitorowanie stanu aplikacji i infrastruktury oraz logowanie błędów."
+    ]
+  }
+}

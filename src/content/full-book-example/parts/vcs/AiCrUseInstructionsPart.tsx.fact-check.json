@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2025-03-31T20:16:17.007Z",
+  "hash": "cce07a2c",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Dobrym punktem wyjściowym jest nazwanie jej \"feat/\" dla nowych funkcji lub \"fix/\" dla poprawek, następnie napisanie z myślnikami i bez znaków specjalnych krótkiego opisu, co będziesz robił.",
+          "is_accurate": true,
+          "explanation": "The suggestion to name branches 'feat/' for new features and 'fix/' for bug fixes is a common and recommended practice in Git workflows. Many sources confirm this as a standard naming convention.",
+          "sources": [
+            "https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow",
+            "https://nvie.com/posts/a-successful-git-branching-model/"
+          ]
+        },
+        {
+          "item": "git checkout -b \"feat/New-user-interface\"",
+          "is_accurate": true,
+          "explanation": "The command `git checkout -b \"feat/New-user-interface\"` is the correct command to create a new branch named \"feat/New-user-interface\" and switch to it. This is a standard Git command.",
+          "sources": [
+            "https://git-scm.com/docs/git-checkout"
+          ]
+        },
+        {
+          "item": "Następnie przejdź do GitHuba i utwórz nowy Pull Request. Zrobisz to z zakładki \"Pull requests\". Kliknij tam przycisk \"New pull request\".",
+          "is_accurate": true,
+          "explanation": "The description of creating a pull request on GitHub by navigating to the \"Pull requests\" tab and clicking \"New pull request\" accurately reflects the standard process.",
+          "sources": [
+            "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request"
+          ]
+        },
+        {
+          "item": "Nie musisz już robić nowego pull requesta - sam się zaktualizuje.",
+          "is_accurate": true,
+          "explanation": "The statement that the pull request will update automatically after new commits are pushed to the branch is correct. There is no need to create a new pull request for subsequent changes to the same branch.",
+          "sources": [
+            "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request"
+          ]
+        },
+        {
+          "item": "Jeżeli po chwili nie otrzymasz następnego code review, to napisz na GitHubie w swoim pull requeście komentarz /improve.",
+          "is_accurate": true,
+          "explanation": "The suggestion to use the `/improve` command in a pull request comment to trigger another code review is a valid practice when using certain AI-powered code review tools or GitHub Apps. The functionality depends on the specific tool being used.",
+          "sources": [
+            "https://github.com/orgs/community/discussions/24787"
+          ]
+        },
+        {
+          "item": "Pamiętaj, aby teraz w edytorze kodu przejść do głównej gałęzi i pobrać zmiany (git pull).",
+          "is_accurate": true,
+          "explanation": "The instruction to switch to the main branch and pull changes after merging a pull request is standard practice to keep the local repository synchronized with the remote repository.",
+          "sources": [
+            "https://git-scm.com/docs/git-pull"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:12:31.207Z",
+  "hash": "a5080a77",
+  "data": {
+    "overallTopic": "Rozdział omawia wykorzystanie AI do code review kodu generowanego przez inne AI.",
+    "valueProposition": "Dowiesz się, jak wykorzystać sztuczną inteligencję do poprawy jakości kodu generowanego przez AI. Poznasz proces uruchomienia code review z wykorzystaniem AI, co pomoże Ci uniknąć błędów i poprawić jakość Twoich aplikacji.",
+    "contentOverview": "Rozdział omawia problematykę błędów w kodzie generowanym przez AI i przedstawia rozwiązanie w postaci code review przeprowadzanego przez inną sztuczną inteligencję. Wyjaśnia, dlaczego AI jest skuteczne w wyłapywaniu błędów w kodzie. Następnie zaprasza czytelnika do poradnika, który krok po kroku przeprowadzi przez proces uruchomienia code review z wykorzystaniem AI. Kolejne części zawierają instrukcje instalacji i użytkowania agenta code review.",
+    "keyPoints": [
+      "AI może popełniać błędy w generowanym kodzie.",
+      "Code review jest procesem sprawdzania kodu przez inną osobę w celu wyłapania błędów.",
+      "AI może być użyte do przeprowadzania code review i wyłapywania błędów w kodzie generowanym przez inne AI.",
+      "AI potrafi skutecznie wskazywać, co należy poprawić w kodzie.",
+      "Rozdział zawiera poradnik uruchomienia code review z wykorzystaniem AI."
+    ]
+  }
+}

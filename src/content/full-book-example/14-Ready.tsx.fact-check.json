@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2025-03-31T20:09:19.129Z",
+  "hash": "d34857d4",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "JESTEŚ GOTÓW",
+          "is_accurate": true,
+          "explanation": "The text \"JESTEŚ GOTÓW\" translates to \"YOU ARE READY\" in English. This is a standard phrase used to express readiness or preparedness.",
+          "sources": [
+            "https://translate.google.com/?sl=pl&tl=en&text=JESTE%C5%9A%20GOT%C3%93W&op=translate"
+          ]
+        },
+        {
+          "item": "Powodzenia!",
+          "is_accurate": true,
+          "explanation": "The text \"Powodzenia!\" translates to \"Good luck!\" in English. This is a standard expression of wishing someone well.",
+          "sources": [
+            "https://translate.google.com/?sl=pl&tl=en&text=Powodzenia!&op=translate"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

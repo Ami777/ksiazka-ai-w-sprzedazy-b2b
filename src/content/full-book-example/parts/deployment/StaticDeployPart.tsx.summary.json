@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:12:02.185Z",
+  "hash": "bdd9ba80",
+  "data": {
+    "overallTopic": "Rozdział poświęcony jest hostingowi statycznych plików i aplikacji frontendowych za pomocą Cloudflare Pages.",
+    "valueProposition": "Dowiesz się, jak łatwo i szybko hostować swoje statyczne strony i aplikacje frontendowe, wykorzystując Cloudflare Pages. Poznasz korzyści płynące z tej platformy, takie jak automatyzacja, szybkość i darmowy plan.",
+    "contentOverview": "Rozdział omawia hosting statycznych plików (HTML, CSS, JS) oraz platformę Cloudflare Pages. Wyjaśnia, czym jest Cloudflare Pages, jakie korzyści płyną z jego używania, oraz jak krok po kroku wdrożyć na nim aplikację frontendową z repozytorium Git. Zawiera również linki do szczegółowych instrukcji dla różnych technologii webowych.",
+    "keyPoints": [
+      "Cloudflare Pages to platforma do hostingu stron statycznych i aplikacji front-endowych.",
+      "Umożliwia automatyczne budowanie i wdrażanie aplikacji z repozytorium Git.",
+      "Korzyści z używania Cloudflare Pages: szybkość, automatyzacja, darmowy plan, bezpieczeństwo, integracja z backendem.",
+      "Proces wdrażania aplikacji na Cloudflare Pages obejmuje: zalogowanie, podłączenie repozytorium Git, wybór frameworka i wpisanie komendy build, kliknięcie \"Deploy\", oraz opcjonalną konfigurację własnej domeny.",
+      "Dostępne są dokładne instrukcje dla różnych technologii webowych, aby ułatwić uruchomienie aplikacji na Cloudflare Pages."
+    ]
+  }
+}

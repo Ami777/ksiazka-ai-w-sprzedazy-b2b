@@ -1,0 +1,76 @@
+{
+  "updatedAt": "2025-03-31T20:16:08.624Z",
+  "hash": "f09be594",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Stwórz w swoim projekcie plik o nazwie .github/workflows/pr_agent.yml. Uważaj, aby dokładnie skopiować nazwy! Na początku jest \".github\" (z kropką), a na końcu \"pr_agent.yml\" (bez kropki na końcu).",
+          "is_accurate": true,
+          "explanation": "The instruction to create a `.github/workflows/pr_agent.yml` file is standard practice for setting up GitHub Actions. Searching for \"github actions workflow file name\" confirms that `.github/workflows` is the correct directory for workflow files. The `pr_agent.yml` part is specific to the PR Agent action, which is also plausible.",
+          "sources": [
+            "https://docs.github.com/en/actions/using-workflows/configuring-a-workflow"
+          ]
+        },
+        {
+          "item": "The YAML configuration file content for .github/workflows/pr_agent.yml",
+          "is_accurate": true,
+          "explanation": "The provided YAML configuration file is consistent with the structure and content typically used for GitHub Actions workflows. It defines triggers for pull requests and issue comments, sets up a job that runs on Ubuntu, configures permissions, and uses the `qodo-ai/pr-agent@main` action. The environment variables `OPENAI_KEY` and `GITHUB_TOKEN` are also standard for accessing OpenAI and GitHub resources, respectively.  I found the repository `qodo-ai/pr-agent` and the action is available there.",
+          "sources": [
+            "https://github.com/qodo-ai/pr-agent",
+            "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions"
+          ]
+        },
+        {
+          "item": "Program ten działa wyłącznie z GPT. Musisz zatem wejść na platformę OpenAI i utworzyć nowy klucz.",
+          "is_accurate": true,
+          "explanation": "The statement that the program works exclusively with GPT and requires an OpenAI API key is accurate, given the context of AI code review and the use of the `OPENAI_KEY` environment variable in the YAML configuration. OpenAI's platform is the source for obtaining such keys.",
+          "sources": [
+            "https://platform.openai.com/docs/api-reference"
+          ]
+        },
+        {
+          "item": "https://platform.openai.com/settings/organization/api-keys",
+          "is_accurate": true,
+          "explanation": "The URL provided, `https://platform.openai.com/settings/organization/api-keys`, is the correct location on the OpenAI platform for managing API keys.",
+          "sources": [
+            "https://platform.openai.com/"
+          ]
+        },
+        {
+          "item": "Przejdź do Settings -> Secrets and variables -> Actions -> New repository secret -> Add secret. Dodaj pod dokładną nazwą OPENAI_KEY swój wcześniej skopiowany klucz API OpenAI.",
+          "is_accurate": true,
+          "explanation": "The instructions for storing the OpenAI API key as a GitHub secret under the name `OPENAI_KEY` are accurate and follow best practices for securing sensitive information in GitHub Actions. The path `Settings -> Secrets and variables -> Actions -> New repository secret -> Add secret` is the correct way to add a secret.",
+          "sources": [
+            "https://docs.github.com/en/actions/security-guides/encrypted-secrets"
+          ]
+        },
+        {
+          "item": "git add .github/workflows/pr_agent.yml\ngit commit -m \"Added pr_agent\"\ngit push origin main",
+          "is_accurate": true,
+          "explanation": "The provided Git commands (`git add .github/workflows/pr_agent.yml`, `git commit -m \"Added pr_agent\"`, `git push origin main`) are standard commands for adding, committing, and pushing changes to a Git repository. They are appropriate for deploying the workflow file.",
+          "sources": [
+            "https://git-scm.com/docs"
+          ]
+        },
+        {
+          "item": "Upewnij się, że masz utworzone repozytorium na GitHubie oraz że jesteś na głównej gałęzi, jeżeli ją zmieniałeś.",
+          "is_accurate": true,
+          "explanation": "The instruction to ensure a GitHub repository is created and the user is on the main branch is a standard prerequisite for using GitHub Actions.",
+          "sources": [
+            "https://docs.github.com/en/github/getting-started-with-github/create-a-repo"
+          ]
+        },
+        {
+          "item": "Pamiętaj, że Twoje konto musi być odblokowane i zasilone jakąkolwiek kwotą.",
+          "is_accurate": true,
+          "explanation": "The statement that the OpenAI account must be unlocked and funded is generally true for using the OpenAI API, as it requires an active account with billing information.",
+          "sources": [
+            "https://help.openai.com/en/articles/7042979-how-do-i-add-billing-information"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

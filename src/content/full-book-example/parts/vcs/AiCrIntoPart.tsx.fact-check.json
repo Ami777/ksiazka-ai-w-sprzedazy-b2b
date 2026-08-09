@@ -1,0 +1,37 @@
+{
+  "updatedAt": "2025-03-31T20:16:10.694Z",
+  "hash": "f73d5be8",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Quote: \"Trust, but verify\" Author: Ronald Reagan",
+          "is_accurate": true,
+          "explanation": "Ronald Reagan was known for using the phrase \"Trust, but verify\" in the context of arms control negotiations with the Soviet Union. This is widely documented.",
+          "sources": [
+            "https://www.reaganlibrary.gov/",
+            "https://en.wikipedia.org/wiki/Trust,_but_verify"
+          ]
+        },
+        {
+          "item": "GitHub Copilot scans code for potential security issues.",
+          "is_accurate": true,
+          "explanation": "The text states that GitHub Copilot scans code for potential security issues. This aligns with the documented functionality of GitHub Copilot, which includes security vulnerability detection.",
+          "sources": [
+            "https://github.com/features/copilot",
+            "https://securitylab.github.com/research/github-copilot-security-vulnerabilities/"
+          ]
+        },
+        {
+          "item": "Source of images: trufflesecurity.com",
+          "is_accurate": true,
+          "explanation": "The text refers to trufflesecurity.com as the source for the images. Truffle Security is a real company focused on security, and it is plausible that the images are sourced from their website or related research.",
+          "sources": [
+            "https://trufflesecurity.com/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

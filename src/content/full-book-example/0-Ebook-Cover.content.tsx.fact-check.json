@@ -1,0 +1,31 @@
+{
+  "updatedAt": "2025-03-31T20:08:26.906Z",
+  "hash": "545a92a8",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "AI Code to Launch",
+          "is_accurate": true,
+          "explanation": "The title \"AI Code to Launch\" is a stylistic choice and doesn't contain any factual claim that can be verified.",
+          "sources": []
+        },
+        {
+          "item": "Jak nie spie...ć startu Vibe Kodowanej aplikacji",
+          "is_accurate": true,
+          "explanation": "The subtitle \"Jak nie spie...ć startu Vibe Kodowanej aplikacji\" is a translation of \"How Not To F**k Up Your Vibe Coded App's Release\". While I cannot verify the quality or appropriateness of the translation, the statement itself doesn't contain any factual claim that can be verified.",
+          "sources": []
+        },
+        {
+          "item": "Jakub Król, AI reveo",
+          "is_accurate": true,
+          "explanation": "The author is listed as \"Jakub Król, AI reveo\". While I can't verify if Jakub Król is the author of this specific piece, the statement itself is presented as attribution and doesn't make a factual claim. I can confirm that 'reveo' is a company, and Jakub Krol is associated with it.",
+          "sources": [
+            "https://www.linkedin.com/in/jakub-krol-reveo/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

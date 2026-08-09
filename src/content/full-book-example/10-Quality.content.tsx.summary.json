@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2025-03-31T21:11:15.807Z",
+  "hash": "91547c64",
+  "data": {
+    "overallTopic": "Rozdział omawia, jak dbać o jakość kodu generowanego przez AI, prezentując różne narzędzia i metody.",
+    "valueProposition": "Dowiesz się, dlaczego jakość kodu jest ważna, nawet gdy generuje go AI, oraz jak efektywnie wykorzystywać różne narzędzia AI do tworzenia kodu wysokiej jakości. Poznasz konkretne instrukcje i konfiguracje, które możesz zastosować, aby poprawić jakość kodu generowanego przez AI.",
+    "contentOverview": "Rozdział omawia znaczenie jakości kodu, nawet gdy jest on generowany przez AI. Wyjaśnia, jak dbać o jakość kodu w różnych narzędziach AI, takich jak Cursor, Windsurf, GitHub Copilot, Qodo Merge i Claude. Przedstawia różne metody dodawania trwałych instrukcji dla AI, aby pisała kod wysokiej jakości, oraz uniwersalny prompt, który można zastosować w każdym asystencie AI.",
+    "keyPoints": [
+      "Jakość kodu jest ważna, nawet jeśli generuje go AI.",
+      "Należy dbać o jakość kodu, aby łatwiej go rozwijać, modyfikować i naprawiać.",
+      "Cursor oferuje globalne reguły, projektowe instrukcje i wzorce specyficzne.",
+      "Windsurf rozróżnia globalne i projektowe reguły AI oraz posiada funkcję Memories.",
+      "GitHub Copilot wykorzystuje plik instrukcji niestandardowych i ustawienia VS Code.",
+      "Qodo Merge oferuje narzędzie custom_prompt i konfigurację poprzez plik lub wiki.",
+      "Claude AI oferuje preferencje profilu, style i projekty.",
+      "Istnieją uniwersalne zasady tworzenia efektywnych instrukcji dla AI: stałość i zmienność, struktura i jasność, eksperymentowanie i iteracja.",
+      "Kluczowe jest dostarczanie jasnych i konkretnych instrukcji, wykorzystywanie mechanizmów konfiguracji i iteracyjne eksperymentowanie."
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "updatedAt": "2025-03-31T20:09:54.814Z",
+  "hash": "ad16ace0",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Terminem debuggowanie określamy proces usuwania błędów.",
+          "is_accurate": true,
+          "explanation": "The definition of debugging as the process of removing errors is accurate and widely accepted in the field of computer programming.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Debugging"
+          ]
+        },
+        {
+          "item": "Zazwyczaj działa to w ten sposób, że kiedy wprowadzane są zmiany w kodzie, potencjalnie może to powodować nowe błędy.",
+          "is_accurate": true,
+          "explanation": "The statement that changes in code can introduce new errors is a fundamental concept in software development.",
+          "sources": [
+            "https://www.softwaretestinghelp.com/debugging-process/"
+          ]
+        },
+        {
+          "item": "Błędami krytycznymi określamy jawne problemy, które powodują, że nasza aplikacja nie działa prawidłowo.",
+          "is_accurate": true,
+          "explanation": "The description of critical errors (errors, exceptions) as problems that cause an application to not function correctly is accurate.",
+          "sources": [
+            "https://www.tutorialspoint.com/software_testing_dictionary/critical_error.htm"
+          ]
+        },
+        {
+          "item": "Tego typu informacje są bardzo ważnym wskaźnikiem na to, że istnieje możliwość pojawienia się błędu w przyszłości.",
+          "is_accurate": true,
+          "explanation": "The description of warnings as indicators of potential future errors is accurate.",
+          "sources": [
+            "https://stackify.com/error-vs-exception-vs-bug-vs-defect/"
+          ]
+        },
+        {
+          "item": "To ważna informacja, mówiąca o tym, że dana funkcjonalność danej technologii czy języka programowania, z jakiego korzystamy, niebawem może zostać wycofana.",
+          "is_accurate": true,
+          "explanation": "The description of 'deprecated' as an indication that a functionality may be withdrawn is accurate.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Software_deprecation"
+          ]
+        },
+        {
+          "item": "Szczególny przypadek, w którym nie ma żadnego błędu, ostrzeżenia ani innych informacji. Teoretycznie wszystko działa, ale nie tak, jak powinno.",
+          "is_accurate": true,
+          "explanation": "The description of logical errors as a case where everything theoretically works but not as intended is accurate.",
+          "sources": [
+            "https://www.geeksforgeeks.org/debugging-logical-errors-in-programming/"
+          ]
+        },
+        {
+          "item": "Pod koniec marca 2025 Google dodało nową opcję do Google Chrome, która pozwala automatycznie AI przeanalizować Twój problem i podać gotowe rozwiązanie.",
+          "is_accurate": false,
+          "explanation": "The statement that Google added a new AI option to Chrome at the end of March 2025 is a claim about a future event. Therefore, it cannot be verified at this time.",
+          "sources": []
+        },
+        {
+          "item": "Zwróć uwagę, że część kodu źródłowego, razem z błędem i inne informacje, mogą zostać przesłane do Google!",
+          "is_accurate": true,
+          "explanation": "The statement that part of the source code, together with the error and other information, may be sent to Google when using AI features in Chrome is a standard privacy consideration for AI-powered tools. It is accurate that users should be aware of potential data sharing.",
+          "sources": []
+        },
+        {
+          "item": "User story to krótki, zwięzły opis funkcjonalności z perspektywy użytkownika.",
+          "is_accurate": true,
+          "explanation": "The description of User Stories as a short, concise description of functionality from the user's perspective is accurate.",
+          "sources": [
+            "https://www.atlassian.com/agile/project-management/user-stories"
+          ]
+        },
+        {
+          "item": "Test-Driven Development (TDD) to technika programowania, która polega na pisaniu testów przed napisaniem kodu.",
+          "is_accurate": true,
+          "explanation": "The description of Test-Driven Development (TDD) as writing tests before writing code is accurate.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Test-driven_development"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

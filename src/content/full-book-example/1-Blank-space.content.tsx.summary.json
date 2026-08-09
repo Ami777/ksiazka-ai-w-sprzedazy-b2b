@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2025-03-31T21:11:12.491Z",
+  "hash": "792e0329",
+  "data": {
+    "overallTopic": "Strona tytułowa książki zawierająca informacje o autorze, wydawnictwie, prawach autorskich i dedykacji.",
+    "valueProposition": "Poznaj dane autora, wydawnictwa oraz informacje prawne dotyczące książki. Dowiedz się, komu autor dedykuje swoją pracę.",
+    "contentOverview": "Strona tytułowa książki zawiera tytuł, informację o prawach autorskich, dane autora i wydawnictwa, numer ISBN oraz zastrzeżenia prawne dotyczące rozpowszechniania i kopiowania publikacji. Dodatkowo, strona zawiera dedykację dla rodziny autora i \"AI-owych świrków\" oraz logo firmy.",
+    "keyPoints": [
+      "Tytuł książki",
+      "Informacja o prawach autorskich © 2025 Polska",
+      "Autor: Jakub Król",
+      "Dane wydawnictwa IT.focus Jakub Król",
+      "Informacja o zastrzeżonych prawach autorskich i zakazie rozpowszechniania",
+      "ISBN książki",
+      "Dedykacja dla Rodziny i AI-owych świrków",
+      "Logo firmy"
+    ]
+  }
+}

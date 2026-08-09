@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2025-03-31T21:12:09.981Z",
+  "hash": "d7c2d5cc",
+  "data": {
+    "overallTopic": "Rozdział dotyczy bezpieczeństwa aplikacji AI, ze szczególnym uwzględnieniem ataków typu prompt injection i sposobów ich zapobiegania.",
+    "valueProposition": "Dowiesz się, dlaczego bezpieczeństwo aplikacji AI jest kluczowe i jakie zagrożenia niesie ze sobą brak odpowiednich zabezpieczeń. Poznasz techniki ataków typu prompt injection oraz praktyczne metody ochrony przed nimi, co pozwoli Ci uniknąć potencjalnych problemów finansowych, prawnych i wizerunkowych.",
+    "contentOverview": "Rozdział omawia kwestie bezpieczeństwa aplikacji AI, szczególnie w kontekście wykorzystania modeli językowych (LLM). Wyjaśnia, dlaczego ochrona aplikacji AI jest trudna i przedstawia przykłady ataków typu prompt injection, które mogą prowadzić do generowania szkodliwych treści lub nieautoryzowanych operacji. Ponadto, rozdział proponuje rozwiązania problemu, takie jak sanityzacja danych wejściowych, ograniczenie uprawnień modelu oraz monitorowanie i analiza zachowań.",
+    "keyPoints": [
+      "Bezpieczeństwo aplikacji AI jest trudne, szczególnie przy wykorzystaniu LLM.",
+      "Prompt injection to technika ataku polegająca na manipulowaniu danymi wejściowymi modelu językowego.",
+      "Ataki prompt injection mogą prowadzić do szkodliwych treści, problemów finansowych i prawnych.",
+      "Przykładowe rozwiązania to sanityzacja danych wejściowych, ograniczenie uprawnień modelu i monitorowanie zachowań."
+    ]
+  }
+}

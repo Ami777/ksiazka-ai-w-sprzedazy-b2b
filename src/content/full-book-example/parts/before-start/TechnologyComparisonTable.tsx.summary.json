@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:11:49.164Z",
+  "hash": "7220ac88",
+  "data": {
+    "overallTopic": "Rozdział porównuje różne technologie używane do tworzenia stron internetowych i aplikacji, analizując ich zalety i wady.",
+    "valueProposition": "Poznasz mocne i słabe strony różnych technologii webowych, co pomoże Ci wybrać odpowiednią technologię do Twojego projektu. Zrozumiesz, które technologie są łatwe do nauczenia, a które wymagają specjalistycznej wiedzy.",
+    "contentOverview": "Rozdział zawiera porównanie różnych technologii używanych do tworzenia stron internetowych i aplikacji, takich jak HTML, CSS, WordPress, PHP, Node.js oraz inne języki programowania i frameworki. Dla każdej technologii przedstawiono jej opis, przykłady zastosowań, zalety i wady.",
+    "keyPoints": [
+      "HTML i CSS są standardowymi językami do tworzenia struktury i stylu stron internetowych, łatwe do nauczenia w podstawach, ale o ograniczonej interaktywności bez JavaScript.",
+      "WordPress i inne CMS-y umożliwiają tworzenie stron bez pisania kodu od zera, ale mają ograniczoną możliwość dostosowania bez kodowania i mogą być wolne przy wielu wtyczkach.",
+      "PHP to skryptowy język po stronie serwera do tworzenia dynamicznej treści internetowej, z dużą społecznością i zasobami, ale może mieć niespójne praktyki kodowania.",
+      "Node.js to środowisko uruchomieniowe JavaScript, które umożliwia uruchamianie JavaScript po stronie serwera, doskonałe do aplikacji działających w czasie rzeczywistym, ale może być trudny do nauczenia zaawansowanych koncepcji.",
+      "Inne technologie, takie jak Python, Ruby on Rails i Java, oferują szeroki zakres zastosowań, ale wymagają specjalistycznej wiedzy i mogą mieć strome krzywe uczenia się."
+    ]
+  }
+}

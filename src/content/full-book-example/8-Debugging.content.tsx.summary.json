@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2025-03-31T21:11:38.464Z",
+  "hash": "9b3a178d",
+  "data": {
+    "overallTopic": "Rozdział poświęcony jest debugowaniu kodu generowanego przez AI, czyli procesowi identyfikowania i usuwania błędów.",
+    "valueProposition": "Dowiesz się, jak skutecznie debugować kod generowany przez AI, wykorzystując narzędzia programistyczne i możliwości AI. Poznasz różne rodzaje błędów, miejsca ich występowania oraz techniki zapobiegania im, co pozwoli Ci na szybsze i efektywniejsze tworzenie aplikacji.",
+    "contentOverview": "Rozdział omawia proces debugowania, czyli usuwania błędów w kodzie generowanym przez AI. Wyjaśnia, jak identyfikować różne rodzaje błędów (krytyczne, ostrzeżenia, informacje, przestarzałe, logiczne) i gdzie ich szukać (linia komend, strona, konsola przeglądarki). Opisuje również, jak wykorzystać AI do naprawiania błędów, w tym nową funkcję w Google Chrome, oraz jak zapobiegać błędom logicznym poprzez stosowanie user stories i TDD (Test-Driven Development).",
+    "keyPoints": [
+      "Debugowanie to proces usuwania błędów w kodzie.",
+      "Różne rodzaje błędów wymagają różnych podejść do debugowania.",
+      "Błędy mogą pojawiać się w różnych miejscach, takich jak linia komend, strona internetowa i konsola przeglądarki.",
+      "AI może pomóc w identyfikacji i naprawianiu błędów.",
+      "Google Chrome oferuje funkcję automatycznej analizy błędów przez AI.",
+      "User stories pomagają w debugowaniu błędów logicznych.",
+      "TDD (Test-Driven Development) pomaga zapobiegać błędom.",
+      "Ważne jest, aby testować kod po wprowadzeniu zmian, aby upewnić się, że błędy zostały naprawione i nie pojawiły się nowe."
+    ]
+  }
+}

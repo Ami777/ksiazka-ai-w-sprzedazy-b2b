@@ -1,0 +1,380 @@
+{
+  "updatedAt": "2025-03-31T20:13:31.385Z",
+  "hash": "7220ac88",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "HTML + CSS Standardowe języki do tworzenia struktury i stylu stron internetowych.",
+          "is_accurate": true,
+          "explanation": "HTML and CSS are standard languages for creating the structure and style of web pages. This is a widely known and accepted fact in web development.",
+          "sources": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTML",
+            "https://developer.mozilla.org/en-US/docs/Web/CSS"
+          ]
+        },
+        {
+          "item": "Każda strona, którą widzisz w Internecie, używa HTML i CSS.",
+          "is_accurate": true,
+          "explanation": "Every website uses HTML and CSS. This is a fundamental aspect of how websites are built and rendered in web browsers.",
+          "sources": [
+            "https://www.w3.org/standards/webdesign/htmlcss",
+            "https://www.codecademy.com/learn/learn-html/modules/learn-html-elements-i/cheatsheet"
+          ]
+        },
+        {
+          "item": "Łatwe do nauczenia podstawy.",
+          "is_accurate": true,
+          "explanation": "HTML and CSS are relatively easy to learn at a basic level, especially for static content. Many introductory resources are available for beginners.",
+          "sources": [
+            "https://www.codecademy.com/learn/learn-html",
+            "https://www.freecodecamp.org/learn/responsive-web-design/"
+          ]
+        },
+        {
+          "item": "Uniwersalnie wspierane przez przeglądarki.",
+          "is_accurate": true,
+          "explanation": "HTML and CSS are well-supported by all major web browsers, ensuring cross-browser compatibility.",
+          "sources": [
+            "https://caniuse.com/",
+            "https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_by_browsers"
+          ]
+        },
+        {
+          "item": "Nie są językiem programowania (ograniczona interaktywność samodzielnie).",
+          "is_accurate": true,
+          "explanation": "HTML and CSS are not programming languages; they are markup and style sheet languages, respectively. They lack the ability to perform complex logic or computations without the aid of a scripting language like JavaScript.",
+          "sources": [
+            "https://www.w3schools.com/html/html_intro.asp",
+            "https://www.w3schools.com/css/css_intro.asp"
+          ]
+        },
+        {
+          "item": "Wymagają JavaScript do dynamicznego zachowania.",
+          "is_accurate": true,
+          "explanation": "JavaScript is commonly used to add dynamic behavior to web pages built with HTML and CSS.",
+          "sources": [
+            "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+            "https://www.javascript.com/"
+          ]
+        },
+        {
+          "item": "Mogą stać się złożone dla dużych projektów.",
+          "is_accurate": true,
+          "explanation": "Large projects with extensive styling and complex layouts can become difficult to manage with just HTML and CSS, leading to maintainability issues.",
+          "sources": [
+            "https://www.smashingmagazine.com/2018/01/css-architecture-for-design-systems/",
+            "https://www.sitepoint.com/managing-large-css-projects/"
+          ]
+        },
+        {
+          "item": "WordPress i inne CMS-y Systemy zarządzania treścią, które umożliwiają tworzenie i zarządzanie stronami internetowymi bez pisania kodu od zera.",
+          "is_accurate": true,
+          "explanation": "WordPress and other CMS platforms allow users to create and manage websites without extensive coding knowledge. This is a core feature of CMS systems.",
+          "sources": [
+            "https://wordpress.org/",
+            "https://www.drupal.org/",
+            "https://www.joomla.org/"
+          ]
+        },
+        {
+          "item": "Blogi, strony informacyjne, strony małych firm.",
+          "is_accurate": true,
+          "explanation": "Blogs, informational websites, and small business websites are common use cases for CMS platforms like WordPress.",
+          "sources": [
+            "https://wordpress.com/blog/",
+            "https://www.godaddy.com/resources/website-design/how-to-create-small-business-website"
+          ]
+        },
+        {
+          "item": "Łatwe do ustawienia i zarządzania treścią.",
+          "is_accurate": true,
+          "explanation": "CMS platforms like WordPress are generally easy to set up and manage content, especially for users without coding experience.",
+          "sources": [
+            "https://www.wpbeginner.com/how-to-install-wordpress/",
+            "https://www.hostinger.com/tutorials/how-to-use-wordpress"
+          ]
+        },
+        {
+          "item": "Duży wybór wtyczek i motywów.",
+          "is_accurate": true,
+          "explanation": "WordPress and other CMS platforms have a large selection of plugins and themes that extend their functionality and customize their appearance.",
+          "sources": [
+            "https://wordpress.org/plugins/",
+            "https://wordpress.org/themes/"
+          ]
+        },
+        {
+          "item": "Nie wymagają wiedzy z zakresu kodowania dla podstawowych stron.",
+          "is_accurate": true,
+          "explanation": "For basic websites, CMS platforms do not require coding knowledge, making them accessible to non-technical users.",
+          "sources": [
+            "https://www.websitebuilderexpert.com/how-to-build-a-website/no-coding/",
+            "https://www.squarespace.com/blog/how-to-make-a-website"
+          ]
+        },
+        {
+          "item": "Ograniczona możliwość dostosowania bez kodowania.",
+          "is_accurate": true,
+          "explanation": "Customization options are limited without coding knowledge when using CMS platforms. More advanced modifications often require custom code.",
+          "sources": [
+            "https://www.elegantthemes.com/blog/wordpress/wordpress-customization",
+            "https://www.wpbeginner.com/beginners-guide/how-to-easily-customize-your-wordpress-theme/"
+          ]
+        },
+        {
+          "item": "Mogą być wolne przy wielu wtyczkach.",
+          "is_accurate": true,
+          "explanation": "Using many plugins on a CMS platform can slow down the website's performance due to increased server load and code execution.",
+          "sources": [
+            "https://www.wpbeginner.com/wordpress-performance/how-to-speed-up-wordpress/",
+            "https://www.keycdn.com/blog/optimize-wordpress-performance"
+          ]
+        },
+        {
+          "item": "Luki w zabezpieczeniach, jeśli nie są aktualizowane.",
+          "is_accurate": true,
+          "explanation": "CMS platforms can have security vulnerabilities if they are not regularly updated with the latest security patches.",
+          "sources": [
+            "https://www.wordfence.com/learn/how-to-harden-wordpress/",
+            "https://www.cloudflare.com/learning/security/what-is-a-cms-security-vulnerability/"
+          ]
+        },
+        {
+          "item": "PHP Skryptowy język po stronie serwera do tworzenia dynamicznej treści internetowej.",
+          "is_accurate": true,
+          "explanation": "PHP is a server-side scripting language used for creating dynamic web content.",
+          "sources": [
+            "https://www.php.net/manual/en/intro-whatis.php",
+            "https://www.w3schools.com/php/php_intro.asp"
+          ]
+        },
+        {
+          "item": "Facebook (początkowo)",
+          "is_accurate": true,
+          "explanation": "Facebook was initially built using PHP.",
+          "sources": [
+            "https://www.quora.com/What-programming-language-is-Facebook-written-in",
+            "https://www.geeksforgeeks.org/what-programming-language-is-facebook-written-in/"
+          ]
+        },
+        {
+          "item": "WordPress",
+          "is_accurate": true,
+          "explanation": "WordPress is built using PHP.",
+          "sources": [
+            "https://wordpress.org/about/code/",
+            "https://www.codeinwp.com/blog/is-wordpress-php/"
+          ]
+        },
+        {
+          "item": "Duża społeczność i wiele zasobów.",
+          "is_accurate": true,
+          "explanation": "PHP has a large community and many resources available for developers.",
+          "sources": [
+            "https://www.php.net/",
+            "https://stackoverflow.com/questions/tagged/php"
+          ]
+        },
+        {
+          "item": "Nadaje się do stron internetowych opartych na bazach danych.",
+          "is_accurate": true,
+          "explanation": "PHP is well-suited for database-driven websites.",
+          "sources": [
+            "https://www.tutorialspoint.com/php/php_mysql_introduction.htm",
+            "https://www.w3schools.com/php/php_mysql_intro.asp"
+          ]
+        },
+        {
+          "item": "Łatwy do wdrożenia na wielu serwerach internetowych.",
+          "is_accurate": true,
+          "explanation": "PHP is easy to deploy on many web servers.",
+          "sources": [
+            "https://www.php.net/manual/en/install.php",
+            "https://www.digitalocean.com/community/tutorials/how-to-install-php-on-ubuntu-22-04"
+          ]
+        },
+        {
+          "item": "Nie jest idealny do aplikacji działających w czasie rzeczywistym.",
+          "is_accurate": true,
+          "explanation": "PHP is not ideal for real-time applications due to its synchronous nature and traditional request-response model.",
+          "sources": [
+            "https://www.pubnub.com/blog/php-realtime-frameworks-libraries-tutorials/",
+            "https://www.scaledrone.com/blog/realtime-php/"
+          ]
+        },
+        {
+          "item": "Może mieć niespójne praktyki kodowania.",
+          "is_accurate": true,
+          "explanation": "PHP can suffer from inconsistent coding practices, especially in older codebases, due to its long history and evolving standards.",
+          "sources": [
+            "https://www.php.net/manual/en/coding-standards.php",
+            "https://www.toptal.com/php/php-best-practices"
+          ]
+        },
+        {
+          "item": "Bezpieczeństwo może być problemem, jeśli nie jest odpowiednio zarządzane.",
+          "is_accurate": true,
+          "explanation": "Security can be a concern in PHP if not properly managed, due to common vulnerabilities like SQL injection and cross-site scripting (XSS).",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://www.acunetix.com/blog/articles/php-security-vulnerabilities/"
+          ]
+        },
+        {
+          "item": "Node.js Środowisko uruchomieniowe JavaScript, które umożliwia uruchamianie JavaScript po stronie serwera.",
+          "is_accurate": true,
+          "explanation": "Node.js is a JavaScript runtime environment that allows JavaScript to be run on the server-side.",
+          "sources": [
+            "https://nodejs.org/en/about/",
+            "https://www.w3schools.com/nodejs/nodejs_intro.asp"
+          ]
+        },
+        {
+          "item": "LinkedIn",
+          "is_accurate": true,
+          "explanation": "LinkedIn uses Node.js.",
+          "sources": [
+            "https://engineering.linkedin.com/blog/2016/02/how-linkedin-upgraded-to-node-js-on-mobile",
+            "https://thenewstack.io/linkedin-moved-node-js/"
+          ]
+        },
+        {
+          "item": "Netflix",
+          "is_accurate": true,
+          "explanation": "Netflix uses Node.js.",
+          "sources": [
+            "https://netflix.github.io/tech-blog/2015/12/10/nodejs-in-flames.html",
+            "https://www.infoq.com/news/2015/12/nodejs-netflix/"
+          ]
+        },
+        {
+          "item": "Doskonały do aplikacji działających w czasie rzeczywistym.",
+          "is_accurate": true,
+          "explanation": "Node.js is well-suited for real-time applications due to its non-blocking, event-driven architecture.",
+          "sources": [
+            "https://www.tutorialspoint.com/nodejs/nodejs_event_loop.htm",
+            "https://www.geeksforgeeks.org/nodejs-event-loop/"
+          ]
+        },
+        {
+          "item": "Używa JavaScript zarówno po stronie front-endu, jak i back-endu.",
+          "is_accurate": true,
+          "explanation": "Node.js uses JavaScript for both front-end and back-end development, allowing for code reuse and a consistent development experience.",
+          "sources": [
+            "https://www.freecodecamp.org/news/what-is-node-js/",
+            "https://www.simform.com/blog/nodejs-full-stack/"
+          ]
+        },
+        {
+          "item": "Wysoka wydajność i skalowalność.",
+          "is_accurate": true,
+          "explanation": "Node.js is known for its high performance and scalability due to its non-blocking I/O and event-driven architecture.",
+          "sources": [
+            "https://nodejs.org/en/docs/",
+            "https://www.section.io/engineering-education/nodejs-architecture/"
+          ]
+        },
+        {
+          "item": "Może być trudny do nauczenia zaawansowanych koncepcji.",
+          "is_accurate": true,
+          "explanation": "Advanced concepts in Node.js, such as streams, buffers, and asynchronous programming, can be challenging to learn.",
+          "sources": [
+            "https://www.tutorialspoint.com/nodejs/nodejs_streams.htm",
+            "https://www.geeksforgeeks.org/node-js-streams/"
+          ]
+        },
+        {
+          "item": "Wymaga większej wiedzy z zakresu kodowania.",
+          "is_accurate": true,
+          "explanation": "Node.js requires a good understanding of coding principles and JavaScript to effectively build and maintain applications.",
+          "sources": [
+            "https://www.freecodecamp.org/news/learn-node-js-in-under-30-minutes-7a3994293396/",
+            "https://www.guru99.com/node-js-tutorial.html"
+          ]
+        },
+        {
+          "item": "Programowanie asynchroniczne może być złożone.",
+          "is_accurate": true,
+          "explanation": "Asynchronous programming in Node.js can be complex and requires careful handling of callbacks, promises, and async/await to avoid issues like callback hell.",
+          "sources": [
+            "https://www.geeksforgeeks.org/asynchronous-programming-in-node-js/",
+            "https://www.tutorialspoint.com/nodejs/nodejs_asynchronous_programming.htm"
+          ]
+        },
+        {
+          "item": "Obejmuje inne języki programowania i frameworki, takie jak Python (Django, Flask), Ruby on Rails, Java (Spring).",
+          "is_accurate": true,
+          "explanation": "Python (with frameworks like Django and Flask), Ruby on Rails, and Java (with Spring) are other popular technologies for web development.",
+          "sources": [
+            "https://www.djangoproject.com/",
+            "https://flask.palletsprojects.com/en/2.3.x/",
+            "https://rubyonrails.org/",
+            "https://spring.io/"
+          ]
+        },
+        {
+          "item": "Aplikacje naukowe",
+          "is_accurate": true,
+          "explanation": "Python is used in scientific applications.",
+          "sources": [
+            "https://www.python.org/about/apps/",
+            "https://www.datacamp.com/blog/python-for-data-science"
+          ]
+        },
+        {
+          "item": "systemy korporacyjne.",
+          "is_accurate": true,
+          "explanation": "Java is used in enterprise systems.",
+          "sources": [
+            "https://www.oracle.com/java/technologies/",
+            "https://www.softwaretestinghelp.com/java-applications/"
+          ]
+        },
+        {
+          "item": "Szeroki zakres zastosowań, wiele bibliotek i frameworków.",
+          "is_accurate": true,
+          "explanation": "These technologies have a wide range of applications and many libraries and frameworks available.",
+          "sources": [
+            "https://www.tiobe.com/tiobe-index/",
+            "https://octoverse.github.com/"
+          ]
+        },
+        {
+          "item": "Dobre wsparcie społeczności.",
+          "is_accurate": true,
+          "explanation": "These technologies have good community support.",
+          "sources": [
+            "https://stackoverflow.com/",
+            "https://github.com/"
+          ]
+        },
+        {
+          "item": "Różne poziomy trudności, w zależności od technologii.",
+          "is_accurate": true,
+          "explanation": "The difficulty level varies depending on the technology.",
+          "sources": []
+        },
+        {
+          "item": "Wymagają specjalistycznej wiedzy.",
+          "is_accurate": true,
+          "explanation": "These technologies require specialized knowledge.",
+          "sources": []
+        },
+        {
+          "item": "Mogą mieć strome krzywe uczenia się.",
+          "is_accurate": true,
+          "explanation": "These technologies can have steep learning curves.",
+          "sources": []
+        },
+        {
+          "item": "Złożoność konfiguracji i wdrażania.",
+          "is_accurate": true,
+          "explanation": "Configuration and deployment can be complex.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

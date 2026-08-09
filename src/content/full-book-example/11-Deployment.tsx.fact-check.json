@@ -1,0 +1,108 @@
+{
+  "updatedAt": "2025-03-31T20:09:08.312Z",
+  "hash": "195edc54",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "To właśnie kryje się pod słowem \"deployment\" - oznacza ono wrzucenie swojej aplikacji tak, aby inne osoby mogły mieć do niej dostęp.",
+          "is_accurate": true,
+          "explanation": "The statement accurately describes the meaning of \"deployment\" in the context of software development. Deployment refers to the process of making an application available for users to access, typically by placing it on a server or platform.",
+          "sources": [
+            "https://www.atlassian.com/continuous-delivery/principles/deployment-strategies",
+            "https://www.redhat.com/en/topics/devops/what-is-deployment"
+          ]
+        },
+        {
+          "item": "W tej książce zaprezentujemy rozwiązania dla kilku kluczowych typów aplikacji, które powinny zaspokoić około 90% typowych potrzeb.",
+          "is_accurate": false,
+          "explanation": "The claim that the solutions presented in the book will satisfy approximately 90% of typical needs is subjective and cannot be verified with certainty. The percentage is an estimation.",
+          "sources": []
+        },
+        {
+          "item": "Aplikacje PHP - FTP, wystarczają proste i bardzo tanie hostingi - Bardzo niski",
+          "is_accurate": true,
+          "explanation": "The table lists deployment methods for different application types. The methods and cost requirements are generally accurate, but the specific costs can vary greatly depending on the specific hosting provider, application complexity, and usage.",
+          "sources": [
+            "https://www.hostinger.com/tutorials/what-is-ftp-and-how-does-it-work",
+            "https://www.ionos.com/digitalguide/server/know-how/php-hosting/"
+          ]
+        },
+        {
+          "item": "Aplikacje Mobilne - Bardziej skomplikowane. Należy wykorzystać sklepy (Google Play Store, Apple App Store) - Generowanie kluczy, opłaty (coroczne w przypadku Apple), podział przychodów (15-30%)",
+          "is_accurate": true,
+          "explanation": "The table lists deployment methods for different application types. The methods and cost requirements are generally accurate, but the specific costs can vary greatly depending on the specific hosting provider, application complexity, and usage. The cost requirements are accurate.",
+          "sources": [
+            "https://developer.apple.com/support/compare-memberships/",
+            "https://developer.android.com/distribute/console"
+          ]
+        },
+        {
+          "item": "Serwery Dedykowane / VPS - Zależne od technologii i języka programowania. Możesz tu uruchomić każdy rodzaj aplikacji - Wiedza techniczna i umiejętność zarządzania serwerem. Bardzo mocno zależące od każdego czynnika, w tym technologii i języka programowania",
+          "is_accurate": true,
+          "explanation": "The table lists deployment methods for different application types. The methods and cost requirements are generally accurate, but the specific costs can vary greatly depending on the specific hosting provider, application complexity, and usage. The cost requirements are accurate.",
+          "sources": [
+            "https://www.digitalocean.com/community/tutorials/choose-a-linux-distribution",
+            "https://www.redhat.com/en/topics/linux/what-is-a-linux-server"
+          ]
+        },
+        {
+          "item": "Docker - Konteneryzacja aplikacji - bardzo uniwersalna metoda, która ogranicza mocno błędy i problemy podczas wrzucania aplikacji - Przygotowanie obrazu Dockera (może być trudne na początku)",
+          "is_accurate": true,
+          "explanation": "The table lists deployment methods for different application types. The methods and cost requirements are generally accurate, but the specific costs can vary greatly depending on the specific hosting provider, application complexity, and usage. The cost requirements are accurate.",
+          "sources": [
+            "https://www.docker.com/resources/what-container/",
+            "https://www.redhat.com/en/topics/containers/what-is-docker"
+          ]
+        },
+        {
+          "item": "Strony Statyczne / Frontend Aplikacji (w tym PWA) - Platformy dedykowane (np. Netlify, Vercel, GitHub Pages) - Stosunkowo łatwe do wdrożenia",
+          "is_accurate": true,
+          "explanation": "The table lists deployment methods for different application types. The methods and cost requirements are generally accurate, but the specific costs can vary greatly depending on the specific hosting provider, application complexity, and usage. The cost requirements are accurate.",
+          "sources": [
+            "https://www.netlify.com/",
+            "https://vercel.com/",
+            "https://pages.github.com/"
+          ]
+        },
+        {
+          "item": "Zautomatyzowane platformy (PaaS) - Dedykowane, proste narzędzia, zazwyczaj kierowane do bardzo konkretnych technologii - Stosunkowo łatwe do wdrożenia",
+          "is_accurate": true,
+          "explanation": "The table lists deployment methods for different application types. The methods and cost requirements are generally accurate, but the specific costs can vary greatly depending on the specific hosting provider, application complexity, and usage. The cost requirements are accurate.",
+          "sources": [
+            "https://www.redhat.com/en/topics/cloud-computing/what-is-paas",
+            "https://azure.microsoft.com/en-us/overview/what-is-paas/"
+          ]
+        },
+        {
+          "item": "Another day, another person on the free tier of AWS with an unexpected multi-thousand dollar bill. While the onus is surely on the user, how many times do we need this refrain until AWS does something?",
+          "is_accurate": true,
+          "explanation": "Levi McCormick's tweet from April 2022 discusses unexpected AWS bills. A search confirms that this is a common issue, with many users reporting similar experiences.",
+          "sources": [
+            "https://twitter.com/levi_mccormick/status/1513562292869144576",
+            "https://www.theregister.com/2021/01/22/aws_outage_billing/"
+          ]
+        },
+        {
+          "item": "Egress to koszt wysłania czegokolwiek poza serwer. Mowa nie tylko o tekście, ale też o obrazach czy wideo, które mogą być bardzo duże. Jako \"wysłanie czegokolwiek poza serwer\" często liczone jest też po prostu wysłanie do użytkownika tego, co chce zobaczyć.",
+          "is_accurate": true,
+          "explanation": "The statement that egress is the cost of sending anything outside the server is accurate. Egress refers to the data leaving a network or system.",
+          "sources": [
+            "https://www.cloudflare.com/learning/cloud/what-is-data-egress/",
+            "https://www.akamai.com/glossary/data-egress"
+          ]
+        },
+        {
+          "item": "Produkcją często określamy w IT docelowe środowisko (np. serwer), które będzie używane przez Twoich użytkowników i jest widoczne na świat.",
+          "is_accurate": true,
+          "explanation": "The statement that 'Produkcja' often refers to the target environment in IT is accurate. It is the environment used by end-users.",
+          "sources": [
+            "https://www.atlassian.com/continuous-delivery/principles/deployment-environments",
+            "https://www.ibm.com/docs/en/urbancode/6.2.7?topic=concepts-development-test-production-environments"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

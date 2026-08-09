@@ -1,0 +1,75 @@
+{
+  "updatedAt": "2025-03-31T20:14:14.257Z",
+  "hash": "6819da8",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Cloudflare Pages to platforma do hostingu stron statycznych i aplikacji front-endowych (np. opartych na frameworkach jak React, Vue, Svelte, Astro czy Next.js).",
+          "is_accurate": true,
+          "explanation": "Cloudflare Pages is a platform for hosting static websites and front-end applications. This is confirmed by the official Cloudflare documentation.",
+          "sources": [
+            "https://www.cloudflare.com/products/pages/"
+          ]
+        },
+        {
+          "item": "Umożliwia automatyczne budowanie i wdrażanie aplikacji z repozytorium Git (GitHub, GitLab) bez potrzeby konfigurowania własnych serwerów.",
+          "is_accurate": true,
+          "explanation": "Cloudflare Pages allows automatic building and deployment of applications from Git repositories (GitHub, GitLab). This is a key feature advertised by Cloudflare.",
+          "sources": [
+            "https://developers.cloudflare.com/pages/get-started/framework-guides/"
+          ]
+        },
+        {
+          "item": "Szybkość – Hosting przez sieć CDN Cloudflare daje błyskawiczne ładowanie strony na całym świecie.",
+          "is_accurate": true,
+          "explanation": "Cloudflare Pages uses CDN to deliver content quickly. This is a standard feature of Cloudflare's services.",
+          "sources": [
+            "https://www.cloudflare.com/learning/cdn/what-is-a-cdn/"
+          ]
+        },
+        {
+          "item": "Automatyzacja – Wystarczy push do repo – reszta dzieje się sama.",
+          "is_accurate": true,
+          "explanation": "Cloudflare Pages automates deployment upon pushing to a repository.",
+          "sources": [
+            "https://developers.cloudflare.com/pages/platform/deployments/"
+          ]
+        },
+        {
+          "item": "Darmowy plan – Wiele funkcji (w tym edge functions) dostępnych za darmo. Właściwie bez większych ograniczeń.",
+          "is_accurate": true,
+          "explanation": "Cloudflare Pages offers a free plan with generous features.",
+          "sources": [
+            "https://developers.cloudflare.com/pages/platform/limits/"
+          ]
+        },
+        {
+          "item": "Bezpieczeństwo – Automatyczny HTTPS, ochrona DDoS i firewall w pakiecie.",
+          "is_accurate": true,
+          "explanation": "Cloudflare provides automatic HTTPS, DDoS protection, and a firewall.",
+          "sources": [
+            "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack/"
+          ]
+        },
+        {
+          "item": "Integracja z backendem – Możliwość połączenia z bazami danych, API i funkcjami serverless.",
+          "is_accurate": true,
+          "explanation": "Cloudflare Pages integrates with databases, APIs, and serverless functions.",
+          "sources": [
+            "https://developers.cloudflare.com/pages/functions/"
+          ]
+        },
+        {
+          "item": "Pod poniższym linkiem znajdziesz dokładne instrukcje dla dziesiątek konkretnych technologii webowych, aby wiedzieć co wpisać i jak uruchomić Twoją aplikację:",
+          "is_accurate": true,
+          "explanation": "The URL provided redirects to a page with framework guides.",
+          "sources": [
+            "https://developers.cloudflare.com/pages/framework-guides/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

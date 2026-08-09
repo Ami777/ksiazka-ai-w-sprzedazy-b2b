@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2025-03-31T21:11:57.164Z",
+  "hash": "fd53b073",
+  "data": {
+    "overallTopic": "Rozdział omawia platformy PaaS, skupiając się na porównaniu Vercel i Sevalla oraz prezentuje instrukcję uruchomienia aplikacji na Sevalla.",
+    "valueProposition": "Dowiesz się, jak wykorzystać platformy PaaS do prostego i wydajnego uruchomienia swojej aplikacji. Poznasz zalety i wady Vercel oraz Sevalla, co pomoże Ci wybrać odpowiednią platformę dla Twojego projektu, a także otrzymasz praktyczny przewodnik po wdrożeniu aplikacji na Sevalla.",
+    "contentOverview": "Rozdział omawia platformy PaaS (Platform as a Service) jako proste i wydajne rozwiązanie do uruchamiania aplikacji. Porównuje Vercel i Sevalla, prezentując zalety i wady każdej z nich. Szczegółowo opisuje Sevalla, podkreślając jej kompleksowość, elastyczność technologiczną i przystępne ceny. Zawiera instrukcję krok po kroku, jak uruchomić aplikację na platformie Sevalla.",
+    "keyPoints": [
+      "PaaS to model chmurowy ułatwiający tworzenie i zarządzanie aplikacjami bez zarządzania infrastrukturą.",
+      "Vercel jest popularnym dostawcą PaaS, prostym w użyciu, szczególnie dla aplikacji Next.js.",
+      "Sevalla to alternatywna platforma PaaS, oferująca kompleksowe rozwiązania dla aplikacji, baz danych i stron statycznych.",
+      "Sevalla wyróżnia się elastycznością technologiczną, obsługą Dockera i przystępnym modelem cenowym.",
+      "Uruchomienie aplikacji na Sevalla obejmuje rejestrację konta, dodanie aplikacji z repozytorium Git i wybranie odpowiednich ustawień.",
+      "Dla frontendu na Sevalla można wybrać opcję Static Sites, która jest darmowa."
+    ]
+  }
+}

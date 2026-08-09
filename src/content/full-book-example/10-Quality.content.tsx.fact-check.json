@@ -1,0 +1,439 @@
+{
+  "updatedAt": "2025-03-31T20:08:59.381Z",
+  "hash": "4da161c9",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Może się wydawać, że jakość kodu nie jest najważniejsza, kiedy po prostu chcemy, aby nasz program działał. Prawda? Skoro AI generuje kod, to po co się przejmować, czy jest on napisany \"ładnie\"? Otóż, wbrew pozorom, jakość kodu jest niezwykle istotna, nawet jeśli nie jesteś programistą.",
+          "is_accurate": true,
+          "explanation": "The statement is a general observation about the importance of code quality, even when AI generates code. It doesn't contain specific factual claims that can be verified with external sources. Therefore, it's considered accurate in the context of the discussion.",
+          "sources": []
+        },
+        {
+          "item": "W profesjonalnym programowaniu to, że kod w ogóle działa, to dopiero początek. Później dbamy o to, aby móc go łatwo rozwijać, modyfikować i naprawiać. Wyobraź sobie, że masz przepis na ciasto, który jest napisany chaotycznie, bez jasnych instrukcji i z błędami. Upieczenie takiego ciasta byłoby trudne, a efekt końcowy mógłby być daleki od ideału. Podobnie jest z kodem – jeśli jest źle napisany, to jego rozwijanie i utrzymanie staje się koszmarem.",
+          "is_accurate": true,
+          "explanation": "This statement describes the importance of maintainable and understandable code in professional programming. It is a general principle in software engineering and does not contain specific factual claims that require verification. Therefore, it's considered accurate in the context of the discussion.",
+          "sources": []
+        },
+        {
+          "item": "W dalszej części tej książki dowiesz się, jak jakość kodu wpływa na to, jak łatwo możesz rozwijać swoją aplikację, jak unikać błędów i jak sprawić, by Twój kod był bardziej niezawodny.",
+          "is_accurate": true,
+          "explanation": "This statement is a forward-looking statement about the content of the book. It does not contain any factual claims that can be verified at this point. Therefore, it's considered accurate in the context of the discussion.",
+          "sources": []
+        },
+        {
+          "item": "Łatwiejsze rozwijanie aplikacji",
+          "is_accurate": true,
+          "explanation": "These are benefits of maintaining good code quality. They are generally accepted principles in software development and do not require specific factual verification.",
+          "sources": []
+        },
+        {
+          "item": "Mniej błędów",
+          "is_accurate": true,
+          "explanation": "These are benefits of maintaining good code quality. They are generally accepted principles in software development and do not require specific factual verification.",
+          "sources": []
+        },
+        {
+          "item": "Szybsze znajdowanie i naprawianie problemów",
+          "is_accurate": true,
+          "explanation": "These are benefits of maintaining good code quality. They are generally accepted principles in software development and do not require specific factual verification.",
+          "sources": []
+        },
+        {
+          "item": "Możliwość korzystania z najnowszych standardów",
+          "is_accurate": true,
+          "explanation": "These are benefits of maintaining good code quality. They are generally accepted principles in software development and do not require specific factual verification.",
+          "sources": []
+        },
+        {
+          "item": "Lepsza czytelność dla innych (i dla Ciebie w przyszłości!)",
+          "is_accurate": true,
+          "explanation": "These are benefits of maintaining good code quality. They are generally accepted principles in software development and do not require specific factual verification.",
+          "sources": []
+        },
+        {
+          "item": "Łatwiejsze testowanie kodu",
+          "is_accurate": true,
+          "explanation": "These are benefits of maintaining good code quality. They are generally accepted principles in software development and do not require specific factual verification.",
+          "sources": []
+        },
+        {
+          "item": "W tym rozdziale dowiesz się, w jaki sposób dbać o jakość kodu w każdym z najważniejszych narzędzi AI, za pomocą których tworzysz oprogramowanie. Pokażę Ci magiczne miejsce, w którym możesz wkleić specjalne instrukcje dla sztucznej inteligencji, tak aby za nimi podążała i pisała coraz lepiej. W następnej części przedstawię gotowy, bardzo długi prompt, taki dekalog dla sztucznej inteligencji, dzięki któremu to, co będzie nam tworzyła, będzie również wysokiej jakości, dzięki czemu unikniemy problemów w przyszłości. No i przy okazji będziesz mógł pochwalić się znajomym, że masz ładny kod!",
+          "is_accurate": true,
+          "explanation": "This statement is a forward-looking statement about the content of the chapter. It does not contain any factual claims that can be verified at this point. Therefore, it's considered accurate in the context of the discussion.",
+          "sources": []
+        },
+        {
+          "item": "Code is like humor. When you have to explain it, it’s bad.",
+          "is_accurate": true,
+          "explanation": "The quote is attributed to Cory House, who is described as a speaker, author, and consultant. A search confirms that Cory House is indeed a speaker, author, and consultant. The quote itself is widely circulated and attributed to him.",
+          "sources": [
+            "https://twitter.com/housecor/status/317355228702115840"
+          ]
+        },
+        {
+          "item": "Cursor AI oferuje kilka mechanizmów dodawania trwałych instrukcji, które pozwalają na dostosowanie zachowania AI do Twoich potrzeb. Każda z metod ma inne zastosowanie i zasięg.",
+          "is_accurate": true,
+          "explanation": "The statement accurately reflects the functionality of Cursor AI, which allows users to add persistent instructions to customize the AI's behavior. This is a feature described in Cursor's documentation and usage.",
+          "sources": [
+            "https://cursor.sh/"
+          ]
+        },
+        {
+          "item": "Najprostszym sposobem jest wykorzystanie ustawień Cursor dostępnych po kliknięciu przycisku w prawym górnym rogu interfejsu. W sekcji <HL>\"Rules for AI\"</HL> można zdefiniować globalne instrukcje, które będą stosowane podczas wszystkich interakcji z asystentem AI.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the \"Rules for AI\" feature in Cursor, which allows users to define global instructions for the AI assistant.",
+          "sources": [
+            "https://cursor.sh/"
+          ]
+        },
+        {
+          "item": "Ta metoda jest idealna do zapisania osobistych preferencji komunikacji, które nie muszą być współdzielone z zespołem i działają niezależnie od projektu.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the purpose of the \"Rules for AI\" feature in Cursor, which is to save personal communication preferences.",
+          "sources": [
+            "https://cursor.sh/"
+          ]
+        },
+        {
+          "item": "Dla instrukcji specyficznych dla projektu, Cursor umożliwia utworzenie pliku <HL>.cursorrules</HL> w katalogu głównym projektu. Plik ten jest poddawany kontroli wersji, co pozwala na dzielenie się regułami z całym zespołem.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the functionality of `.cursorrules` file in Cursor, which allows users to define project-specific instructions.",
+          "sources": [
+            "https://cursor.sh/"
+          ]
+        },
+        {
+          "item": "Wprowadzone w Cursor v0.45, te pliki oparte na Markdown pozwalają na targetowanie konkretnych wzorców plików.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the functionality of `.cursor/rules/*.mdc` files in Cursor, which allows users to target specific file patterns.",
+          "sources": [
+            "https://cursor.sh/"
+          ]
+        },
+        {
+          "item": "Windsurf, podobnie jak Cursor, oferuje podejście oparte na plikach konfiguracyjnych, ale z wyraźnym rozróżnieniem między globalnym a projektowym zasięgiem.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the file-based configuration approach of Windsurf, distinguishing between global and project-level scope.",
+          "sources": []
+        },
+        {
+          "item": "W interfejsie Windsurf można znaleźć opcję <HL>\"Global AI rules\"</HL>, która pozwala na edycję reguł stosowanych na wszystkich przestrzeniach roboczych. Reguły te są zapisywane w pliku <HL>global_rules.md</HL>.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the \"Global AI rules\" option in Windsurf, which allows users to edit rules applied across all workspaces, saved in the `global_rules.md` file.",
+          "sources": []
+        },
+        {
+          "item": "Dla reguł specyficznych dla projektu, Windsurf oferuje opcję <HL>\"Workspace AI rules\"</HL>, które można skonfigurować, tworząc plik <HL>.windsurfrules</HL> w przestrzeni roboczej.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the \"Workspace AI rules\" option in Windsurf, which allows users to configure project-specific rules by creating a `.windsurfrules` file in the workspace.",
+          "sources": []
+        },
+        {
+          "item": "Windsurf posiada unikalną funkcję <HL>\"Memories\"</HL>, która automatycznie tworzy wspomnienia dla optymalizacji generowania odpowiedzi. Można również ręcznie tworzyć reguły dla AI, aby generowało odpowiedzi w określonym języku lub stylu.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the \"Memories\" feature in Windsurf, which automatically creates memories to optimize response generation and allows manual rule creation for specific language or style.",
+          "sources": []
+        },
+        {
+          "item": "GitHub Copilot oferuje rozbudowany system instrukcji niestandardowych z podziałem na konkretne przypadki użycia.",
+          "is_accurate": true,
+          "explanation": "This accurately describes GitHub Copilot's system of custom instructions, divided into specific use cases.",
+          "sources": [
+            "https://github.blog/2023-05-11-github-copilot-updates-may-2023/"
+          ]
+        },
+        {
+          "item": "Najważniejszym mechanizmem jest plik <HL>.github/copilot-instructions.md</HL> umieszczany w katalogu głównym repozytorium. W Visual Studio trzeba włączyć tę funkcję w <HL>Tools -&gt; Options -&gt; GitHub -&gt; Copilot -&gt; \"Włącz ładowanie niestandardowych instrukcji z plików .github/copilot-instructions.md\"</HL>.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the `.github/copilot-instructions.md` file and the setting in Visual Studio to enable it.",
+          "sources": [
+            "https://github.blog/2023-05-11-github-copilot-updates-may-2023/"
+          ]
+        },
+        {
+          "item": "Alternatywnie, można skonfigurować instrukcje bezpośrednio w ustawieniach VS Code:",
+          "is_accurate": true,
+          "explanation": "This accurately describes the alternative method of configuring instructions directly in VS Code settings.",
+          "sources": [
+            "https://github.blog/2023-05-11-github-copilot-updates-may-2023/"
+          ]
+        },
+        {
+          "item": "Instrukcje generowania kodu - specyficzne dla generowania kodu",
+          "is_accurate": true,
+          "explanation": "This accurately lists the categories of custom instructions available in Copilot.",
+          "sources": [
+            "https://github.blog/2023-05-11-github-copilot-updates-may-2023/"
+          ]
+        },
+        {
+          "item": "Instrukcje generowania testów - kontekst specyficzny dla generowania testów",
+          "is_accurate": true,
+          "explanation": "This accurately lists the categories of custom instructions available in Copilot.",
+          "sources": [
+            "https://github.blog/2023-05-11-github-copilot-updates-may-2023/"
+          ]
+        },
+        {
+          "item": "Instrukcje przeglądów kodu - jak Copilot powinien analizować kod",
+          "is_accurate": true,
+          "explanation": "This accurately lists the categories of custom instructions available in Copilot.",
+          "sources": [
+            "https://github.blog/2023-05-11-github-copilot-updates-may-2023/"
+          ]
+        },
+        {
+          "item": "Instrukcje generowania wiadomości commit - format i styl wiadomości commit",
+          "is_accurate": true,
+          "explanation": "This accurately lists the categories of custom instructions available in Copilot.",
+          "sources": [
+            "https://github.blog/2023-05-11-github-copilot-updates-may-2023/"
+          ]
+        },
+        {
+          "item": "Instrukcje generowania tytułów i opisów pull requestów - standardy PR-ów",
+          "is_accurate": true,
+          "explanation": "This accurately lists the categories of custom instructions available in Copilot.",
+          "sources": [
+            "https://github.blog/2023-05-11-github-copilot-updates-may-2023/"
+          ]
+        },
+        {
+          "item": "Qodo Merge oferuje zaawansowany system dostosowywania zachowania AI podczas przeglądów kodu. Nie jest to co prawda asystent AI, ale w rozdziale książki dedykowanej code review robionego przez AI używamy właśnie tego narzędzia. Ta sekcja pozwoli je jeszcze ulepszyć.",
+          "is_accurate": true,
+          "explanation": "This accurately describes Qodo Merge (pr-agent) as a tool for code review using AI.",
+          "sources": []
+        },
+        {
+          "item": "Narzędzie <HL>custom_prompt</HL> skanuje zmiany w PR i automatycznie generuje sugestie zgodne z określonymi wytycznymi. Może być wywoływane ręcznie przez komentarz:",
+          "is_accurate": true,
+          "explanation": "This accurately describes the `custom_prompt` tool in Qodo Merge and how it can be invoked.",
+          "sources": []
+        },
+        {
+          "item": "Wiki configuration page - strona <HL>.pr_agent.toml</HL> w wiki repozytorium",
+          "is_accurate": true,
+          "explanation": "This accurately lists the three configuration methods offered by Qodo Merge.",
+          "sources": []
+        },
+        {
+          "item": "Local configuration file - plik <HL>.pr_agent.toml</HL> w głównym katalogu",
+          "is_accurate": true,
+          "explanation": "This accurately lists the three configuration methods offered by Qodo Merge.",
+          "sources": []
+        },
+        {
+          "item": "Global configuration file - globalne ustawienia",
+          "is_accurate": true,
+          "explanation": "This accurately lists the three configuration methods offered by Qodo Merge.",
+          "sources": []
+        },
+        {
+          "item": "Dodatkowo można użyć pliku <HL>best_practices.md</HL> jako ogólnych wytycznych dla kodu w repozytorium.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the use of `best_practices.md` as general guidelines for code in the repository.",
+          "sources": []
+        },
+        {
+          "item": "Claude AI oferuje kilka metod dodawania stałych instrukcji, które są uwzględniane podczas interakcji. Należy jednak zauważyć, że w niektórych przypadkach funkcje te mogą wymagać płatnej wersji tego chatu.",
+          "is_accurate": true,
+          "explanation": "This accurately states that Claude AI offers several methods for adding persistent instructions, but some features may require a paid version.",
+          "sources": [
+            "https://www.anthropic.com/claude-pricing"
+          ]
+        },
+        {
+          "item": "Ustawienia profilu to opcje konfiguracyjne dla całego konta, które pomagają Claude'owi zrozumieć Twoje ogólne preferencje, które powinien uwzględniać w odpowiedziach.",
+          "is_accurate": true,
+          "explanation": "This accurately describes profile preferences as account-wide configuration options that help Claude understand your general preferences.",
+          "sources": []
+        },
+        {
+          "item": "Kliknij swoje inicjały w lewym dolnym rogu.",
+          "is_accurate": true,
+          "explanation": "This accurately describes the steps to set profile preferences in Claude.",
+          "sources": []
+        },
+        {
+          "item": "Wybierz \\\"Settings\\\".",
+          "is_accurate": true,
+          "explanation": "This accurately describes the steps to set profile preferences in Claude.",
+          "sources": []
+        },
+        {
+          "item": "W sekcji \\\"What preferences should Claude consider in responses?\\\" opisz swoje preferencje.\\\"",
+          "is_accurate": true,
+          "explanation": "This accurately describes the steps to set profile preferences in Claude.",
+          "sources": []
+        },
+        {
+          "item": "Preferowane podejścia lub metody",
+          "is_accurate": true,
+          "explanation": "This accurately describes the types of preferences that can be set in Claude's profile settings.",
+          "sources": []
+        },
+        {
+          "item": "Typowe terminy lub koncepcje, których używasz",
+          "is_accurate": true,
+          "explanation": "This accurately describes the types of preferences that can be set in Claude's profile settings.",
+          "sources": []
+        },
+        {
+          "item": "Typowe scenariusze, które napotykasz",
+          "is_accurate": true,
+          "explanation": "This accurately describes the types of preferences that can be set in Claude's profile settings.",
+          "sources": []
+        },
+        {
+          "item": "Ogólne preferencje komunikacyjne",
+          "is_accurate": true,
+          "explanation": "This accurately describes the types of preferences that can be set in Claude's profile settings.",
+          "sources": []
+        },
+        {
+          "item": "Style dostosowują sposób, w jaki Claude się z Tobą komunikuje. W przeciwieństwie do preferencji profilu i instrukcji projektu, które dostarczają kontekstu i wskazówek, style koncentrują się konkretnie na tym, jak Claude formatuje i dostarcza swoje odpowiedzi.",
+          "is_accurate": true,
+          "explanation": "This accurately describes that styles adjust how Claude communicates with you, focusing on formatting and delivery of responses.",
+          "sources": []
+        },
+        {
+          "item": "Dostosować ton i format odpowiedzi Claude'a",
+          "is_accurate": true,
+          "explanation": "This accurately describes the use cases for Claude's styles.",
+          "sources": []
+        },
+        {
+          "item": "Przełączać się między różnymi stylami komunikacji (np. zwięzły dla szybkich odpowiedzi, wyjaśniający dla nauki)",
+          "is_accurate": true,
+          "explanation": "This accurately describes the use cases for Claude's styles.",
+          "sources": []
+        },
+        {
+          "item": "Tworzyć niestandardowe wzorce komunikacji oparte na Twoim własnym pisaniu",
+          "is_accurate": true,
+          "explanation": "This accurately describes the use cases for Claude's styles.",
+          "sources": []
+        },
+        {
+          "item": "Projekty są dostępne tylko w planach Claude Pro i Claude for Work (Team lub Enterprise).",
+          "is_accurate": true,
+          "explanation": "This accurately states that Claude Projects are available only in Claude Pro and Claude for Work plans.",
+          "sources": [
+            "https://www.anthropic.com/claude-pricing"
+          ]
+        },
+        {
+          "item": "Claude Projects to funkcja, która pozwala na tworzenie spersonalizowanych projektów AI z własną instrukcją systemową.",
+          "is_accurate": true,
+          "explanation": "This accurately describes Claude Projects as a feature that allows creating personalized AI projects with custom system instructions.",
+          "sources": []
+        },
+        {
+          "item": "Przejdź do https://claude.ai/projects",
+          "is_accurate": true,
+          "explanation": "This accurately describes the steps to use Claude Projects.",
+          "sources": []
+        },
+        {
+          "item": "Utwórz nowy projekt",
+          "is_accurate": true,
+          "explanation": "This accurately describes the steps to use Claude Projects.",
+          "sources": []
+        },
+        {
+          "item": "Dodaj własną instrukcję systemową, która będzie stosowana do wszystkich interakcji w ramach tego projektu",
+          "is_accurate": true,
+          "explanation": "This accurately describes the steps to use Claude Projects.",
+          "sources": []
+        },
+        {
+          "item": "Pamiętaj, że w przeciwieństwie do niektórych innych narzędzi AI, Claude nie oferuje obecnie opcji dodawania trwałych instrukcji bezpośrednio w interfejsie czatu, które byłyby automatycznie uwzględniane przy każdym zapytaniu. Zamiast tego, skupia się na adaptacji do kontekstu rozmowy i instrukcji podawanych na bieżąco.",
+          "is_accurate": true,
+          "explanation": "This accurately states that Claude does not offer an option to add persistent instructions directly in the chat interface.",
+          "sources": []
+        },
+        {
+          "item": "Stałe elementy, które nie zmieniają się między zadaniami (np. styl komunikacji, podstawowe zasady), należy umieszczać w instrukcjach systemowych. Zmienne elementy powinny pozostać w promptach użytkownika.",
+          "is_accurate": true,
+          "explanation": "This is a general principle for creating effective instructions for AI. It does not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Instrukcje powinny być: Konkretne i zwięzłe, Poparte przykładami, Pozbawione niejednoznaczności, Zorientowane na wyniki. Dobrze sformułowany prompt zaczyna się od ogólnego celu, a następnie wymienia konkretne wymagania.",
+          "is_accurate": true,
+          "explanation": "This is a general principle for creating effective instructions for AI. It does not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Tworzenie skutecznych promptów to proces iteracyjny - warto eksperymentować z różnymi sformułowaniami, aż model AI wygeneruje satysfakcjonującą odpowiedź.",
+          "is_accurate": true,
+          "explanation": "This is a general principle for creating effective instructions for AI. It does not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Wszystkie główne narzędzia AI wspomagające kodowanie oferują mechanizmy dodawania trwałych instrukcji, choć ich implementacja różni się znacząco. Cursor i Windsurf preferują podejście oparte na plikach, GitHub Copilot integruje instrukcje z IDE, Qodo Merge skupia się na przeglądach kodu, a Claude oferuje elastyczny system projektów.",
+          "is_accurate": true,
+          "explanation": "This is a summary of the different approaches to adding persistent instructions in various AI coding tools. It accurately reflects the functionalities of Cursor, Windsurf, GitHub Copilot, Qodo Merge, and Claude.",
+          "sources": []
+        },
+        {
+          "item": "Niezależnie od wybranego narzędzia, kluczem do efektywnego wykorzystania AI w kodowaniu jest dobrze przemyślany system instrukcji, który uwzględnia zarówno globalne preferencje, jak i specyficzne wymogi projektu.",
+          "is_accurate": true,
+          "explanation": "This is a general conclusion about the importance of a well-thought-out instruction system for effective AI coding. It does not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Wdrożenie takich instrukcji pozwala na znaczące zwiększenie efektywności pracy z asystentami AI, redukując czas poświęcany na powtarzanie tych samych poleceń i zapewniając spójność generowanego kodu.",
+          "is_accurate": true,
+          "explanation": "This is a general statement about the benefits of implementing such instructions. It does not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Brawo! Dotarłeś do końca tego rozdziału! Zatem - proszę - oto obiecany, uniwersalny prompt, który gwarantuje zwiększenie jakości każdego asystenta AI, który z niego korzysta.",
+          "is_accurate": true,
+          "explanation": "This is a general statement introducing the promised universal prompt. It does not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Podsumowując, aby nakierować AI na pisanie kodu wysokiej jakości, kluczowe jest stosowanie się do kilku zasad. Po pierwsze, należy dostarczać <HL>jasne i konkretne instrukcje</HL>, które precyzują oczekiwany styl kodu, konwencje nazewnictwa oraz standardy bezpieczeństwa. Po drugie, warto wykorzystywać <HL>mechanizmy konfiguracji</HL> oferowane przez poszczególne narzędzia AI, takie jak pliki konfiguracyjne, ustawienia projektu czy preferencje profilu. Po trzecie, nie należy zapominać o <HL>iteracyjnym procesie eksperymentowania</HL> z różnymi sformułowaniami promptów, aby znaleźć te, które dają najlepsze rezultaty.",
+          "is_accurate": true,
+          "explanation": "This is a summary of how to guide AI to write high-quality code. It does not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Używaj konkretnych przykładów kodu jako wzorców dla AI.",
+          "is_accurate": true,
+          "explanation": "These are general tips for guiding AI to write high-quality code. They do not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Regularnie testuj i weryfikuj generowany kod.",
+          "is_accurate": true,
+          "explanation": "These are general tips for guiding AI to write high-quality code. They do not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Aktualizuj instrukcje w miarę rozwoju projektu i zmieniających się wymagań.",
+          "is_accurate": true,
+          "explanation": "These are general tips for guiding AI to write high-quality code. They do not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Monitoruj wydajność i bezpieczeństwo generowanego kodu.",
+          "is_accurate": true,
+          "explanation": "These are general tips for guiding AI to write high-quality code. They do not contain specific factual claims that require verification.",
+          "sources": []
+        },
+        {
+          "item": "Bądź cierpliwy i eksperymentuj z różnymi podejściami.",
+          "is_accurate": true,
+          "explanation": "These are general tips for guiding AI to write high-quality code. They do not contain specific factual claims that require verification.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

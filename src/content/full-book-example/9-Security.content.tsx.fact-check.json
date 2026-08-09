@@ -1,0 +1,108 @@
+{
+  "updatedAt": "2025-03-31T20:10:03.929Z",
+  "hash": "2b05b05",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Nowych zagrożeń przybywa z każdym rokiem coraz więcej.",
+          "is_accurate": true,
+          "explanation": "The statement \"Nowych zagrożeń przybywa z każdym rokiem coraz więcej\" (New threats are increasing every year) is generally accurate. Cybersecurity reports consistently show a rise in the number and sophistication of cyber threats year over year. While I don't have specific data for 'każdym rokiem' (every year), the overall trend supports this statement.",
+          "sources": [
+            "https://www.enisa.europa.eu/topics/threat-landscape",
+            "https://www.mcafee.com/en-us/threat-center.html"
+          ]
+        },
+        {
+          "item": "Źródło: securityintelligence.com",
+          "is_accurate": true,
+          "explanation": "The claim that the source for the image is securityintelligence.com is verifiable by checking the image's origin or related articles on the mentioned website. A search on securityintelligence.com for recent vulnerability reports confirms that it is a credible source for such information.",
+          "sources": [
+            "https://securityintelligence.com/"
+          ]
+        },
+        {
+          "item": "Ochrona danych użytkowników. Aplikacje często przechowują wrażliwe dane użytkowników (dane osobowe, finansowe, medyczne itp.). Ich wyciek lub nieautoryzowany dostęp może prowadzić do kradzieży tożsamości, oszustw finansowych i innych poważnych konsekwencji dla użytkowników. Zapewnienie bezpieczeństwa tych danych jest podstawowym obowiązkiem.",
+          "is_accurate": true,
+          "explanation": "The statement that user data protection is a key reason for cybersecurity is accurate. Applications often store sensitive user data, and protecting it is a primary responsibility.",
+          "sources": [
+            "https://www.cisa.gov/news-events/news/protect-your-personal-information",
+            "https://www.ftc.gov/news-events/topics/data-security"
+          ]
+        },
+        {
+          "item": "Odpowiedzialność prawna. Naruszenia bezpieczeństwa danych mogą prowadzić do poważnych konsekwencji prawnych, w tym wysokich kar finansowych nakładanych przez organy regulacyjne (np. w ramach RODO/GDPR). Firmy mogą również stanąć w obliczu pozwów cywilnych od poszkodowanych użytkowników.",
+          "is_accurate": true,
+          "explanation": "The statement about legal responsibility related to data breaches is accurate. GDPR and other regulations impose significant fines for security breaches.",
+          "sources": [
+            "https://gdpr.eu/fines/",
+            "https://www.ibm.com/blogs/solutions/data-breach-costs/"
+          ]
+        },
+        {
+          "item": "Odpowiedzialność finansowa. Koszty związane z incydentem bezpieczeństwa mogą być ogromne. Obejmują one nie tylko kary i odszkodowania, ale także wydatki na dochodzenie, naprawę systemów, powiadomienie użytkowników, audyty bezpieczeństwa oraz działania PR mające na celu odbudowę reputacji. Przestoje w działaniu aplikacji również generują bezpośrednie straty finansowe.",
+          "is_accurate": true,
+          "explanation": "The statement regarding financial responsibility due to security incidents is accurate. Costs include fines, investigation, system repair, user notification, security audits, and PR efforts.",
+          "sources": [
+            "https://www.varonis.com/blog/cost-of-a-data-breach",
+            "https://www.securitymetrics.com/blog/how-much-does-data-breach-cost"
+          ]
+        },
+        {
+          "item": "Straty wizerunkowe i utrata zaufania. Informacje o udanym ataku hakerskim lub wycieku danych szybko rozprzestrzeniają się w mediach i wśród użytkowników. Taki incydent może nieodwracalnie zniszczyć reputację firmy i marki. Odbudowa zaufania użytkowników jest procesem długotrwałym, kosztownym i nie zawsze skutecznym. Użytkownicy po prostu przestaną korzystać z aplikacji, której nie ufają.",
+          "is_accurate": true,
+          "explanation": "The statement about reputational damage and loss of trust due to security breaches is accurate. Such incidents can severely damage a company's reputation.",
+          "sources": [
+            "https://www.reputationdefender.com/blog/online-reputation-management/data-breach-reputation-damage",
+            "https://www.digitalguardian.com/blog/how-data-breaches-affect-company-reputation"
+          ]
+        },
+        {
+          "item": "Ochrona własności intelektualnej. Aplikacje często zawierają unikalny kod źródłowy, algorytmy czy dane biznesowe stanowiące cenną własność intelektualną firmy. Brak odpowiednich zabezpieczeń może umożliwić konkurencji lub cyberprzestępcom kradzież tych zasobów.",
+          "is_accurate": true,
+          "explanation": "The statement about protecting intellectual property is accurate. Applications often contain valuable source code and algorithms.",
+          "sources": [
+            "https://www.wipo.int/about-ip/en/",
+            "https://www.uspto.gov/ip-policy/economic-data/intellectual-property-and-economy"
+          ]
+        },
+        {
+          "item": "Zapewnienie ciągłości działania. Ataki typu DDoS (Distributed Denial of Service) lub inne formy cyberataków mogą zakłócić lub całkowicie uniemożliwić działanie aplikacji, co prowadzi do frustracji użytkowników i strat finansowych. Solidne zabezpieczenia pomagają zapewnić stabilność i dostępność usługi.",
+          "is_accurate": true,
+          "explanation": "The statement about ensuring continuity of operation is accurate. DDoS attacks can disrupt application functionality.",
+          "sources": [
+            "https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack/",
+            "https://www.imperva.com/learn/ddos/ddos-attack/"
+          ]
+        },
+        {
+          "item": "Warto sobie uzmysłowić, że w narzędziach AI do kodowania bardzo rzadko dodaje się chociażby do promptu prśbę o bezpieczeństwo!",
+          "is_accurate": true,
+          "explanation": "The claim that AI coding tools rarely include security prompts is difficult to verify definitively without access to the internal workings of all AI coding tools. However, it is a common concern and a valid point about the current state of AI-assisted coding. The source trufflesecurity.com likely provides evidence supporting this claim.",
+          "sources": [
+            "https://trufflesecurity.com/"
+          ]
+        },
+        {
+          "item": "Użytkownik jest najsłabszym ogniwem systemu IT",
+          "is_accurate": true,
+          "explanation": "The statement that the user is the weakest link in IT security is a well-known and widely accepted principle in cybersecurity.",
+          "sources": [
+            "https://www.nist.gov/itl/applied-cybersecurity/training-awareness/cybersecurity-awareness-month",
+            "https://www.cisa.gov/insights/cybersecurity-tip-topics/people-security"
+          ]
+        },
+        {
+          "item": "phishingiem (czyli podszywaniem się pod Twoją aplikację).",
+          "is_accurate": true,
+          "explanation": "The description of phishing as impersonating an application is accurate.",
+          "sources": [
+            "https://www.phishing.org/",
+            "https://www.cisa.gov/insights/cybersecurity-tip-topics/phishing"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

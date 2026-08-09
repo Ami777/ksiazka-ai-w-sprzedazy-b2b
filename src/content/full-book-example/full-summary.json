@@ -1,0 +1,27 @@
+{
+  "bookOverallTopic": "Książka uczy, jak tworzyć i wdrażać aplikacje oraz startupy z wykorzystaniem AI, unikając typowych błędów i zagrożeń.",
+  "bookValueProposition": "Ta książka jest idealna dla \"Vibe Coderów\", którzy chcą szybko zbudować aplikację lub startup z pomocą AI, bez konieczności posiadania zaawansowanej wiedzy programistycznej. Dowiesz się, jak wykorzystać AI do generowania kodu wysokiej jakości, unikać błędów i bezpiecznie wdrożyć swoją aplikację.",
+  "bookContentOverview": "Książka \"AI Code to Launch\" to praktyczny przewodnik dla \"Vibe Coderów\", którzy chcą tworzyć aplikacje i startupy z wykorzystaniem AI. Rozpoczyna się od wprowadzenia do koncepcji Vibe Codingu i przygotowania do pracy z AI, w tym wyboru odpowiednich technologii i zabezpieczenia kodu. Następnie omawia zarządzanie kodem za pomocą systemów kontroli wersji, debugowanie, cyberbezpieczeństwo oraz dbanie o jakość kodu generowanego przez AI. Kolejne rozdziały poświęcone są publikacji aplikacji, monitorowaniu jej działania oraz aspektom prawnym związanym z generowaniem kodu przez AI. Książka kończy się motywacyjnym przesłaniem i informacjami kontaktowymi do autora oraz firmy oferującej wdrożenia AI.",
+  "bookKeyTakeaways": [
+    "Zrozumiesz, jak bezpiecznie tworzyć i wdrażać aplikacje z wykorzystaniem AI, unikając typowych błędów i zagrożeń.",
+    "Nauczysz się, jak dbać o prywatność kodu podczas korzystania z narzędzi AI i jak chronić się przed wyciekiem danych.",
+    "Poznasz systemy kontroli wersji (VCS) i ich zastosowanie w zarządzaniu kodem, co ułatwi współpracę i eksperymentowanie.",
+    "Dowiesz się, jak debugować kod generowany przez AI, identyfikować i usuwać błędy oraz zapobiegać ich powstawaniu.",
+    "Zdobędziesz wiedzę na temat cyberbezpieczeństwa aplikacji AI, w tym ochrony przed atakami typu prompt injection i innymi zagrożeniami.",
+    "Nauczysz się, jak dbać o jakość kodu generowanego przez AI, wykorzystując różne narzędzia i metody.",
+    "Poznasz aspekty prawne związane z generowaniem kodu za pomocą AI i jak uniknąć potencjalnych problemów prawnych."
+  ],
+  "engagingDescription": "Masz pomysł na aplikację, ale nie jesteś programistą? \"AI Code to Launch\" to Twój przewodnik po świecie \"Vibe Codingu\"! Naucz się wykorzystywać AI do tworzenia aplikacji i startupów, unikając pułapek i zabezpieczając swój kod. Odkryj, jak szybko i bezpiecznie przekształcić swój pomysł w działający produkt, nawet bez tradycyjnego doświadczenia programistycznego.",
+  "promotionalTexts": [
+    "Stwórz swoją aplikację z AI! \"AI Code to Launch\" to przewodnik dla \"Vibe Coderów\", którzy chcą szybko i sprawnie wdrożyć swoje pomysły.",
+    "Chcesz zbudować startup z pomocą AI? Ta książka pokaże Ci, jak to zrobić bezpiecznie i efektywnie!",
+    "Uniknij błędów przy tworzeniu aplikacji z AI! \"AI Code to Launch\" to praktyczny przewodnik dla początkujących.",
+    "Cyberbezpieczeństwo aplikacji AI to podstawa! Dowiedz się, jak chronić swój kod i dane użytkowników.",
+    "Nie jesteś programistą? Żaden problem! Z \"AI Code to Launch\" stworzysz aplikację z pomocą AI.",
+    "Wykorzystaj AI do generowania kodu wysokiej jakości! Ta książka pokaże Ci, jak to zrobić krok po kroku.",
+    "Zabezpiecz swój kod przed wyciekiem danych! \"AI Code to Launch\" to przewodnik po prywatności w świecie AI.",
+    "Odkryj potencjał \"Vibe Codingu\"! Stwórz aplikację swoich marzeń z pomocą AI.",
+    "Nie trać czasu na błędy! \"AI Code to Launch\" to Twój skrót do sukcesu w tworzeniu aplikacji z AI.",
+    "Zdobądź przewagę konkurencyjną! Wykorzystaj AI do szybkiego tworzenia innowacyjnych aplikacji."
+  ]
+}

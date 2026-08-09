@@ -1,0 +1,47 @@
+{
+  "updatedAt": "2025-03-31T20:16:35.126Z",
+  "hash": "d4708ffc",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "VCS rejestruje każdą modyfikację w plikach wraz z komentarzem opisującym, co zostało zmienione i dlaczego. Możesz przeglądać historię zmian, aby zrozumieć ewolucję projektu i co było robione w przeszłości.",
+          "is_accurate": true,
+          "explanation": "The statement accurately describes the core function of a Version Control System (VCS) in tracking changes. VCS tools like Git record modifications to files, along with associated metadata such as timestamps and commit messages, enabling users to understand the evolution of a project.",
+          "sources": [
+            "https://git-scm.com/book/en/v2/Getting-Started-What-is-Version-Control%3F",
+            "https://www.atlassian.com/git/tutorials/what-is-version-control"
+          ]
+        },
+        {
+          "item": "VCS przechowuje migawki wszystkich wersji plików. Możesz w dowolnym momencie przywrócić pliki lub cały projekt do wcześniejszego stanu.",
+          "is_accurate": true,
+          "explanation": "This statement accurately reflects the rollback capabilities of a VCS. Version control systems store snapshots of files at different points in time, allowing users to revert to previous states if necessary.",
+          "sources": [
+            "https://git-scm.com/book/en/v2/Getting-Started-What-is-Version-Control%3F",
+            "https://www.atlassian.com/git/tutorials/undoing-changes"
+          ]
+        },
+        {
+          "item": "Repozytorium VCS (np. na platformie takiej jak GitHub, o której więcej pod spodem) przechowuje kopię całego projektu. Nawet jeśli coś stanie się z Twoim komputerem, możesz odzyskać wszystkie dane z repozytorium.",
+          "is_accurate": true,
+          "explanation": "The statement accurately describes the backup and recovery functionality of a VCS. By storing a copy of the project in a repository, VCS provides a mechanism for recovering data in case of local data loss.",
+          "sources": [
+            "https://docs.github.com/en/get-started/quickstart/github-as-a-backup",
+            "https://www.perforce.com/blog/vcs/benefits-version-control"
+          ]
+        },
+        {
+          "item": "VCS umożliwia tworzenie gałęzi (branch). Gałąź to kopia projektu, na której możesz wprowadzać zmiany bez wpływu na główną linię rozwoju (tzw. \"master\" lub \"main\" branch).",
+          "is_accurate": true,
+          "explanation": "The statement accurately describes the branching feature of VCS. Branching allows developers to create isolated copies of the project, enabling experimentation without affecting the main codebase.",
+          "sources": [
+            "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+            "https://www.atlassian.com/git/tutorials/using-branches"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

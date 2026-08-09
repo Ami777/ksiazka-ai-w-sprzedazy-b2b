@@ -1,0 +1,18 @@
+{
+  "updatedAt": "2025-03-31T21:11:35.611Z",
+  "hash": "e31c02b0",
+  "data": {
+    "overallTopic": "Rozdział omawia systemy kontroli wersji (VCS) i ich zastosowanie w zarządzaniu kodem.",
+    "valueProposition": "Dowiesz się, jak systemy kontroli wersji pomagają w zarządzaniu zmianami w kodzie, umożliwiają bezpieczne eksperymentowanie i ułatwiają współpracę. Zrozumiesz, dlaczego warto korzystać z VCS od samego początku projektu, aby uniknąć problemów i straty czasu.",
+    "contentOverview": "Rozdział wprowadza do systemów kontroli wersji (VCS), wyjaśniając ich działanie i korzyści. Opisuje, jak VCS pomaga w zarządzaniu zmianami w plikach, umożliwia powrót do poprzednich wersji i ułatwia współpracę. Podkreśla, że VCS jest jak \"maszyna czasu\" dla projektów, zachowując każdą wersję i ułatwiając zorganizowany rozwój. Wspomina o Git jako standardzie branżowym do przechowywania kodu.",
+    "keyPoints": [
+      "System kontroli wersji (VCS) pomaga w zarządzaniu zmianami w plikach w czasie.",
+      "VCS śledzi modyfikacje w kodzie, dokumentach i innych zasobach cyfrowych, umożliwiając powrót do poprzednich wersji i porównywanie zmian.",
+      "VCS rejestruje historię zmian, umożliwiając zrozumienie, kto wprowadził konkretne modyfikacje, kiedy zostały one wprowadzone i dlaczego.",
+      "VCS zapewnia zabezpieczenie, umożliwiając powrót do poprzednich wersji w razie problemów.",
+      "VCS ułatwia eksperymentowanie poprzez tworzenie gałęzi.",
+      "VCS poprawia przejrzystość i odpowiedzialność, śledząc każdą zmianę wprowadzoną w projekcie.",
+      "Git jest aktualnym standardem branży do przechowywania kodu."
+    ]
+  }
+}

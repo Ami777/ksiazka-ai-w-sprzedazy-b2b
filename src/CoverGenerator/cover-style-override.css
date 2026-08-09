@@ -1,0 +1,52 @@
+@media print {
+    @page {
+        size: 426mm 260.35mm;
+        margin: 0;
+    }
+
+    body {
+        background-color: white;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
+
+#book-full-cover {
+    background: url("/size/cover.png");
+    background-size: cover;
+}
+
+html, body, #book-full-cover {
+    margin: 0;
+    padding: 0;
+    width: 426mm;
+    height: 260.35mm;
+    overflow: hidden;
+}
+
+#book-cover-front, #book-cover-back, #book-cover-spine {
+    position: relative;
+    transition: all 0.2s;
+}
+
+#book-cover-front:hover, #book-cover-back:hover, #book-cover-spine:hover {
+    opacity: 0.2;
+    background: #4f1d66;
+}
+
+#book-cover-front, #book-cover-back {
+    width: calc(203.2mm + 3.17mm * 2);
+    z-index: 1;
+}
+
+#book-cover-back {
+}
+
+#book-cover-spine {
+    width: 13.61mm;
+    z-index: 1;
+}
+
+.full-background.full-abs {
+    height: 100%;
+}

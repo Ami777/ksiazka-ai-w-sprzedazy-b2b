@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2025-03-31T21:12:21.381Z",
+  "hash": "c51f3460",
+  "data": {
+    "overallTopic": "Rozdział poświęcony jest wykorzystaniu OWASP Cheatsheet do poprawy bezpieczeństwa aplikacji, szczególnie z użyciem asystentów kodowania AI.",
+    "valueProposition": "Dowiesz się, jak wykorzystać zbiór wskazówek OWASP Cheatsheet w połączeniu z asystentem AI, aby skutecznie analizować i zabezpieczać swoją aplikację przed potencjalnymi lukami bezpieczeństwa. Poznasz konkretne kroki, które możesz podjąć, aby zintegrować te zasoby i poprawić jakość kodu.",
+    "contentOverview": "Rozdział omawia projekt OWASP Cheatsheet, zbiór wskazówek dotyczących bezpieczeństwa aplikacji internetowych. Opisuje, jak wykorzystać OWASP Cheatsheet z asystentem kodowania AI, który umożliwia dołączanie i rozumienie plików, aby poprawić bezpieczeństwo aplikacji. Przedstawiono konkretne kroki, jak pobrać odpowiedni plik z repozytorium OWASP i użyć go w połączeniu z promptem w asystencie AI do analizy luk bezpieczeństwa.",
+    "keyPoints": [
+      "OWASP Cheatsheet to zbiór praktycznych wskazówek dotyczących bezpieczeństwa aplikacji webowych.",
+      "OWASP jest otwartą społecznością zajmującą się bezpieczeństwem aplikacji internetowych, oferującą darmowe materiały.",
+      "OWASP Cheatsheet Series zawiera podpowiedzi i rozwiązania dla wielu języków, technologii i frameworków.",
+      "Można wykorzystać OWASP Cheatsheet z asystentem AI, dołączając plik z odpowiednimi wskazówkami i używając promptu do analizy bezpieczeństwa aplikacji."
+    ]
+  }
+}

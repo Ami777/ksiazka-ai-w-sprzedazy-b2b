@@ -1,0 +1,140 @@
+{
+  "updatedAt": "2025-03-31T20:16:02.395Z",
+  "hash": "7f22f837",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Na koniec zostawiam Cię z gotową checklistą. Możesz sprawdzić, czy każdy z tych elementów jest spełniony, jeszcze zanim wystartujesz w świat. Tak unikniesz kłopotów!",
+          "is_accurate": true,
+          "explanation": "The statement introduces a security checklist for users to ensure their systems are secure before launching, which is a common practice in cybersecurity. This is a general statement and doesn't contain specific factual claims that can be verified as true or false. It's more of an advisory statement.",
+          "sources": []
+        },
+        {
+          "item": "Nie krępuj się i zaznaczaj w książce, które elementy masz już załatwione - od tego jest. Jeżeli wolisz - pod linkiem i kodem QR znajdziesz interaktywną wersję, która na Twoim urządzeniu zapisuje, gdzie już jesteś.",
+          "is_accurate": true,
+          "explanation": "This statement is an instruction to the reader to use the book to mark completed items or to use an interactive version via a link and QR code. This is a statement about the book's features and doesn't contain factual claims that can be verified as true or false.",
+          "sources": []
+        },
+        {
+          "item": "Stwórz odpowiednie informacje na temat phishingu oraz poinformuj użytkowników, jak będzie przebiegała komunikacja.",
+          "is_accurate": true,
+          "explanation": "This checklist item suggests creating information about phishing and informing users about communication protocols. This is a standard security recommendation. Many sources confirm the importance of user education regarding phishing and clear communication channels.",
+          "sources": [
+            "https://www.cisa.gov/insights/stop-think-connect/phishing",
+            "https://www.microsoft.com/en-us/security/blog/2023/02/08/how-to-educate-your-employees-about-phishing-attacks/"
+          ]
+        },
+        {
+          "item": "Upewnij się, że nie ufasz danym pochodzącym od użytkowników i odpowiednio je zabezpieczasz.",
+          "is_accurate": true,
+          "explanation": "This checklist item emphasizes the importance of validating and sanitizing user-provided data to prevent security vulnerabilities. This is a fundamental principle in secure software development.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/2017/A1_2017-Injection",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html"
+          ]
+        },
+        {
+          "item": "Nie przechowuj haseł użytkowników w niebezpieczny sposób, stosuj odpowiednie algorytmy hashowania z solą.",
+          "is_accurate": true,
+          "explanation": "This checklist item advises using appropriate hashing algorithms with salt for storing user passwords. This is a crucial security measure to protect against password breaches.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/2017/A7_2017-Missing_Function_Level_Access_Control",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+          ]
+        },
+        {
+          "item": "Zwróć uwagę, czy błędy nie obnażają zbyt wiele informacji publicznie.",
+          "is_accurate": true,
+          "explanation": "This checklist item warns against exposing too much information in error messages. Detailed error messages can reveal sensitive information to attackers.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/A7_2021-Identification_Failures/",
+            "https://owasp.org/www-project-top-ten/A07_2021-Identification_and_Authentication_Failures/"
+          ]
+        },
+        {
+          "item": "Ogranicz ilość informacji przesyłanych publicznie, w tym na Twój frontend.",
+          "is_accurate": true,
+          "explanation": "This checklist item advises limiting the amount of information transmitted publicly, including to the frontend. This helps prevent data leaks.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/A5_2021-Security_Misconfiguration/",
+            "https://owasp.org/www-project-top-ten/A05_2021-Security_Misconfiguration/"
+          ]
+        },
+        {
+          "item": "Upewnij się, że logujesz wszystkie kluczowe elementy i działania w aplikacji oraz że monitorujesz jej działanie.",
+          "is_accurate": true,
+          "explanation": "This checklist item recommends enabling professional logging and monitoring to track key events and application behavior. This is essential for security auditing and incident response.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/A09_2021-Security_Logging_and_Monitoring_Failures/",
+            "https://owasp.org/www-project-top-ten/A10_2021-Server-Side_Request_Forgery_(SSRF)/"
+          ]
+        },
+        {
+          "item": "Nigdy nie przechowuj własnych haseł, kluczy i tokenów w kodzie. Stosuj do tego minimalnie zmienne środowiskowe.",
+          "is_accurate": true,
+          "explanation": "This checklist item advises against storing sensitive data like passwords, keys, and tokens directly in the code and recommends using environment variables instead. This is a standard security practice.",
+          "sources": [
+            "https://12factor.net/config",
+            "https://owasp.org/www-project-top-ten/A05_2021-Security_Misconfiguration/"
+          ]
+        },
+        {
+          "item": "Dodaj w aplikacji odpowiednie nagłówki tak, aby przeglądarka klienta dodatkowo zabezpieczyła Twoją aplikację.",
+          "is_accurate": true,
+          "explanation": "This checklist item recommends adding security headers to the application to enhance client-side security. Security headers can help prevent various attacks.",
+          "sources": [
+            "https://owasp.org/www-project-secure-headers/",
+            "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html"
+          ]
+        },
+        {
+          "item": "Upewnij się, że aplikacja jest odporna na zmasowane ataki, dzięki odpowiednim limitom. Sprawdź, czy krytyczne akcje, jak logowanie czy odzyskiwanie hasła, mają bardzo restrykcyjną ilość prób.",
+          "is_accurate": true,
+          "explanation": "This checklist item advises setting limits to protect against mass attacks, such as limiting login attempts or password recovery attempts. Rate limiting is a common security measure.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/A04_2021-Insecure_Design/",
+            "https://owasp.org/www-project-top-ten/A07_2017-Missing_Function_Level_Access_Control"
+          ]
+        },
+        {
+          "item": "Wykonaj audyt aktualności wszystkich zewnętrznych narzędzi, paczek, komponentów i innych bibliotek.",
+          "is_accurate": true,
+          "explanation": "This checklist item recommends auditing and updating external tools, packages, components, and libraries to address vulnerabilities. This is a crucial part of maintaining application security.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/A06_2021-Vulnerable_and_Outdated_Components/",
+            "https://owasp.org/www-project-top-ten/A9_2017-Using_Components_with_Known_Vulnerabilities"
+          ]
+        },
+        {
+          "item": "Jeżeli Twoja aplikacja integruje się z AI lub LLMami, to upewnij się, że przeciwdziałasz atakom specyficznym dla nich, jak prompt injection.",
+          "is_accurate": true,
+          "explanation": "This checklist item advises securing AI integrations against attacks like prompt injection. This is a specific security concern for applications using AI or LLMs.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://owasp.org/www-project-top-ten/assets/PDF/OWASP%20Top%2010%20for%20LLM%20Applications%20-%202023.pdf"
+          ]
+        },
+        {
+          "item": "Wykorzystaj narzędzie ZAP, aby sprawdzić, czy Twój backend i frontend są bezpieczne.",
+          "is_accurate": true,
+          "explanation": "This checklist item suggests using ZAP (Zed Attack Proxy) to check the security of the backend and frontend. ZAP is a popular open-source web application security scanner.",
+          "sources": [
+            "https://www.zaproxy.org/"
+          ]
+        },
+        {
+          "item": "Wykorzystaj narzędzia takie jak ab, LOIC, Hulk, aby sprawdzić, czy Twoje aplikacje są odporne na zmasowane ataki.",
+          "is_accurate": true,
+          "explanation": "This checklist item suggests using tools like ab (ApacheBench), LOIC (Low Orbit Ion Cannon), and Hulk to test the application's resistance to brute force, DoS, and DDoS attacks. These are common tools for stress testing and security assessment.",
+          "sources": [
+            "https://httpd.apache.org/docs/2.4/programs/ab/",
+            "https://security.stackexchange.com/questions/4014/is-loic-illegal",
+            "https://github.com/grafov/hulk"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

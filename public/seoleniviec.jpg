@@ -1,0 +1,2219 @@
+estedSymbol) {
+                            return true;
+                        }
+                    }
+                    return ts.forEachChild(child, visit);
+                });
+                if (isUsed) {
+                    return true;
+                }
+                node = node.parent;
+            }
+            return false;
+        }
+        function checkDoStatement(node) {
+            checkGrammarStatementInAmbientContext(node);
+            checkSourceElement(node.statement);
+            checkTruthinessExpression(node.expression);
+        }
+        function checkWhileStatement(node) {
+            checkGrammarStatementInAmbientContext(node);
+            checkTruthinessExpression(node.expression);
+            checkSourceElement(node.statement);
+        }
+        function checkTruthinessOfType(type, node) {
+            if (type.flags & 16384) {
+                error(node, ts.Diagnostics.An_expression_of_type_void_cannot_be_tested_for_truthiness);
+            }
+            return type;
+        }
+        function checkTruthinessExpression(node, checkMode) {
+            return checkTruthinessOfType(checkExpression(node, checkMode), node);
+        }
+        function checkForStatement(node) {
+            if (!checkGrammarStatementInAmbientContext(node)) {
+                if (node.initializer && node.initializer.kind === 258) {
+                    checkGrammarVariableDeclarationList(node.initializer);
+                }
+            }
+            if (node.initializer) {
+                if (node.initializer.kind === 258) {
+                    ts.forEach(node.initializer.declarations, checkVariableDeclaration);
+                }
+                else {
+                    checkExpression(node.initializer);
+                }
+            }
+            if (node.condition)
+                checkTruthinessExpression(node.condition);
+            if (node.incrementor)
+                checkExpression(node.incrementor);
+            checkSourceElement(node.statement);
+            if (node.locals) {
+                registerForUnusedIdentifiersCheck(node);
+            }
+        }
+        function checkForOfStatement(node) {
+            checkGrammarForInOrForOfStatement(node);
+            var container = ts.getContainingFunctionOrClassStaticBlock(node);
+            if (node.awaitModifier) {
+                if (container && ts.isClassStaticBlockDeclaration(container)) {
+                    grammarErrorOnNode(node.awaitModifier, ts.Diagnostics.For_await_loops_cannot_be_used_inside_a_class_static_block);
+                }
+                else {
+                    var functionFlags = ts.getFunctionFlags(container);
+                    if ((functionFlags & (4 | 2)) === 2 && languageVersion < 99) {
+                        checkExternalEmitHelpers(node, 16384);
+                    }
+                }
+            }
+            else if (compilerOptions.downlevelIteration && languageVersion < 2) {
+                checkExternalEmitHelpers(node, 256);
+            }
+            if (node.initializer.kind === 258) {
+                checkForInOrForOfVariableDeclaration(node);
+            }
+            else {
+                var varExpr = node.initializer;
+                var iteratedType = checkRightHandSideOfForOf(node);
+                if (varExpr.kind === 206 || varExpr.kind === 207) {
+                    checkDestructuringAssignment(varExpr, iteratedType || errorType);
+                }
+                else {
+                    var leftType = checkExpression(varExpr);
+                    checkReferenceExpression(varExpr, ts.Diagnostics.The_left_hand_side_of_a_for_of_statement_must_be_a_variable_or_a_property_access, ts.Diagnostics.The_left_hand_side_of_a_for_of_statement_may_not_be_an_optional_property_access);
+                    if (iteratedType) {
+                        checkTypeAssignableToAndOptionallyElaborate(iteratedType, leftType, varExpr, node.expression);
+                    }
+                }
+            }
+            checkSourceElement(node.statement);
+            if (node.locals) {
+                registerForUnusedIdentifiersCheck(node);
+            }
+        }
+        function checkForInStatement(node) {
+            checkGrammarForInOrForOfStatement(node);
+            var rightType = getNonNullableTypeIfNeeded(checkExpression(node.expression));
+            if (node.initializer.kind === 258) {
+                var variable = node.initializer.declarations[0];
+                if (variable && ts.isBindingPattern(variable.name)) {
+                    error(variable.name, ts.Diagnostics.The_left_hand_side_of_a_for_in_statement_cannot_be_a_destructuring_pattern);
+                }
+                checkForInOrForOfVariableDeclaration(node);
+            }
+            else {
+                var varExpr = node.initializer;
+                var leftType = checkExpression(varExpr);
+                if (varExpr.kind === 206 || varExpr.kind === 207) {
+                    error(varExpr, ts.Diagnostics.The_left_hand_side_of_a_for_in_statement_cannot_be_a_destructuring_pattern);
+                }
+                else if (!isTypeAssignableTo(getIndexTypeOrString(rightType), leftType)) {
+                    error(varExpr, ts.Diagnostics.The_left_hand_side_of_a_for_in_statement_must_be_of_type_string_or_any);
+                }
+                else {
+                    checkReferenceExpression(varExpr, ts.Diagnostics.The_left_hand_side_of_a_for_in_statement_must_be_a_variable_or_a_property_access, ts.Diagnostics.The_left_hand_side_of_a_for_in_statement_may_not_be_an_optional_property_access);
+                }
+            }
+            if (rightType === neverType || !isTypeAssignableToKind(rightType, 67108864 | 58982400)) {
+                error(node.expression, ts.Diagnostics.The_right_hand_side_of_a_for_in_statement_must_be_of_type_any_an_object_type_or_a_type_parameter_but_here_has_type_0, typeToString(rightType));
+            }
+            checkSourceElement(node.statement);
+            if (node.locals) {
+                registerForUnusedIdentifiersCheck(node);
+            }
+        }
+        function checkForInOrForOfVariableDeclaration(iterationStatement) {
+            var variableDeclarationList = iterationStatement.initializer;
+            if (variableDeclarationList.declarations.length >= 1) {
+                var decl = variableDeclarationList.declarations[0];
+                checkVariableDeclaration(decl);
+            }
+        }
+        function checkRightHandSideOfForOf(statement) {
+            var use = statement.awaitModifier ? 15 : 13;
+            return checkIteratedTypeOrElementType(use, checkNonNullExpression(statement.expression), undefinedType, statement.expression);
+        }
+        function checkIteratedTypeOrElementType(use, inputType, sentType, errorNode) {
+            if (isTypeAny(inputType)) {
+                return inputType;
+            }
+            return getIteratedTypeOrElementType(use, inputType, sentType, errorNode, true) || anyType;
+        }
+        function getIteratedTypeOrElementType(use, inputType, sentType, errorNode, checkAssignability) {
+            var allowAsyncIterables = (use & 2) !== 0;
+            if (inputType === neverType) {
+                reportTypeNotIterableError(errorNode, inputType, allowAsyncIterables);
+                return undefined;
+            }
+            var uplevelIteration = languageVersion >= 2;
+            var downlevelIteration = !uplevelIteration && compilerOptions.downlevelIteration;
+            var possibleOutOfBounds = compilerOptions.noUncheckedIndexedAccess && !!(use & 128);
+            if (uplevelIteration || downlevelIteration || allowAsyncIterables) {
+                var iterationTypes = getIterationTypesOfIterable(inputType, use, uplevelIteration ? errorNode : undefined);
+                if (checkAssignability) {
+                    if (iterationTypes) {
+                        var diagnostic = use & 8 ? ts.Diagnostics.Cannot_iterate_value_because_the_next_method_of_its_iterator_expects_type_1_but_for_of_will_always_send_0 :
+                            use & 32 ? ts.Diagnostics.Cannot_iterate_value_because_the_next_method_of_its_iterator_expects_type_1_but_array_spread_will_always_send_0 :
+                                use & 64 ? ts.Diagnostics.Cannot_iterate_value_because_the_next_method_of_its_iterator_expects_type_1_but_array_destructuring_will_always_send_0 :
+                                    use & 16 ? ts.Diagnostics.Cannot_delegate_iteration_to_value_because_the_next_method_of_its_iterator_expects_type_1_but_the_containing_generator_will_always_send_0 :
+                                        undefined;
+                        if (diagnostic) {
+                            checkTypeAssignableTo(sentType, iterationTypes.nextType, errorNode, diagnostic);
+                        }
+                    }
+                }
+                if (iterationTypes || uplevelIteration) {
+                    return possibleOutOfBounds ? includeUndefinedInIndexSignature(iterationTypes && iterationTypes.yieldType) : (iterationTypes && iterationTypes.yieldType);
+                }
+            }
+            var arrayType = inputType;
+            var reportedError = false;
+            var hasStringConstituent = false;
+            if (use & 4) {
+                if (arrayType.flags & 1048576) {
+                    var arrayTypes = inputType.types;
+                    var filteredTypes = ts.filter(arrayTypes, function (t) { return !(t.flags & 402653316); });
+                    if (filteredTypes !== arrayTypes) {
+                        arrayType = getUnionType(filteredTypes, 2);
+                    }
+                }
+                else if (arrayType.flags & 402653316) {
+                    arrayType = neverType;
+                }
+                hasStringConstituent = arrayType !== inputType;
+                if (hasStringConstituent) {
+                    if (languageVersion < 1) {
+                        if (errorNode) {
+                            error(errorNode, ts.Diagnostics.Using_a_string_in_a_for_of_statement_is_only_supported_in_ECMAScript_5_and_higher);
+                            reportedError = true;
+                        }
+                    }
+                    if (arrayType.flags & 131072) {
+                        return possibleOutOfBounds ? includeUndefinedInIndexSignature(stringType) : stringType;
+                    }
+                }
+            }
+            if (!isArrayLikeType(arrayType)) {
+                if (errorNode && !reportedError) {
+                    var allowsStrings = !!(use & 4) && !hasStringConstituent;
+                    var _a = getIterationDiagnosticDetails(allowsStrings, downlevelIteration), defaultDiagnostic = _a[0], maybeMissingAwait = _a[1];
+                    errorAndMaybeSuggestAwait(errorNode, maybeMissingAwait && !!getAwaitedTypeOfPromise(arrayType), defaultDiagnostic, typeToString(arrayType));
+                }
+                return hasStringConstituent ? possibleOutOfBounds ? includeUndefinedInIndexSignature(stringType) : stringType : undefined;
+            }
+            var arrayElementType = getIndexTypeOfType(arrayType, numberType);
+            if (hasStringConstituent && arrayElementType) {
+                if (arrayElementType.flags & 402653316 && !compilerOptions.noUncheckedIndexedAccess) {
+                    return stringType;
+                }
+                return getUnionType(possibleOutOfBounds ? [arrayElementType, stringType, undefinedType] : [arrayElementType, stringType], 2);
+            }
+            return (use & 128) ? includeUndefinedInIndexSignature(arrayElementType) : arrayElementType;
+            function getIterationDiagnosticDetails(allowsStrings, downlevelIteration) {
+                var _a;
+                if (downlevelIteration) {
+                    return allowsStrings
+                        ? [ts.Diagnostics.Type_0_is_not_an_array_type_or_a_string_type_or_does_not_have_a_Symbol_iterator_method_that_returns_an_iterator, true]
+                        : [ts.Diagnostics.Type_0_is_not_an_array_type_or_does_not_have_a_Symbol_iterator_method_that_returns_an_iterator, true];
+                }
+                var yieldType = getIterationTypeOfIterable(use, 0, inputType, undefined);
+                if (yieldType) {
+                    return [ts.Diagnostics.Type_0_can_only_be_iterated_through_when_using_the_downlevelIteration_flag_or_with_a_target_of_es2015_or_higher, false];
+                }
+                if (isES2015OrLaterIterable((_a = inputType.symbol) === null || _a === void 0 ? void 0 : _a.escapedName)) {
+                    return [ts.Diagnostics.Type_0_can_only_be_iterated_through_when_using_the_downlevelIteration_flag_or_with_a_target_of_es2015_or_higher, true];
+                }
+                return allowsStrings
+                    ? [ts.Diagnostics.Type_0_is_not_an_array_type_or_a_string_type, true]
+                    : [ts.Diagnostics.Type_0_is_not_an_array_type, true];
+            }
+        }
+        function isES2015OrLaterIterable(n) {
+            switch (n) {
+                case "Float32Array":
+                case "Float64Array":
+                case "Int16Array":
+                case "Int32Array":
+                case "Int8Array":
+                case "NodeList":
+                case "Uint16Array":
+                case "Uint32Array":
+                case "Uint8Array":
+                case "Uint8ClampedArray":
+                    return true;
+            }
+            return false;
+        }
+        function getIterationTypeOfIterable(use, typeKind, inputType, errorNode) {
+            if (isTypeAny(inputType)) {
+                return undefined;
+            }
+            var iterationTypes = getIterationTypesOfIterable(inputType, use, errorNode);
+            return iterationTypes && iterationTypes[getIterationTypesKeyFromIterationTypeKind(typeKind)];
+        }
+        function createIterationTypes(yieldType, returnType, nextType) {
+            if (yieldType === void 0) { yieldType = neverType; }
+            if (returnType === void 0) { returnType = neverType; }
+            if (nextType === void 0) { nextType = unknownType; }
+            if (yieldType.flags & 67359327 &&
+                returnType.flags & (1 | 131072 | 2 | 16384 | 32768) &&
+                nextType.flags & (1 | 131072 | 2 | 16384 | 32768)) {
+                var id = getTypeListId([yieldType, returnType, nextType]);
+                var iterationTypes = iterationTypesCache.get(id);
+                if (!iterationTypes) {
+                    iterationTypes = { yieldType: yieldType, returnType: returnType, nextType: nextType };
+                    iterationTypesCache.set(id, iterationTypes);
+                }
+                return iterationTypes;
+            }
+            return { yieldType: yieldType, returnType: returnType, nextType: nextType };
+        }
+        function combineIterationTypes(array) {
+            var yieldTypes;
+            var returnTypes;
+            var nextTypes;
+            for (var _i = 0, array_11 = array; _i < array_11.length; _i++) {
+                var iterationTypes = array_11[_i];
+                if (iterationTypes === undefined || iterationTypes === noIterationTypes) {
+                    continue;
+                }
+                if (iterationTypes === anyIterationTypes) {
+                    return anyIterationTypes;
+                }
+                yieldTypes = ts.append(yieldTypes, iterationTypes.yieldType);
+                returnTypes = ts.append(returnTypes, iterationTypes.returnType);
+                nextTypes = ts.append(nextTypes, iterationTypes.nextType);
+            }
+            if (yieldTypes || returnTypes || nextTypes) {
+                return createIterationTypes(yieldTypes && getUnionType(yieldTypes), returnTypes && getUnionType(returnTypes), nextTypes && getIntersectionType(nextTypes));
+            }
+            return noIterationTypes;
+        }
+        function getCachedIterationTypes(type, cacheKey) {
+            return type[cacheKey];
+        }
+        function setCachedIterationTypes(type, cacheKey, cachedTypes) {
+            return type[cacheKey] = cachedTypes;
+        }
+        function getIterationTypesOfIterable(type, use, errorNode) {
+            var _a, _b;
+            if (isTypeAny(type)) {
+                return anyIterationTypes;
+            }
+            if (!(type.flags & 1048576)) {
+                var errorOutputContainer = errorNode ? { errors: undefined } : undefined;
+                var iterationTypes_1 = getIterationTypesOfIterableWorker(type, use, errorNode, errorOutputContainer);
+                if (iterationTypes_1 === noIterationTypes) {
+                    if (errorNode) {
+                        var rootDiag = reportTypeNotIterableError(errorNode, type, !!(use & 2));
+                        if (errorOutputContainer === null || errorOutputContainer === void 0 ? void 0 : errorOutputContainer.errors) {
+                            ts.addRelatedInfo.apply(void 0, __spreadArray([rootDiag], errorOutputContainer.errors, false));
+                        }
+                    }
+                    return undefined;
+                }
+                else if ((_a = errorOutputContainer === null || errorOutputContainer === void 0 ? void 0 : errorOutputContainer.errors) === null || _a === void 0 ? void 0 : _a.length) {
+                    for (var _i = 0, _c = errorOutputContainer.errors; _i < _c.length; _i++) {
+                        var diag = _c[_i];
+                        diagnostics.add(diag);
+                    }
+                }
+                return iterationTypes_1;
+            }
+            var cacheKey = use & 2 ? "iterationTypesOfAsyncIterable" : "iterationTypesOfIterable";
+            var cachedTypes = getCachedIterationTypes(type, cacheKey);
+            if (cachedTypes)
+                return cachedTypes === noIterationTypes ? undefined : cachedTypes;
+            var allIterationTypes;
+            for (var _d = 0, _e = type.types; _d < _e.length; _d++) {
+                var constituent = _e[_d];
+                var errorOutputContainer = errorNode ? { errors: undefined } : undefined;
+                var iterationTypes_2 = getIterationTypesOfIterableWorker(constituent, use, errorNode, errorOutputContainer);
+                if (iterationTypes_2 === noIterationTypes) {
+                    if (errorNode) {
+                        var rootDiag = reportTypeNotIterableError(errorNode, type, !!(use & 2));
+                        if (errorOutputContainer === null || errorOutputContainer === void 0 ? void 0 : errorOutputContainer.errors) {
+                            ts.addRelatedInfo.apply(void 0, __spreadArray([rootDiag], errorOutputContainer.errors, false));
+                        }
+                    }
+                    setCachedIterationTypes(type, cacheKey, noIterationTypes);
+                    return undefined;
+                }
+                else if ((_b = errorOutputContainer === null || errorOutputContainer === void 0 ? void 0 : errorOutputContainer.errors) === null || _b === void 0 ? void 0 : _b.length) {
+                    for (var _f = 0, _g = errorOutputContainer.errors; _f < _g.length; _f++) {
+                        var diag = _g[_f];
+                        diagnostics.add(diag);
+                    }
+                }
+                allIterationTypes = ts.append(allIterationTypes, iterationTypes_2);
+            }
+            var iterationTypes = allIterationTypes ? combineIterationTypes(allIterationTypes) : noIterationTypes;
+            setCachedIterationTypes(type, cacheKey, iterationTypes);
+            return iterationTypes === noIterationTypes ? undefined : iterationTypes;
+        }
+        function getAsyncFromSyncIterationTypes(iterationTypes, errorNode) {
+            if (iterationTypes === noIterationTypes)
+                return noIterationTypes;
+            if (iterationTypes === anyIterationTypes)
+                return anyIterationTypes;
+            var yieldType = iterationTypes.yieldType, returnType = iterationTypes.returnType, nextType = iterationTypes.nextType;
+            if (errorNode) {
+                getGlobalAwaitedSymbol(true);
+            }
+            return createIterationTypes(getAwaitedType(yieldType, errorNode) || anyType, getAwaitedType(returnType, errorNode) || anyType, nextType);
+        }
+        function getIterationTypesOfIterableWorker(type, use, errorNode, errorOutputContainer) {
+            if (isTypeAny(type)) {
+                return anyIterationTypes;
+            }
+            var noCache = false;
+            if (use & 2) {
+                var iterationTypes = getIterationTypesOfIterableCached(type, asyncIterationTypesResolver) ||
+                    getIterationTypesOfIterableFast(type, asyncIterationTypesResolver);
+                if (iterationTypes) {
+                    if (iterationTypes === noIterationTypes && errorNode) {
+                        noCache = true;
+                    }
+                    else {
+                        return use & 8 ?
+                            getAsyncFromSyncIterationTypes(iterationTypes, errorNode) :
+                            iterationTypes;
+                    }
+                }
+            }
+            if (use & 1) {
+                var iterationTypes = getIterationTypesOfIterableCached(type, syncIterationTypesResolver) ||
+                    getIterationTypesOfIterableFast(type, syncIterationTypesResolver);
+                if (iterationTypes) {
+                    if (iterationTypes === noIterationTypes && errorNode) {
+                        noCache = true;
+                    }
+                    else {
+                        if (use & 2) {
+                            if (iterationTypes !== noIterationTypes) {
+                                iterationTypes = getAsyncFromSyncIterationTypes(iterationTypes, errorNode);
+                                return noCache ? iterationTypes : setCachedIterationTypes(type, "iterationTypesOfAsyncIterable", iterationTypes);
+                            }
+                        }
+                        else {
+                            return iterationTypes;
+                        }
+                    }
+                }
+            }
+            if (use & 2) {
+                var iterationTypes = getIterationTypesOfIterableSlow(type, asyncIterationTypesResolver, errorNode, errorOutputContainer, noCache);
+                if (iterationTypes !== noIterationTypes) {
+                    return iterationTypes;
+                }
+            }
+            if (use & 1) {
+                var iterationTypes = getIterationTypesOfIterableSlow(type, syncIterationTypesResolver, errorNode, errorOutputContainer, noCache);
+                if (iterationTypes !== noIterationTypes) {
+                    if (use & 2) {
+                        iterationTypes = getAsyncFromSyncIterationTypes(iterationTypes, errorNode);
+                        return noCache ? iterationTypes : setCachedIterationTypes(type, "iterationTypesOfAsyncIterable", iterationTypes);
+                    }
+                    else {
+                        return iterationTypes;
+                    }
+                }
+            }
+            return noIterationTypes;
+        }
+        function getIterationTypesOfIterableCached(type, resolver) {
+            return getCachedIterationTypes(type, resolver.iterableCacheKey);
+        }
+        function getIterationTypesOfGlobalIterableType(globalType, resolver) {
+            var globalIterationTypes = getIterationTypesOfIterableCached(globalType, resolver) ||
+                getIterationTypesOfIterableSlow(globalType, resolver, undefined, undefined, false);
+            return globalIterationTypes === noIterationTypes ? defaultIterationTypes : globalIterationTypes;
+        }
+        function getIterationTypesOfIterableFast(type, resolver) {
+            var globalType;
+            if (isReferenceToType(type, globalType = resolver.getGlobalIterableType(false)) ||
+                isReferenceToType(type, globalType = resolver.getGlobalIterableIteratorType(false))) {
+                var yieldType = getTypeArguments(type)[0];
+                var _a = getIterationTypesOfGlobalIterableType(globalType, resolver), returnType = _a.returnType, nextType = _a.nextType;
+                return setCachedIterationTypes(type, resolver.iterableCacheKey, createIterationTypes(resolver.resolveIterationType(yieldType, undefined) || yieldType, resolver.resolveIterationType(returnType, undefined) || returnType, nextType));
+            }
+            if (isReferenceToType(type, resolver.getGlobalGeneratorType(false))) {
+                var _b = getTypeArguments(type), yieldType = _b[0], returnType = _b[1], nextType = _b[2];
+                return setCachedIterationTypes(type, resolver.iterableCacheKey, createIterationTypes(resolver.resolveIterationType(yieldType, undefined) || yieldType, resolver.resolveIterationType(returnType, undefined) || returnType, nextType));
+            }
+        }
+        function getPropertyNameForKnownSymbolName(symbolName) {
+            var ctorType = getGlobalESSymbolConstructorSymbol(false);
+            var uniqueType = ctorType && getTypeOfPropertyOfType(getTypeOfSymbol(ctorType), ts.escapeLeadingUnderscores(symbolName));
+            return uniqueType && isTypeUsableAsPropertyName(uniqueType) ? getPropertyNameFromType(uniqueType) : "__@".concat(symbolName);
+        }
+        function getIterationTypesOfIterableSlow(type, resolver, errorNode, errorOutputContainer, noCache) {
+            var _a;
+            var method = getPropertyOfType(type, getPropertyNameForKnownSymbolName(resolver.iteratorSymbolName));
+            var methodType = method && !(method.flags & 16777216) ? getTypeOfSymbol(method) : undefined;
+            if (isTypeAny(methodType)) {
+                return noCache ? anyIterationTypes : setCachedIterationTypes(type, resolver.iterableCacheKey, anyIterationTypes);
+            }
+            var signatures = methodType ? getSignaturesOfType(methodType, 0) : undefined;
+            if (!ts.some(signatures)) {
+                return noCache ? noIterationTypes : setCachedIterationTypes(type, resolver.iterableCacheKey, noIterationTypes);
+            }
+            var iteratorType = getIntersectionType(ts.map(signatures, getReturnTypeOfSignature));
+            var iterationTypes = (_a = getIterationTypesOfIteratorWorker(iteratorType, resolver, errorNode, errorOutputContainer, noCache)) !== null && _a !== void 0 ? _a : noIterationTypes;
+            return noCache ? iterationTypes : setCachedIterationTypes(type, resolver.iterableCacheKey, iterationTypes);
+        }
+        function reportTypeNotIterableError(errorNode, type, allowAsyncIterables) {
+            var message = allowAsyncIterables
+                ? ts.Diagnostics.Type_0_must_have_a_Symbol_asyncIterator_method_that_returns_an_async_iterator
+                : ts.Diagnostics.Type_0_must_have_a_Symbol_iterator_method_that_returns_an_iterator;
+            var suggestAwait = !!getAwaitedTypeOfPromise(type)
+                || (!allowAsyncIterables &&
+                    ts.isForOfStatement(errorNode.parent) &&
+                    errorNode.parent.expression === errorNode &&
+                    getGlobalAsyncIterableType(false) !== emptyGenericType &&
+                    isTypeAssignableTo(type, getGlobalAsyncIterableType(false)));
+            return errorAndMaybeSuggestAwait(errorNode, suggestAwait, message, typeToString(type));
+        }
+        function getIterationTypesOfIterator(type, resolver, errorNode, errorOutputContainer) {
+            return getIterationTypesOfIteratorWorker(type, resolver, errorNode, errorOutputContainer, false);
+        }
+        function getIterationTypesOfIteratorWorker(type, resolver, errorNode, errorOutputContainer, noCache) {
+            if (isTypeAny(type)) {
+                return anyIterationTypes;
+            }
+            var iterationTypes = getIterationTypesOfIteratorCached(type, resolver) ||
+                getIterationTypesOfIteratorFast(type, resolver);
+            if (iterationTypes === noIterationTypes && errorNode) {
+                iterationTypes = undefined;
+                noCache = true;
+            }
+            iterationTypes !== null && iterationTypes !== void 0 ? iterationTypes : (iterationTypes = getIterationTypesOfIteratorSlow(type, resolver, errorNode, errorOutputContainer, noCache));
+            return iterationTypes === noIterationTypes ? undefined : iterationTypes;
+        }
+        function getIterationTypesOfIteratorCached(type, resolver) {
+            return getCachedIterationTypes(type, resolver.iteratorCacheKey);
+        }
+        function getIterationTypesOfIteratorFast(type, resolver) {
+            var globalType = resolver.getGlobalIterableIteratorType(false);
+            if (isReferenceToType(type, globalType)) {
+                var yieldType = getTypeArguments(type)[0];
+                var globalIterationTypes = getIterationTypesOfIteratorCached(globalType, resolver) ||
+                    getIterationTypesOfIteratorSlow(globalType, resolver, undefined, undefined, false);
+                var _a = globalIterationTypes === noIterationTypes ? defaultIterationTypes : globalIterationTypes, returnType = _a.returnType, nextType = _a.nextType;
+                return setCachedIterationTypes(type, resolver.iteratorCacheKey, createIterationTypes(yieldType, returnType, nextType));
+            }
+            if (isReferenceToType(type, resolver.getGlobalIteratorType(false)) ||
+                isReferenceToType(type, resolver.getGlobalGeneratorType(false))) {
+                var _b = getTypeArguments(type), yieldType = _b[0], returnType = _b[1], nextType = _b[2];
+                return setCachedIterationTypes(type, resolver.iteratorCacheKey, createIterationTypes(yieldType, returnType, nextType));
+            }
+        }
+        function isIteratorResult(type, kind) {
+            var doneType = getTypeOfPropertyOfType(type, "done") || falseType;
+            return isTypeAssignableTo(kind === 0 ? falseType : trueType, doneType);
+        }
+        function isYieldIteratorResult(type) {
+            return isIteratorResult(type, 0);
+        }
+        function isReturnIteratorResult(type) {
+            return isIteratorResult(type, 1);
+        }
+        function getIterationTypesOfIteratorResult(type) {
+            if (isTypeAny(type)) {
+                return anyIterationTypes;
+            }
+            var cachedTypes = getCachedIterationTypes(type, "iterationTypesOfIteratorResult");
+            if (cachedTypes) {
+                return cachedTypes;
+            }
+            if (isReferenceToType(type, getGlobalIteratorYieldResultType(false))) {
+                var yieldType_1 = getTypeArguments(type)[0];
+                return setCachedIterationTypes(type, "iterationTypesOfIteratorResult", createIterationTypes(yieldType_1, undefined, undefined));
+            }
+            if (isReferenceToType(type, getGlobalIteratorReturnResultType(false))) {
+                var returnType_1 = getTypeArguments(type)[0];
+                return setCachedIterationTypes(type, "iterationTypesOfIteratorResult", createIterationTypes(undefined, returnType_1, undefined));
+            }
+            var yieldIteratorResult = filterType(type, isYieldIteratorResult);
+            var yieldType = yieldIteratorResult !== neverType ? getTypeOfPropertyOfType(yieldIteratorResult, "value") : undefined;
+            var returnIteratorResult = filterType(type, isReturnIteratorResult);
+            var returnType = returnIteratorResult !== neverType ? getTypeOfPropertyOfType(returnIteratorResult, "value") : undefined;
+            if (!yieldType && !returnType) {
+                return setCachedIterationTypes(type, "iterationTypesOfIteratorResult", noIterationTypes);
+            }
+            return setCachedIterationTypes(type, "iterationTypesOfIteratorResult", createIterationTypes(yieldType, returnType || voidType, undefined));
+        }
+        function getIterationTypesOfMethod(type, resolver, methodName, errorNode, errorOutputContainer) {
+            var _a, _b, _c, _d, _e, _f;
+            var method = getPropertyOfType(type, methodName);
+            if (!method && methodName !== "next") {
+                return undefined;
+            }
+            var methodType = method && !(methodName === "next" && (method.flags & 16777216))
+                ? methodName === "next" ? getTypeOfSymbol(method) : getTypeWithFacts(getTypeOfSymbol(method), 2097152)
+                : undefined;
+            if (isTypeAny(methodType)) {
+                return methodName === "next" ? anyIterationTypes : anyIterationTypesExceptNext;
+            }
+            var methodSignatures = methodType ? getSignaturesOfType(methodType, 0) : ts.emptyArray;
+            if (methodSignatures.length === 0) {
+                if (errorNode) {
+                    var diagnostic = methodName === "next"
+                        ? resolver.mustHaveANextMethodDiagnostic
+                        : resolver.mustBeAMethodDiagnostic;
+                    if (errorOutputContainer) {
+                        (_a = errorOutputContainer.errors) !== null && _a !== void 0 ? _a : (errorOutputContainer.errors = []);
+                        errorOutputContainer.errors.push(ts.createDiagnosticForNode(errorNode, diagnostic, methodName));
+                    }
+                    else {
+                        error(errorNode, diagnostic, methodName);
+                    }
+                }
+                return methodName === "next" ? noIterationTypes : undefined;
+            }
+            if ((methodType === null || methodType === void 0 ? void 0 : methodType.symbol) && methodSignatures.length === 1) {
+                var globalGeneratorType = resolver.getGlobalGeneratorType(false);
+                var globalIteratorType = resolver.getGlobalIteratorType(false);
+                var isGeneratorMethod = ((_c = (_b = globalGeneratorType.symbol) === null || _b === void 0 ? void 0 : _b.members) === null || _c === void 0 ? void 0 : _c.get(methodName)) === methodType.symbol;
+                var isIteratorMethod = !isGeneratorMethod && ((_e = (_d = globalIteratorType.symbol) === null || _d === void 0 ? void 0 : _d.members) === null || _e === void 0 ? void 0 : _e.get(methodName)) === methodType.symbol;
+                if (isGeneratorMethod || isIteratorMethod) {
+                    var globalType = isGeneratorMethod ? globalGeneratorType : globalIteratorType;
+                    var mapper = methodType.mapper;
+                    return createIterationTypes(getMappedType(globalType.typeParameters[0], mapper), getMappedType(globalType.typeParameters[1], mapper), methodName === "next" ? getMappedType(globalType.typeParameters[2], mapper) : undefined);
+                }
+            }
+            var methodParameterTypes;
+            var methodReturnTypes;
+            for (var _i = 0, methodSignatures_1 = methodSignatures; _i < methodSignatures_1.length; _i++) {
+                var signature = methodSignatures_1[_i];
+                if (methodName !== "throw" && ts.some(signature.parameters)) {
+                    methodParameterTypes = ts.append(methodParameterTypes, getTypeAtPosition(signature, 0));
+                }
+                methodReturnTypes = ts.append(methodReturnTypes, getReturnTypeOfSignature(signature));
+            }
+            var returnTypes;
+            var nextType;
+            if (methodName !== "throw") {
+                var methodParameterType = methodParameterTypes ? getUnionType(methodParameterTypes) : unknownType;
+                if (methodName === "next") {
+                    nextType = methodParameterType;
+                }
+                else if (methodName === "return") {
+                    var resolvedMethodParameterType = resolver.resolveIterationType(methodParameterType, errorNode) || anyType;
+                    returnTypes = ts.append(returnTypes, resolvedMethodParameterType);
+                }
+            }
+            var yieldType;
+            var methodReturnType = methodReturnTypes ? getIntersectionType(methodReturnTypes) : neverType;
+            var resolvedMethodReturnType = resolver.resolveIterationType(methodReturnType, errorNode) || anyType;
+            var iterationTypes = getIterationTypesOfIteratorResult(resolvedMethodReturnType);
+            if (iterationTypes === noIterationTypes) {
+                if (errorNode) {
+                    if (errorOutputContainer) {
+                        (_f = errorOutputContainer.errors) !== null && _f !== void 0 ? _f : (errorOutputContainer.errors = []);
+                        errorOutputContainer.errors.push(ts.createDiagnosticForNode(errorNode, resolver.mustHaveAValueDiagnostic, methodName));
+                    }
+                    else {
+                        error(errorNode, resolver.mustHaveAValueDiagnostic, methodName);
+                    }
+                }
+                yieldType = anyType;
+                returnTypes = ts.append(returnTypes, anyType);
+            }
+            else {
+                yieldType = iterationTypes.yieldType;
+                returnTypes = ts.append(returnTypes, iterationTypes.returnType);
+            }
+            return createIterationTypes(yieldType, getUnionType(returnTypes), nextType);
+        }
+        function getIterationTypesOfIteratorSlow(type, resolver, errorNode, errorOutputContainer, noCache) {
+            var iterationTypes = combineIterationTypes([
+                getIterationTypesOfMethod(type, resolver, "next", errorNode, errorOutputContainer),
+                getIterationTypesOfMethod(type, resolver, "return", errorNode, errorOutputContainer),
+                getIterationTypesOfMethod(type, resolver, "throw", errorNode, errorOutputContainer),
+            ]);
+            return noCache ? iterationTypes : setCachedIterationTypes(type, resolver.iteratorCacheKey, iterationTypes);
+        }
+        function getIterationTypeOfGeneratorFunctionReturnType(kind, returnType, isAsyncGenerator) {
+            if (isTypeAny(returnType)) {
+                return undefined;
+            }
+            var iterationTypes = getIterationTypesOfGeneratorFunctionReturnType(returnType, isAsyncGenerator);
+            return iterationTypes && iterationTypes[getIterationTypesKeyFromIterationTypeKind(kind)];
+        }
+        function getIterationTypesOfGeneratorFunctionReturnType(type, isAsyncGenerator) {
+            if (isTypeAny(type)) {
+                return anyIterationTypes;
+            }
+            var use = isAsyncGenerator ? 2 : 1;
+            var resolver = isAsyncGenerator ? asyncIterationTypesResolver : syncIterationTypesResolver;
+            return getIterationTypesOfIterable(type, use, undefined) ||
+                getIterationTypesOfIterator(type, resolver, undefined, undefined);
+        }
+        function checkBreakOrContinueStatement(node) {
+            if (!checkGrammarStatementInAmbientContext(node))
+                checkGrammarBreakOrContinueStatement(node);
+        }
+        function unwrapReturnType(returnType, functionFlags) {
+            var isGenerator = !!(functionFlags & 1);
+            var isAsync = !!(functionFlags & 2);
+            if (isGenerator) {
+                var returnIterationType = getIterationTypeOfGeneratorFunctionReturnType(1, returnType, isAsync);
+                if (!returnIterationType) {
+                    return errorType;
+                }
+                return isAsync ? getAwaitedTypeNoAlias(unwrapAwaitedType(returnIterationType)) : returnIterationType;
+            }
+            return isAsync ? getAwaitedTypeNoAlias(returnType) || errorType : returnType;
+        }
+        function isUnwrappedReturnTypeVoidOrAny(func, returnType) {
+            var unwrappedReturnType = unwrapReturnType(returnType, ts.getFunctionFlags(func));
+            return !!unwrappedReturnType && maybeTypeOfKind(unwrappedReturnType, 16384 | 3);
+        }
+        function checkReturnStatement(node) {
+            var _a;
+            if (checkGrammarStatementInAmbientContext(node)) {
+                return;
+            }
+            var container = ts.getContainingFunctionOrClassStaticBlock(node);
+            if (container && ts.isClassStaticBlockDeclaration(container)) {
+                grammarErrorOnFirstToken(node, ts.Diagnostics.A_return_statement_cannot_be_used_inside_a_class_static_block);
+                return;
+            }
+            if (!container) {
+                grammarErrorOnFirstToken(node, ts.Diagnostics.A_return_statement_can_only_be_used_within_a_function_body);
+                return;
+            }
+            var signature = getSignatureFromDeclaration(container);
+            var returnType = getReturnTypeOfSignature(signature);
+            var functionFlags = ts.getFunctionFlags(container);
+            if (strictNullChecks || node.expression || returnType.flags & 131072) {
+                var exprType = node.expression ? checkExpressionCached(node.expression) : undefinedType;
+                if (container.kind === 175) {
+                    if (node.expression) {
+                        error(node, ts.Diagnostics.Setters_cannot_return_a_value);
+                    }
+                }
+                else if (container.kind === 173) {
+                    if (node.expression && !checkTypeAssignableToAndOptionallyElaborate(exprType, returnType, node, node.expression)) {
+                        error(node, ts.Diagnostics.Return_type_of_constructor_signature_must_be_assignable_to_the_instance_type_of_the_class);
+                    }
+                }
+                else if (getReturnTypeFromAnnotation(container)) {
+                    var unwrappedReturnType = (_a = unwrapReturnType(returnType, functionFlags)) !== null && _a !== void 0 ? _a : returnType;
+                    var unwrappedExprType = functionFlags & 2
+                        ? checkAwaitedType(exprType, false, node, ts.Diagnostics.The_return_type_of_an_async_function_must_either_be_a_valid_promise_or_must_not_contain_a_callable_then_member)
+                        : exprType;
+                    if (unwrappedReturnType) {
+                        checkTypeAssignableToAndOptionallyElaborate(unwrappedExprType, unwrappedReturnType, node, node.expression);
+                    }
+                }
+            }
+            else if (container.kind !== 173 && compilerOptions.noImplicitReturns && !isUnwrappedReturnTypeVoidOrAny(container, returnType)) {
+                error(node, ts.Diagnostics.Not_all_code_paths_return_a_value);
+            }
+        }
+        function checkWithStatement(node) {
+            if (!checkGrammarStatementInAmbientContext(node)) {
+                if (node.flags & 32768) {
+                    grammarErrorOnFirstToken(node, ts.Diagnostics.with_statements_are_not_allowed_in_an_async_function_block);
+                }
+            }
+            checkExpression(node.expression);
+            var sourceFile = ts.getSourceFileOfNode(node);
+            if (!hasParseDiagnostics(sourceFile)) {
+                var start = ts.getSpanOfTokenAtPosition(sourceFile, node.pos).start;
+                var end = node.statement.pos;
+                grammarErrorAtPos(sourceFile, start, end - start, ts.Diagnostics.The_with_statement_is_not_supported_All_symbols_in_a_with_block_will_have_type_any);
+            }
+        }
+        function checkSwitchStatement(node) {
+            checkGrammarStatementInAmbientContext(node);
+            var firstDefaultClause;
+            var hasDuplicateDefaultClause = false;
+            var expressionType = checkExpression(node.expression);
+            var expressionIsLiteral = isLiteralType(expressionType);
+            ts.forEach(node.caseBlock.clauses, function (clause) {
+                if (clause.kind === 293 && !hasDuplicateDefaultClause) {
+                    if (firstDefaultClause === undefined) {
+                        firstDefaultClause = clause;
+                    }
+                    else {
+                        grammarErrorOnNode(clause, ts.Diagnostics.A_default_clause_cannot_appear_more_than_once_in_a_switch_statement);
+                        hasDuplicateDefaultClause = true;
+                    }
+                }
+                if (clause.kind === 292) {
+                    addLazyDiagnostic(createLazyCaseClauseDiagnostics(clause));
+                }
+                ts.forEach(clause.statements, checkSourceElement);
+                if (compilerOptions.noFallthroughCasesInSwitch && clause.fallthroughFlowNode && isReachableFlowNode(clause.fallthroughFlowNode)) {
+                    error(clause, ts.Diagnostics.Fallthrough_case_in_switch);
+                }
+                function createLazyCaseClauseDiagnostics(clause) {
+                    return function () {
+                        var caseType = checkExpression(clause.expression);
+                        var caseIsLiteral = isLiteralType(caseType);
+                        var comparedExpressionType = expressionType;
+                        if (!caseIsLiteral || !expressionIsLiteral) {
+                            caseType = caseIsLiteral ? getBaseTypeOfLiteralType(caseType) : caseType;
+                            comparedExpressionType = getBaseTypeOfLiteralType(expressionType);
+                        }
+                        if (!isTypeEqualityComparableTo(comparedExpressionType, caseType)) {
+                            checkTypeComparableTo(caseType, comparedExpressionType, clause.expression, undefined);
+                        }
+                    };
+                }
+            });
+            if (node.caseBlock.locals) {
+                registerForUnusedIdentifiersCheck(node.caseBlock);
+            }
+        }
+        function checkLabeledStatement(node) {
+            if (!checkGrammarStatementInAmbientContext(node)) {
+                ts.findAncestor(node.parent, function (current) {
+                    if (ts.isFunctionLike(current)) {
+                        return "quit";
+                    }
+                    if (current.kind === 253 && current.label.escapedText === node.label.escapedText) {
+                        grammarErrorOnNode(node.label, ts.Diagnostics.Duplicate_label_0, ts.getTextOfNode(node.label));
+                        return true;
+                    }
+                    return false;
+                });
+            }
+            checkSourceElement(node.statement);
+        }
+        function checkThrowStatement(node) {
+            if (!checkGrammarStatementInAmbientContext(node)) {
+                if (ts.isIdentifier(node.expression) && !node.expression.escapedText) {
+                    grammarErrorAfterFirstToken(node, ts.Diagnostics.Line_break_not_permitted_here);
+                }
+            }
+            if (node.expression) {
+                checkExpression(node.expression);
+            }
+        }
+        function checkTryStatement(node) {
+            checkGrammarStatementInAmbientContext(node);
+            checkBlock(node.tryBlock);
+            var catchClause = node.catchClause;
+            if (catchClause) {
+                if (catchClause.variableDeclaration) {
+                    var declaration = catchClause.variableDeclaration;
+                    var typeNode = ts.getEffectiveTypeAnnotationNode(ts.getRootDeclaration(declaration));
+                    if (typeNode) {
+                        var type = getTypeForVariableLikeDeclaration(declaration, false, 0);
+                        if (type && !(type.flags & 3)) {
+                            grammarErrorOnFirstToken(typeNode, ts.Diagnostics.Catch_clause_variable_type_annotation_must_be_any_or_unknown_if_specified);
+                        }
+                    }
+                    else if (declaration.initializer) {
+                        grammarErrorOnFirstToken(declaration.initializer, ts.Diagnostics.Catch_clause_variable_cannot_have_an_initializer);
+                    }
+                    else {
+                        var blockLocals_1 = catchClause.block.locals;
+                        if (blockLocals_1) {
+                            ts.forEachKey(catchClause.locals, function (caughtName) {
+                                var blockLocal = blockLocals_1.get(caughtName);
+                                if ((blockLocal === null || blockLocal === void 0 ? void 0 : blockLocal.valueDeclaration) && (blockLocal.flags & 2) !== 0) {
+                                    grammarErrorOnNode(blockLocal.valueDeclaration, ts.Diagnostics.Cannot_redeclare_identifier_0_in_catch_clause, caughtName);
+                                }
+                            });
+                        }
+                    }
+                }
+                checkBlock(catchClause.block);
+            }
+            if (node.finallyBlock) {
+                checkBlock(node.finallyBlock);
+            }
+        }
+        function checkIndexConstraints(type, symbol, isStaticIndex) {
+            var indexInfos = getIndexInfosOfType(type);
+            if (indexInfos.length === 0) {
+                return;
+            }
+            for (var _i = 0, _a = getPropertiesOfObjectType(type); _i < _a.length; _i++) {
+                var prop = _a[_i];
+                if (!(isStaticIndex && prop.flags & 4194304)) {
+                    checkIndexConstraintForProperty(type, prop, getLiteralTypeFromProperty(prop, 8576, true), getNonMissingTypeOfSymbol(prop));
+                }
+            }
+            var typeDeclaration = symbol.valueDeclaration;
+            if (typeDeclaration && ts.isClassLike(typeDeclaration)) {
+                for (var _b = 0, _c = typeDeclaration.members; _b < _c.length; _b++) {
+                    var member = _c[_b];
+                    if (!ts.isStatic(member) && !hasBindableName(member)) {
+                        var symbol_3 = getSymbolOfNode(member);
+                        checkIndexConstraintForProperty(type, symbol_3, getTypeOfExpression(member.name.expression), getNonMissingTypeOfSymbol(symbol_3));
+                    }
+                }
+            }
+            if (indexInfos.length > 1) {
+                for (var _d = 0, indexInfos_8 = indexInfos; _d < indexInfos_8.length; _d++) {
+                    var info = indexInfos_8[_d];
+                    checkIndexConstraintForIndexSignature(type, info);
+                }
+            }
+        }
+        function checkIndexConstraintForProperty(type, prop, propNameType, propType) {
+            var declaration = prop.valueDeclaration;
+            var name = ts.getNameOfDeclaration(declaration);
+            if (name && ts.isPrivateIdentifier(name)) {
+                return;
+            }
+            var indexInfos = getApplicableIndexInfos(type, propNameType);
+            var interfaceDeclaration = ts.getObjectFlags(type) & 2 ? ts.getDeclarationOfKind(type.symbol, 261) : undefined;
+            var propDeclaration = declaration && declaration.kind === 223 ||
+                name && name.kind === 164 ? declaration : undefined;
+            var localPropDeclaration = getParentOfSymbol(prop) === type.symbol ? declaration : undefined;
+            var _loop_30 = function (info) {
+                var localIndexDeclaration = info.declaration && getParentOfSymbol(getSymbolOfNode(info.declaration)) === type.symbol ? info.declaration : undefined;
+                var errorNode = localPropDeclaration || localIndexDeclaration ||
+                    (interfaceDeclaration && !ts.some(getBaseTypes(type), function (base) { return !!getPropertyOfObjectType(base, prop.escapedName) && !!getIndexTypeOfType(base, info.keyType); }) ? interfaceDeclaration : undefined);
+                if (errorNode && !isTypeAssignableTo(propType, info.type)) {
+                    var diagnostic = createError(errorNode, ts.Diagnostics.Property_0_of_type_1_is_not_assignable_to_2_index_type_3, symbolToString(prop), typeToString(propType), typeToString(info.keyType), typeToString(info.type));
+                    if (propDeclaration && errorNode !== propDeclaration) {
+                        ts.addRelatedInfo(diagnostic, ts.createDiagnosticForNode(propDeclaration, ts.Diagnostics._0_is_declared_here, symbolToString(prop)));
+                    }
+                    diagnostics.add(diagnostic);
+                }
+            };
+            for (var _i = 0, indexInfos_9 = indexInfos; _i < indexInfos_9.length; _i++) {
+                var info = indexInfos_9[_i];
+                _loop_30(info);
+            }
+        }
+        function checkIndexConstraintForIndexSignature(type, checkInfo) {
+            var declaration = checkInfo.declaration;
+            var indexInfos = getApplicableIndexInfos(type, checkInfo.keyType);
+            var interfaceDeclaration = ts.getObjectFlags(type) & 2 ? ts.getDeclarationOfKind(type.symbol, 261) : undefined;
+            var localCheckDeclaration = declaration && getParentOfSymbol(getSymbolOfNode(declaration)) === type.symbol ? declaration : undefined;
+            var _loop_31 = function (info) {
+                if (info === checkInfo)
+                    return "continue";
+                var localIndexDeclaration = info.declaration && getParentOfSymbol(getSymbolOfNode(info.declaration)) === type.symbol ? info.declaration : undefined;
+                var errorNode = localCheckDeclaration || localIndexDeclaration ||
+                    (interfaceDeclaration && !ts.some(getBaseTypes(type), function (base) { return !!getIndexInfoOfType(base, checkInfo.keyType) && !!getIndexTypeOfType(base, info.keyType); }) ? interfaceDeclaration : undefined);
+                if (errorNode && !isTypeAssignableTo(checkInfo.type, info.type)) {
+                    error(errorNode, ts.Diagnostics._0_index_type_1_is_not_assignable_to_2_index_type_3, typeToString(checkInfo.keyType), typeToString(checkInfo.type), typeToString(info.keyType), typeToString(info.type));
+                }
+            };
+            for (var _i = 0, indexInfos_10 = indexInfos; _i < indexInfos_10.length; _i++) {
+                var info = indexInfos_10[_i];
+                _loop_31(info);
+            }
+        }
+        function checkTypeNameIsReserved(name, message) {
+            switch (name.escapedText) {
+                case "any":
+                case "unknown":
+                case "never":
+                case "number":
+                case "bigint":
+                case "boolean":
+                case "string":
+                case "symbol":
+                case "void":
+                case "object":
+                    error(name, message, name.escapedText);
+            }
+        }
+        function checkClassNameCollisionWithObject(name) {
+            if (languageVersion >= 1 && name.escapedText === "Object"
+                && (moduleKind < ts.ModuleKind.ES2015 || ts.getSourceFileOfNode(name).impliedNodeFormat === ts.ModuleKind.CommonJS)) {
+                error(name, ts.Diagnostics.Class_name_cannot_be_Object_when_targeting_ES5_with_module_0, ts.ModuleKind[moduleKind]);
+            }
+        }
+        function checkUnmatchedJSDocParameters(node) {
+            var jsdocParameters = ts.filter(ts.getJSDocTags(node), ts.isJSDocParameterTag);
+            if (!ts.length(jsdocParameters))
+                return;
+            var isJs = ts.isInJSFile(node);
+            var parameters = new ts.Set();
+            var excludedParameters = new ts.Set();
+            ts.forEach(node.parameters, function (_a, index) {
+                var name = _a.name;
+                if (ts.isIdentifier(name)) {
+                    parameters.add(name.escapedText);
+                }
+                if (ts.isBindingPattern(name)) {
+                    excludedParameters.add(index);
+                }
+            });
+            var containsArguments = containsArgumentsReference(node);
+            if (containsArguments) {
+                var lastJSDocParam = ts.lastOrUndefined(jsdocParameters);
+                if (isJs && lastJSDocParam && ts.isIdentifier(lastJSDocParam.name) && lastJSDocParam.typeExpression &&
+                    lastJSDocParam.typeExpression.type && !parameters.has(lastJSDocParam.name.escapedText) && !isArrayType(getTypeFromTypeNode(lastJSDocParam.typeExpression.type))) {
+                    error(lastJSDocParam.name, ts.Diagnostics.JSDoc_param_tag_has_name_0_but_there_is_no_parameter_with_that_name_It_would_match_arguments_if_it_had_an_array_type, ts.idText(lastJSDocParam.name));
+                }
+            }
+            else {
+                ts.forEach(jsdocParameters, function (_a, index) {
+                    var name = _a.name, isNameFirst = _a.isNameFirst;
+                    if (excludedParameters.has(index) || ts.isIdentifier(name) && parameters.has(name.escapedText)) {
+                        return;
+                    }
+                    if (ts.isQualifiedName(name)) {
+                        if (isJs) {
+                            error(name, ts.Diagnostics.Qualified_name_0_is_not_allowed_without_a_leading_param_object_1, ts.entityNameToString(name), ts.entityNameToString(name.left));
+                        }
+                    }
+                    else {
+                        if (!isNameFirst) {
+                            errorOrSuggestion(isJs, name, ts.Diagnostics.JSDoc_param_tag_has_name_0_but_there_is_no_parameter_with_that_name, ts.idText(name));
+                        }
+                    }
+                });
+            }
+        }
+        function checkTypeParameters(typeParameterDeclarations) {
+            var seenDefault = false;
+            if (typeParameterDeclarations) {
+                for (var i = 0; i < typeParameterDeclarations.length; i++) {
+                    var node = typeParameterDeclarations[i];
+                    checkTypeParameter(node);
+                    addLazyDiagnostic(createCheckTypeParameterDiagnostic(node, i));
+                }
+            }
+            function createCheckTypeParameterDiagnostic(node, i) {
+                return function () {
+                    if (node.default) {
+                        seenDefault = true;
+                        checkTypeParametersNotReferenced(node.default, typeParameterDeclarations, i);
+                    }
+                    else if (seenDefault) {
+                        error(node, ts.Diagnostics.Required_type_parameters_may_not_follow_optional_type_parameters);
+                    }
+                    for (var j = 0; j < i; j++) {
+                        if (typeParameterDeclarations[j].symbol === node.symbol) {
+                            error(node.name, ts.Diagnostics.Duplicate_identifier_0, ts.declarationNameToString(node.name));
+                        }
+                    }
+                };
+            }
+        }
+        function checkTypeParametersNotReferenced(root, typeParameters, index) {
+            visit(root);
+            function visit(node) {
+                if (node.kind === 180) {
+                    var type = getTypeFromTypeReference(node);
+                    if (type.flags & 262144) {
+                        for (var i = index; i < typeParameters.length; i++) {
+                            if (type.symbol === getSymbolOfNode(typeParameters[i])) {
+                                error(node, ts.Diagnostics.Type_parameter_defaults_can_only_reference_previously_declared_type_parameters);
+                            }
+                        }
+                    }
+                }
+                ts.forEachChild(node, visit);
+            }
+        }
+        function checkTypeParameterListsIdentical(symbol) {
+            if (symbol.declarations && symbol.declarations.length === 1) {
+                return;
+            }
+            var links = getSymbolLinks(symbol);
+            if (!links.typeParametersChecked) {
+                links.typeParametersChecked = true;
+                var declarations = getClassOrInterfaceDeclarationsOfSymbol(symbol);
+                if (!declarations || declarations.length <= 1) {
+                    return;
+                }
+                var type = getDeclaredTypeOfSymbol(symbol);
+                if (!areTypeParametersIdentical(declarations, type.localTypeParameters, ts.getEffectiveTypeParameterDeclarations)) {
+                    var name = symbolToString(symbol);
+                    for (var _i = 0, declarations_7 = declarations; _i < declarations_7.length; _i++) {
+                        var declaration = declarations_7[_i];
+                        error(declaration.name, ts.Diagnostics.All_declarations_of_0_must_have_identical_type_parameters, name);
+                    }
+                }
+            }
+        }
+        function areTypeParametersIdentical(declarations, targetParameters, getTypeParameterDeclarations) {
+            var maxTypeArgumentCount = ts.length(targetParameters);
+            var minTypeArgumentCount = getMinTypeArgumentCount(targetParameters);
+            for (var _i = 0, declarations_8 = declarations; _i < declarations_8.length; _i++) {
+                var declaration = declarations_8[_i];
+                var sourceParameters = getTypeParameterDeclarations(declaration);
+                var numTypeParameters = sourceParameters.length;
+                if (numTypeParameters < minTypeArgumentCount || numTypeParameters > maxTypeArgumentCount) {
+                    return false;
+                }
+                for (var i = 0; i < numTypeParameters; i++) {
+                    var source = sourceParameters[i];
+                    var target = targetParameters[i];
+                    if (source.name.escapedText !== target.symbol.escapedName) {
+                        return false;
+                    }
+                    var constraint = ts.getEffectiveConstraintOfTypeParameter(source);
+                    var sourceConstraint = constraint && getTypeFromTypeNode(constraint);
+                    var targetConstraint = getConstraintOfTypeParameter(target);
+                    if (sourceConstraint && targetConstraint && !isTypeIdenticalTo(sourceConstraint, targetConstraint)) {
+                        return false;
+                    }
+                    var sourceDefault = source.default && getTypeFromTypeNode(source.default);
+                    var targetDefault = getDefaultFromTypeParameter(target);
+                    if (sourceDefault && targetDefault && !isTypeIdenticalTo(sourceDefault, targetDefault)) {
+                        return false;
+                    }
+                }
+            }
+            return true;
+        }
+        function checkClassExpression(node) {
+            checkClassLikeDeclaration(node);
+            checkNodeDeferred(node);
+            return getTypeOfSymbol(getSymbolOfNode(node));
+        }
+        function checkClassExpressionDeferred(node) {
+            ts.forEach(node.members, checkSourceElement);
+            registerForUnusedIdentifiersCheck(node);
+        }
+        function checkClassDeclaration(node) {
+            var firstDecorator = ts.find(node.modifiers, ts.isDecorator);
+            if (firstDecorator && ts.some(node.members, function (p) { return ts.hasStaticModifier(p) && ts.isPrivateIdentifierClassElementDeclaration(p); })) {
+                grammarErrorOnNode(firstDecorator, ts.Diagnostics.Class_decorators_can_t_be_used_with_static_private_identifier_Consider_removing_the_experimental_decorator);
+            }
+            if (!node.name && !ts.hasSyntacticModifier(node, 1024)) {
+                grammarErrorOnFirstToken(node, ts.Diagnostics.A_class_declaration_without_the_default_modifier_must_have_a_name);
+            }
+            checkClassLikeDeclaration(node);
+            ts.forEach(node.members, checkSourceElement);
+            registerForUnusedIdentifiersCheck(node);
+        }
+        function checkClassLikeDeclaration(node) {
+            checkGrammarClassLikeDeclaration(node);
+            checkDecorators(node);
+            checkCollisionsForDeclarationName(node, node.name);
+            checkTypeParameters(ts.getEffectiveTypeParameterDeclarations(node));
+            checkExportsOnMergedDeclarations(node);
+            var symbol = getSymbolOfNode(node);
+            var type = getDeclaredTypeOfSymbol(symbol);
+            var typeWithThis = getTypeWithThisArgument(type);
+            var staticType = getTypeOfSymbol(symbol);
+            checkTypeParameterListsIdentical(symbol);
+            checkFunctionOrConstructorSymbol(symbol);
+            checkClassForDuplicateDeclarations(node);
+            var nodeInAmbientContext = !!(node.flags & 16777216);
+            if (!nodeInAmbientContext) {
+                checkClassForStaticPropertyNameConflicts(node);
+            }
+            var baseTypeNode = ts.getEffectiveBaseTypeNode(node);
+            if (baseTypeNode) {
+                ts.forEach(baseTypeNode.typeArguments, checkSourceElement);
+                if (languageVersion < 2) {
+                    checkExternalEmitHelpers(baseTypeNode.parent, 1);
+                }
+                var extendsNode = ts.getClassExtendsHeritageElement(node);
+                if (extendsNode && extendsNode !== baseTypeNode) {
+                    checkExpression(extendsNode.expression);
+                }
+                var baseTypes_2 = getBaseTypes(type);
+                if (baseTypes_2.length) {
+                    addLazyDiagnostic(function () {
+                        var baseType = baseTypes_2[0];
+                        var baseConstructorType = getBaseConstructorTypeOfClass(type);
+                        var staticBaseType = getApparentType(baseConstructorType);
+                        checkBaseTypeAccessibility(staticBaseType, baseTypeNode);
+                        checkSourceElement(baseTypeNode.expression);
+                        if (ts.some(baseTypeNode.typeArguments)) {
+                            ts.forEach(baseTypeNode.typeArguments, checkSourceElement);
+                            for (var _i = 0, _a = getConstructorsForTypeArguments(staticBaseType, baseTypeNode.typeArguments, baseTypeNode); _i < _a.length; _i++) {
+                                var constructor = _a[_i];
+                                if (!checkTypeArgumentConstraints(baseTypeNode, constructor.typeParameters)) {
+                                    break;
+                                }
+                            }
+                        }
+                        var baseWithThis = getTypeWithThisArgument(baseType, type.thisType);
+                        if (!checkTypeAssignableTo(typeWithThis, baseWithThis, undefined)) {
+                            issueMemberSpecificError(node, typeWithThis, baseWithThis, ts.Diagnostics.Class_0_incorrectly_extends_base_class_1);
+                        }
+                        else {
+                            checkTypeAssignableTo(staticType, getTypeWithoutSignatures(staticBaseType), node.name || node, ts.Diagnostics.Class_static_side_0_incorrectly_extends_base_class_static_side_1);
+                        }
+                        if (baseConstructorType.flags & 8650752) {
+                            if (!isMixinConstructorType(staticType)) {
+                                error(node.name || node, ts.Diagnostics.A_mixin_class_must_have_a_constructor_with_a_single_rest_parameter_of_type_any);
+                            }
+                            else {
+                                var constructSignatures = getSignaturesOfType(baseConstructorType, 1);
+                                if (constructSignatures.some(function (signature) { return signature.flags & 4; }) && !ts.hasSyntacticModifier(node, 256)) {
+                                    error(node.name || node, ts.Diagnostics.A_mixin_class_that_extends_from_a_type_variable_containing_an_abstract_construct_signature_must_also_be_declared_abstract);
+                                }
+                            }
+                        }
+                        if (!(staticBaseType.symbol && staticBaseType.symbol.flags & 32) && !(baseConstructorType.flags & 8650752)) {
+                            var constructors = getInstantiatedConstructorsForTypeArguments(staticBaseType, baseTypeNode.typeArguments, baseTypeNode);
+                            if (ts.forEach(constructors, function (sig) { return !isJSConstructor(sig.declaration) && !isTypeIdenticalTo(getReturnTypeOfSignature(sig), baseType); })) {
+                                error(baseTypeNode.expression, ts.Diagnostics.Base_constructors_must_all_have_the_same_return_type);
+                            }
+                        }
+                        checkKindsOfPropertyMemberOverrides(type, baseType);
+                    });
+                }
+            }
+            checkMembersForOverrideModifier(node, type, typeWithThis, staticType);
+            var implementedTypeNodes = ts.getEffectiveImplementsTypeNodes(node);
+            if (implementedTypeNodes) {
+                for (var _i = 0, implementedTypeNodes_1 = implementedTypeNodes; _i < implementedTypeNodes_1.length; _i++) {
+                    var typeRefNode = implementedTypeNodes_1[_i];
+                    if (!ts.isEntityNameExpression(typeRefNode.expression) || ts.isOptionalChain(typeRefNode.expression)) {
+                        error(typeRefNode.expression, ts.Diagnostics.A_class_can_only_implement_an_identifier_Slashqualified_name_with_optional_type_arguments);
+                    }
+                    checkTypeReferenceNode(typeRefNode);
+                    addLazyDiagnostic(createImplementsDiagnostics(typeRefNode));
+                }
+            }
+            addLazyDiagnostic(function () {
+                checkIndexConstraints(type, symbol);
+                checkIndexConstraints(staticType, symbol, true);
+                checkTypeForDuplicateIndexSignatures(node);
+                checkPropertyInitialization(node);
+            });
+            function createImplementsDiagnostics(typeRefNode) {
+                return function () {
+                    var t = getReducedType(getTypeFromTypeNode(typeRefNode));
+                    if (!isErrorType(t)) {
+                        if (isValidBaseType(t)) {
+                            var genericDiag = t.symbol && t.symbol.flags & 32 ?
+                                ts.Diagnostics.Class_0_incorrectly_implements_class_1_Did_you_mean_to_extend_1_and_inherit_its_members_as_a_subclass :
+                                ts.Diagnostics.Class_0_incorrectly_implements_interface_1;
+                            var baseWithThis = getTypeWithThisArgument(t, type.thisType);
+                            if (!checkTypeAssignableTo(typeWithThis, baseWithThis, undefined)) {
+                                issueMemberSpecificError(node, typeWithThis, baseWithThis, genericDiag);
+                            }
+                        }
+                        else {
+                            error(typeRefNode, ts.Diagnostics.A_class_can_only_implement_an_object_type_or_intersection_of_object_types_with_statically_known_members);
+                        }
+                    }
+                };
+            }
+        }
+        function checkMembersForOverrideModifier(node, type, typeWithThis, staticType) {
+            var baseTypeNode = ts.getEffectiveBaseTypeNode(node);
+            var baseTypes = baseTypeNode && getBaseTypes(type);
+            var baseWithThis = (baseTypes === null || baseTypes === void 0 ? void 0 : baseTypes.length) ? getTypeWithThisArgument(ts.first(baseTypes), type.thisType) : undefined;
+            var baseStaticType = getBaseConstructorTypeOfClass(type);
+            var _loop_32 = function (member) {
+                if (ts.hasAmbientModifier(member)) {
+                    return "continue";
+                }
+                if (ts.isConstructorDeclaration(member)) {
+                    ts.forEach(member.parameters, function (param) {
+                        if (ts.isParameterPropertyDeclaration(param, member)) {
+                            checkExistingMemberForOverrideModifier(node, staticType, baseStaticType, baseWithThis, type, typeWithThis, param, true);
+                        }
+                    });
+                }
+                checkExistingMemberForOverrideModifier(node, staticType, baseStaticType, baseWithThis, type, typeWithThis, member, false);
+            };
+            for (var _i = 0, _a = node.members; _i < _a.length; _i++) {
+                var member = _a[_i];
+                _loop_32(member);
+            }
+        }
+        function checkExistingMemberForOverrideModifier(node, staticType, baseStaticType, baseWithThis, type, typeWithThis, member, memberIsParameterProperty, reportErrors) {
+            if (reportErrors === void 0) { reportErrors = true; }
+            var declaredProp = member.name
+                && getSymbolAtLocation(member.name)
+                || getSymbolAtLocation(member);
+            if (!declaredProp) {
+                return 0;
+            }
+            return checkMemberForOverrideModifier(node, staticType, baseStaticType, baseWithThis, type, typeWithThis, ts.hasOverrideModifier(member), ts.hasAbstractModifier(member), ts.isStatic(member), memberIsParameterProperty, ts.symbolName(declaredProp), reportErrors ? member : undefined);
+        }
+        function checkMemberForOverrideModifier(node, staticType, baseStaticType, baseWithThis, type, typeWithThis, memberHasOverrideModifier, memberHasAbstractModifier, memberIsStatic, memberIsParameterProperty, memberName, errorNode) {
+            var isJs = ts.isInJSFile(node);
+            var nodeInAmbientContext = !!(node.flags & 16777216);
+            if (baseWithThis && (memberHasOverrideModifier || compilerOptions.noImplicitOverride)) {
+                var memberEscapedName = ts.escapeLeadingUnderscores(memberName);
+                var thisType = memberIsStatic ? staticType : typeWithThis;
+                var baseType = memberIsStatic ? baseStaticType : baseWithThis;
+                var prop = getPropertyOfType(thisType, memberEscapedName);
+                var baseProp = getPropertyOfType(baseType, memberEscapedName);
+                var baseClassName = typeToString(baseWithThis);
+                if (prop && !baseProp && memberHasOverrideModifier) {
+                    if (errorNode) {
+                        var suggestion = getSuggestedSymbolForNonexistentClassMember(memberName, baseType);
+                        suggestion ?
+                            error(errorNode, isJs ?
+                                ts.Diagnostics.This_member_cannot_have_a_JSDoc_comment_with_an_override_tag_because_it_is_not_declared_in_the_base_class_0_Did_you_mean_1 :
+                                ts.Diagnostics.This_member_cannot_have_an_override_modifier_because_it_is_not_declared_in_the_base_class_0_Did_you_mean_1, baseClassName, symbolToString(suggestion)) :
+                            error(errorNode, isJs ?
+                                ts.Diagnostics.This_member_cannot_have_a_JSDoc_comment_with_an_override_tag_because_it_is_not_declared_in_the_base_class_0 :
+                                ts.Diagnostics.This_member_cannot_have_an_override_modifier_because_it_is_not_declared_in_the_base_class_0, baseClassName);
+                    }
+                    return 2;
+                }
+                else if (prop && (baseProp === null || baseProp === void 0 ? void 0 : baseProp.declarations) && compilerOptions.noImplicitOverride && !nodeInAmbientContext) {
+                    var baseHasAbstract = ts.some(baseProp.declarations, ts.hasAbstractModifier);
+                    if (memberHasOverrideModifier) {
+                        return 0;
+                    }
+                    if (!baseHasAbstract) {
+                        if (errorNode) {
+                            var diag = memberIsParameterProperty ?
+                                isJs ?
+                                    ts.Diagnostics.This_parameter_property_must_have_a_JSDoc_comment_with_an_override_tag_because_it_overrides_a_member_in_the_base_class_0 :
+                                    ts.Diagnostics.This_parameter_property_must_have_an_override_modifier_because_it_overrides_a_member_in_base_class_0 :
+                                isJs ?
+                                    ts.Diagnostics.This_member_must_have_a_JSDoc_comment_with_an_override_tag_because_it_overrides_a_member_in_the_base_class_0 :
+                                    ts.Diagnostics.This_member_must_have_an_override_modifier_because_it_overrides_a_member_in_the_base_class_0;
+                            error(errorNode, diag, baseClassName);
+                        }
+                        return 1;
+                    }
+                    else if (memberHasAbstractModifier && baseHasAbstract) {
+                        if (errorNode) {
+                            error(errorNode, ts.Diagnostics.This_member_must_have_an_override_modifier_because_it_overrides_an_abstract_method_that_is_declared_in_the_base_class_0, baseClassName);
+                        }
+                        return 1;
+                    }
+                }
+            }
+            else if (memberHasOverrideModifier) {
+                if (errorNode) {
+                    var className = typeToString(type);
+                    error(errorNode, isJs ?
+                        ts.Diagnostics.This_member_cannot_have_a_JSDoc_comment_with_an_override_tag_because_its_containing_class_0_does_not_extend_another_class :
+                        ts.Diagnostics.This_member_cannot_have_an_override_modifier_because_its_containing_class_0_does_not_extend_another_class, className);
+                }
+                return 2;
+            }
+            return 0;
+        }
+        function issueMemberSpecificError(node, typeWithThis, baseWithThis, broadDiag) {
+            var issuedMemberError = false;
+            var _loop_33 = function (member) {
+                if (ts.isStatic(member)) {
+                    return "continue";
+                }
+                var declaredProp = member.name && getSymbolAtLocation(member.name) || getSymbolAtLocation(member);
+                if (declaredProp) {
+                    var prop = getPropertyOfType(typeWithThis, declaredProp.escapedName);
+                    var baseProp = getPropertyOfType(baseWithThis, declaredProp.escapedName);
+                    if (prop && baseProp) {
+                        var rootChain = function () { return ts.chainDiagnosticMessages(undefined, ts.Diagnostics.Property_0_in_type_1_is_not_assignable_to_the_same_property_in_base_type_2, symbolToString(declaredProp), typeToString(typeWithThis), typeToString(baseWithThis)); };
+                        if (!checkTypeAssignableTo(getTypeOfSymbol(prop), getTypeOfSymbol(baseProp), member.name || member, undefined, rootChain)) {
+                            issuedMemberError = true;
+                        }
+                    }
+                }
+            };
+            for (var _i = 0, _a = node.members; _i < _a.length; _i++) {
+                var member = _a[_i];
+                _loop_33(member);
+            }
+            if (!issuedMemberError) {
+                checkTypeAssignableTo(typeWithThis, baseWithThis, node.name || node, broadDiag);
+            }
+        }
+        function checkBaseTypeAccessibility(type, node) {
+            var signatures = getSignaturesOfType(type, 1);
+            if (signatures.length) {
+                var declaration = signatures[0].declaration;
+                if (declaration && ts.hasEffectiveModifier(declaration, 8)) {
+                    var typeClassDeclaration = ts.getClassLikeDeclarationOfSymbol(type.symbol);
+                    if (!isNodeWithinClass(node, typeClassDeclaration)) {
+                        error(node, ts.Diagnostics.Cannot_extend_a_class_0_Class_constructor_is_marked_as_private, getFullyQualifiedName(type.symbol));
+                    }
+                }
+            }
+        }
+        function getMemberOverrideModifierStatus(node, member) {
+            if (!member.name) {
+                return 0;
+            }
+            var symbol = getSymbolOfNode(node);
+            var type = getDeclaredTypeOfSymbol(symbol);
+            var typeWithThis = getTypeWithThisArgument(type);
+            var staticType = getTypeOfSymbol(symbol);
+            var baseTypeNode = ts.getEffectiveBaseTypeNode(node);
+            var baseTypes = baseTypeNode && getBaseTypes(type);
+            var baseWithThis = (baseTypes === null || baseTypes === void 0 ? void 0 : baseTypes.length) ? getTypeWithThisArgument(ts.first(baseTypes), type.thisType) : undefined;
+            var baseStaticType = getBaseConstructorTypeOfClass(type);
+            var memberHasOverrideModifier = member.parent
+                ? ts.hasOverrideModifier(member)
+                : ts.hasSyntacticModifier(member, 16384);
+            var memberName = ts.unescapeLeadingUnderscores(ts.getTextOfPropertyName(member.name));
+            return checkMemberForOverrideModifier(node, staticType, baseStaticType, baseWithThis, type, typeWithThis, memberHasOverrideModifier, ts.hasAbstractModifier(member), ts.isStatic(member), false, memberName);
+        }
+        function getTargetSymbol(s) {
+            return ts.getCheckFlags(s) & 1 ? s.target : s;
+        }
+        function getClassOrInterfaceDeclarationsOfSymbol(symbol) {
+            return ts.filter(symbol.declarations, function (d) {
+                return d.kind === 260 || d.kind === 261;
+            });
+        }
+        function checkKindsOfPropertyMemberOverrides(type, baseType) {
+            var _a, _b, _c, _d;
+            var baseProperties = getPropertiesOfType(baseType);
+            var _loop_34 = function (baseProperty) {
+                var base = getTargetSymbol(baseProperty);
+                if (base.flags & 4194304) {
+                    return "continue";
+                }
+                var baseSymbol = getPropertyOfObjectType(type, base.escapedName);
+                if (!baseSymbol) {
+                    return "continue";
+                }
+                var derived = getTargetSymbol(baseSymbol);
+                var baseDeclarationFlags = ts.getDeclarationModifierFlagsFromSymbol(base);
+                ts.Debug.assert(!!derived, "derived should point to something, even if it is the base class' declaration.");
+                if (derived === base) {
+                    var derivedClassDecl = ts.getClassLikeDeclarationOfSymbol(type.symbol);
+                    if (baseDeclarationFlags & 256 && (!derivedClassDecl || !ts.hasSyntacticModifier(derivedClassDecl, 256))) {
+                        for (var _e = 0, _f = getBaseTypes(type); _e < _f.length; _e++) {
+                            var otherBaseType = _f[_e];
+                            if (otherBaseType === baseType)
+                                continue;
+                            var baseSymbol_1 = getPropertyOfObjectType(otherBaseType, base.escapedName);
+                            var derivedElsewhere = baseSymbol_1 && getTargetSymbol(baseSymbol_1);
+                            if (derivedElsewhere && derivedElsewhere !== base) {
+                                return "continue-basePropertyCheck";
+                            }
+                        }
+                        if (derivedClassDecl.kind === 228) {
+                            error(derivedClassDecl, ts.Diagnostics.Non_abstract_class_expression_does_not_implement_inherited_abstract_member_0_from_class_1, symbolToString(baseProperty), typeToString(baseType));
+                        }
+                        else {
+                            error(derivedClassDecl, ts.Diagnostics.Non_abstract_class_0_does_not_implement_inherited_abstract_member_1_from_class_2, typeToString(type), symbolToString(baseProperty), typeToString(baseType));
+                        }
+                    }
+                }
+                else {
+                    var derivedDeclarationFlags = ts.getDeclarationModifierFlagsFromSymbol(derived);
+                    if (baseDeclarationFlags & 8 || derivedDeclarationFlags & 8) {
+                        return "continue";
+                    }
+                    var errorMessage = void 0;
+                    var basePropertyFlags = base.flags & 98308;
+                    var derivedPropertyFlags = derived.flags & 98308;
+                    if (basePropertyFlags && derivedPropertyFlags) {
+                        if ((ts.getCheckFlags(base) & 6
+                            ? (_a = base.declarations) === null || _a === void 0 ? void 0 : _a.some(function (d) { return isPropertyAbstractOrInterface(d, baseDeclarationFlags); })
+                            : (_b = base.declarations) === null || _b === void 0 ? void 0 : _b.every(function (d) { return isPropertyAbstractOrInterface(d, baseDeclarationFlags); }))
+                            || ts.getCheckFlags(base) & 262144
+                            || derived.valueDeclaration && ts.isBinaryExpression(derived.valueDeclaration)) {
+                            return "continue";
+                        }
+                        var overriddenInstanceProperty = basePropertyFlags !== 4 && derivedPropertyFlags === 4;
+                        var overriddenInstanceAccessor = basePropertyFlags === 4 && derivedPropertyFlags !== 4;
+                        if (overriddenInstanceProperty || overriddenInstanceAccessor) {
+                            var errorMessage_1 = overriddenInstanceProperty ?
+                                ts.Diagnostics._0_is_defined_as_an_accessor_in_class_1_but_is_overridden_here_in_2_as_an_instance_property :
+                                ts.Diagnostics._0_is_defined_as_a_property_in_class_1_but_is_overridden_here_in_2_as_an_accessor;
+                            error(ts.getNameOfDeclaration(derived.valueDeclaration) || derived.valueDeclaration, errorMessage_1, symbolToString(base), typeToString(baseType), typeToString(type));
+                        }
+                        else if (useDefineForClassFields) {
+                            var uninitialized = (_c = derived.declarations) === null || _c === void 0 ? void 0 : _c.find(function (d) { return d.kind === 169 && !d.initializer; });
+                            if (uninitialized
+                                && !(derived.flags & 33554432)
+                                && !(baseDeclarationFlags & 256)
+                                && !(derivedDeclarationFlags & 256)
+                                && !((_d = derived.declarations) === null || _d === void 0 ? void 0 : _d.some(function (d) { return !!(d.flags & 16777216); }))) {
+                                var constructor = findConstructorDeclaration(ts.getClassLikeDeclarationOfSymbol(type.symbol));
+                                var propName = uninitialized.name;
+                                if (uninitialized.exclamationToken
+                                    || !constructor
+                                    || !ts.isIdentifier(propName)
+                                    || !strictNullChecks
+                                    || !isPropertyInitializedInConstructor(propName, type, constructor)) {
+                                    var errorMessage_2 = ts.Diagnostics.Property_0_will_overwrite_the_base_property_in_1_If_this_is_intentional_add_an_initializer_Otherwise_add_a_declare_modifier_or_remove_the_redundant_declaration;
+                                    error(ts.getNameOfDeclaration(derived.valueDeclaration) || derived.valueDeclaration, errorMessage_2, symbolToString(base), typeToString(baseType));
+                                }
+                            }
+                        }
+                        return "continue";
+                    }
+                    else if (isPrototypeProperty(base)) {
+                        if (isPrototypeProperty(derived) || derived.flags & 4) {
+                            return "continue";
+                        }
+                        else {
+                            ts.Debug.assert(!!(derived.flags & 98304));
+                            errorMessage = ts.Diagnostics.Class_0_defines_instance_member_function_1_but_extended_class_2_defines_it_as_instance_member_accessor;
+                        }
+                    }
+                    else if (base.flags & 98304) {
+                        errorMessage = ts.Diagnostics.Class_0_defines_instance_member_accessor_1_but_extended_class_2_defines_it_as_instance_member_function;
+                    }
+                    else {
+                        errorMessage = ts.Diagnostics.Class_0_defines_instance_member_property_1_but_extended_class_2_defines_it_as_instance_member_function;
+                    }
+                    error(ts.getNameOfDeclaration(derived.valueDeclaration) || derived.valueDeclaration, errorMessage, typeToString(baseType), symbolToString(base), typeToString(type));
+                }
+            };
+            basePropertyCheck: for (var _i = 0, baseProperties_1 = baseProperties; _i < baseProperties_1.length; _i++) {
+                var baseProperty = baseProperties_1[_i];
+                var state_10 = _loop_34(baseProperty);
+                switch (state_10) {
+                    case "continue-basePropertyCheck": continue basePropertyCheck;
+                }
+            }
+        }
+        function isPropertyAbstractOrInterface(declaration, baseDeclarationFlags) {
+            return baseDeclarationFlags & 256 && (!ts.isPropertyDeclaration(declaration) || !declaration.initializer)
+                || ts.isInterfaceDeclaration(declaration.parent);
+        }
+        function getNonInheritedProperties(type, baseTypes, properties) {
+            if (!ts.length(baseTypes)) {
+                return properties;
+            }
+            var seen = new ts.Map();
+            ts.forEach(properties, function (p) {
+                seen.set(p.escapedName, p);
+            });
+            for (var _i = 0, baseTypes_3 = baseTypes; _i < baseTypes_3.length; _i++) {
+                var base = baseTypes_3[_i];
+                var properties_5 = getPropertiesOfType(getTypeWithThisArgument(base, type.thisType));
+                for (var _a = 0, properties_4 = properties_5; _a < properties_4.length; _a++) {
+                    var prop = properties_4[_a];
+                    var existing = seen.get(prop.escapedName);
+                    if (existing && prop.parent === existing.parent) {
+                        seen.delete(prop.escapedName);
+                    }
+                }
+            }
+            return ts.arrayFrom(seen.values());
+        }
+        function checkInheritedPropertiesAreIdentical(type, typeNode) {
+            var baseTypes = getBaseTypes(type);
+            if (baseTypes.length < 2) {
+                return true;
+            }
+            var seen = new ts.Map();
+            ts.forEach(resolveDeclaredMembers(type).declaredProperties, function (p) {
+                seen.set(p.escapedName, { prop: p, containingType: type });
+            });
+            var ok = true;
+            for (var _i = 0, baseTypes_4 = baseTypes; _i < baseTypes_4.length; _i++) {
+                var base = baseTypes_4[_i];
+                var properties = getPropertiesOfType(getTypeWithThisArgument(base, type.thisType));
+                for (var _a = 0, properties_6 = properties; _a < properties_6.length; _a++) {
+                    var prop = properties_6[_a];
+                    var existing = seen.get(prop.escapedName);
+                    if (!existing) {
+                        seen.set(prop.escapedName, { prop: prop, containingType: base });
+                    }
+                    else {
+                        var isInheritedProperty = existing.containingType !== type;
+                        if (isInheritedProperty && !isPropertyIdenticalTo(existing.prop, prop)) {
+                            ok = false;
+                            var typeName1 = typeToString(existing.containingType);
+                            var typeName2 = typeToString(base);
+                            var errorInfo = ts.chainDiagnosticMessages(undefined, ts.Diagnostics.Named_property_0_of_types_1_and_2_are_not_identical, symbolToString(prop), typeName1, typeName2);
+                            errorInfo = ts.chainDiagnosticMessages(errorInfo, ts.Diagnostics.Interface_0_cannot_simultaneously_extend_types_1_and_2, typeToString(type), typeName1, typeName2);
+                            diagnostics.add(ts.createDiagnosticForNodeFromMessageChain(typeNode, errorInfo));
+                        }
+                    }
+                }
+            }
+            return ok;
+        }
+        function checkPropertyInitialization(node) {
+            if (!strictNullChecks || !strictPropertyInitialization || node.flags & 16777216) {
+                return;
+            }
+            var constructor = findConstructorDeclaration(node);
+            for (var _i = 0, _a = node.members; _i < _a.length; _i++) {
+                var member = _a[_i];
+                if (ts.getEffectiveModifierFlags(member) & 2) {
+                    continue;
+                }
+                if (!ts.isStatic(member) && isPropertyWithoutInitializer(member)) {
+                    var propName = member.name;
+                    if (ts.isIdentifier(propName) || ts.isPrivateIdentifier(propName) || ts.isComputedPropertyName(propName)) {
+                        var type = getTypeOfSymbol(getSymbolOfNode(member));
+                        if (!(type.flags & 3 || containsUndefinedType(type))) {
+                            if (!constructor || !isPropertyInitializedInConstructor(propName, type, constructor)) {
+                                error(member.name, ts.Diagnostics.Property_0_has_no_initializer_and_is_not_definitely_assigned_in_the_constructor, ts.declarationNameToString(propName));
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        function isPropertyWithoutInitializer(node) {
+            return node.kind === 169 &&
+                !ts.hasAbstractModifier(node) &&
+                !node.exclamationToken &&
+                !node.initializer;
+        }
+        function isPropertyInitializedInStaticBlocks(propName, propType, staticBlocks, startPos, endPos) {
+            for (var _i = 0, staticBlocks_2 = staticBlocks; _i < staticBlocks_2.length; _i++) {
+                var staticBlock = staticBlocks_2[_i];
+                if (staticBlock.pos >= startPos && staticBlock.pos <= endPos) {
+                    var reference = ts.factory.createPropertyAccessExpression(ts.factory.createThis(), propName);
+                    ts.setParent(reference.expression, reference);
+                    ts.setParent(reference, staticBlock);
+                    reference.flowNode = staticBlock.returnFlowNode;
+                    var flowType = getFlowTypeOfReference(reference, propType, getOptionalType(propType));
+                    if (!containsUndefinedType(flowType)) {
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
+        function isPropertyInitializedInConstructor(propName, propType, constructor) {
+            var reference = ts.isComputedPropertyName(propName)
+                ? ts.factory.createElementAccessExpression(ts.factory.createThis(), propName.expression)
+                : ts.factory.createPropertyAccessExpression(ts.factory.createThis(), propName);
+            ts.setParent(reference.expression, reference);
+            ts.setParent(reference, constructor);
+            reference.flowNode = constructor.returnFlowNode;
+            var flowType = getFlowTypeOfReference(reference, propType, getOptionalType(propType));
+            return !containsUndefinedType(flowType);
+        }
+        function checkInterfaceDeclaration(node) {
+            if (!checkGrammarDecoratorsAndModifiers(node))
+                checkGrammarInterfaceDeclaration(node);
+            checkTypeParameters(node.typeParameters);
+            addLazyDiagnostic(function () {
+                checkTypeNameIsReserved(node.name, ts.Diagnostics.Interface_name_cannot_be_0);
+                checkExportsOnMergedDeclarations(node);
+                var symbol = getSymbolOfNode(node);
+                checkTypeParameterListsIdentical(symbol);
+                var firstInterfaceDecl = ts.getDeclarationOfKind(symbol, 261);
+                if (node === firstInterfaceDecl) {
+                    var type = getDeclaredTypeOfSymbol(symbol);
+                    var typeWithThis = getTypeWithThisArgument(type);
+                    if (checkInheritedPropertiesAreIdentical(type, node.name)) {
+                        for (var _i = 0, _a = getBaseTypes(type); _i < _a.length; _i++) {
+                            var baseType = _a[_i];
+                            checkTypeAssignableTo(typeWithThis, getTypeWithThisArgument(baseType, type.thisType), node.name, ts.Diagnostics.Interface_0_incorrectly_extends_interface_1);
+                        }
+                        checkIndexConstraints(type, symbol);
+                    }
+                }
+                checkObjectTypeForDuplicateDeclarations(node);
+            });
+            ts.forEach(ts.getInterfaceBaseTypeNodes(node), function (heritageElement) {
+                if (!ts.isEntityNameExpression(heritageElement.expression) || ts.isOptionalChain(heritageElement.expression)) {
+                    error(heritageElement.expression, ts.Diagnostics.An_interface_can_only_extend_an_identifier_Slashqualified_name_with_optional_type_arguments);
+                }
+                checkTypeReferenceNode(heritageElement);
+            });
+            ts.forEach(node.members, checkSourceElement);
+            addLazyDiagnostic(function () {
+                checkTypeForDuplicateIndexSignatures(node);
+                registerForUnusedIdentifiersCheck(node);
+            });
+        }
+        function checkTypeAliasDeclaration(node) {
+            checkGrammarDecoratorsAndModifiers(node);
+            checkTypeNameIsReserved(node.name, ts.Diagnostics.Type_alias_name_cannot_be_0);
+            checkExportsOnMergedDeclarations(node);
+            checkTypeParameters(node.typeParameters);
+            if (node.type.kind === 139) {
+                if (!intrinsicTypeKinds.has(node.name.escapedText) || ts.length(node.typeParameters) !== 1) {
+                    error(node.type, ts.Diagnostics.The_intrinsic_keyword_can_only_be_used_to_declare_compiler_provided_intrinsic_types);
+                }
+            }
+            else {
+                checkSourceElement(node.type);
+                registerForUnusedIdentifiersCheck(node);
+            }
+        }
+        function computeEnumMemberValues(node) {
+            var nodeLinks = getNodeLinks(node);
+            if (!(nodeLinks.flags & 16384)) {
+                nodeLinks.flags |= 16384;
+                var autoValue = 0;
+                for (var _i = 0, _a = node.members; _i < _a.length; _i++) {
+                    var member = _a[_i];
+                    var value = computeMemberValue(member, autoValue);
+                    getNodeLinks(member).enumMemberValue = value;
+                    autoValue = typeof value === "number" ? value + 1 : undefined;
+                }
+            }
+        }
+        function computeMemberValue(member, autoValue) {
+            if (ts.isComputedNonLiteralName(member.name)) {
+                error(member.name, ts.Diagnostics.Computed_property_names_are_not_allowed_in_enums);
+            }
+            else {
+                var text = ts.getTextOfPropertyName(member.name);
+                if (ts.isNumericLiteralName(text) && !ts.isInfinityOrNaNString(text)) {
+                    error(member.name, ts.Diagnostics.An_enum_member_cannot_have_a_numeric_name);
+                }
+            }
+            if (member.initializer) {
+                return computeConstantValue(member);
+            }
+            if (member.parent.flags & 16777216 && !ts.isEnumConst(member.parent) && getEnumKind(getSymbolOfNode(member.parent)) === 0) {
+                return undefined;
+            }
+            if (autoValue !== undefined) {
+                return autoValue;
+            }
+            error(member.name, ts.Diagnostics.Enum_member_must_have_initializer);
+            return undefined;
+        }
+        function computeConstantValue(member) {
+            var enumKind = getEnumKind(getSymbolOfNode(member.parent));
+            var isConstEnum = ts.isEnumConst(member.parent);
+            var initializer = member.initializer;
+            var value = enumKind === 1 && !isLiteralEnumMember(member) ? undefined : evaluate(initializer);
+            if (value !== undefined) {
+                if (isConstEnum && typeof value === "number" && !isFinite(value)) {
+                    error(initializer, isNaN(value) ?
+                        ts.Diagnostics.const_enum_member_initializer_was_evaluated_to_disallowed_value_NaN :
+                        ts.Diagnostics.const_enum_member_initializer_was_evaluated_to_a_non_finite_value);
+                }
+            }
+            else if (enumKind === 1) {
+                error(initializer, ts.Diagnostics.Computed_values_are_not_permitted_in_an_enum_with_string_valued_members);
+                return 0;
+            }
+            else if (isConstEnum) {
+                error(initializer, ts.Diagnostics.const_enum_member_initializers_can_only_contain_literal_values_and_other_computed_enum_values);
+            }
+            else if (member.parent.flags & 16777216) {
+                error(initializer, ts.Diagnostics.In_ambient_enum_declarations_member_initializer_must_be_constant_expression);
+            }
+            else {
+                var source = checkExpression(initializer);
+                if (!isTypeAssignableToKind(source, 296)) {
+                    error(initializer, ts.Diagnostics.Only_numeric_enums_can_have_computed_members_but_this_expression_has_type_0_If_you_do_not_need_exhaustiveness_checks_consider_using_an_object_literal_instead, typeToString(source));
+                }
+                else {
+                    checkTypeAssignableTo(source, getDeclaredTypeOfSymbol(getSymbolOfNode(member.parent)), initializer, undefined);
+                }
+            }
+            return value;
+            function evaluate(expr) {
+                switch (expr.kind) {
+                    case 221:
+                        var value_2 = evaluate(expr.operand);
+                        if (typeof value_2 === "number") {
+                            switch (expr.operator) {
+                                case 39: return value_2;
+                                case 40: return -value_2;
+                                case 54: return ~value_2;
+                            }
+                        }
+                        break;
+                    case 223:
+                        var left = evaluate(expr.left);
+                        var right = evaluate(expr.right);
+                        if (typeof left === "number" && typeof right === "number") {
+                            switch (expr.operatorToken.kind) {
+                                case 51: return left | right;
+                                case 50: return left & right;
+                                case 48: return left >> right;
+                                case 49: return left >>> right;
+                                case 47: return left << right;
+                                case 52: return left ^ right;
+                                case 41: return left * right;
+                                case 43: return left / right;
+                                case 39: return left + right;
+                                case 40: return left - right;
+                                case 44: return left % right;
+                                case 42: return Math.pow(left, right);
+                            }
+                        }
+                        else if (typeof left === "string" && typeof right === "string" && expr.operatorToken.kind === 39) {
+                            return left + right;
+                        }
+                        break;
+                    case 10:
+                    case 14:
+                        return expr.text;
+                    case 8:
+                        checkGrammarNumericLiteral(expr);
+                        return +expr.text;
+                    case 214:
+                        return evaluate(expr.expression);
+                    case 79:
+                        var identifier = expr;
+                        if (ts.isInfinityOrNaNString(identifier.escapedText)) {
+                            return +(identifier.escapedText);
+                        }
+                        return ts.nodeIsMissing(expr) ? 0 : evaluateEnumMember(expr, getSymbolOfNode(member.parent), identifier.escapedText);
+                    case 209:
+                    case 208:
+                        if (isConstantMemberAccess(expr)) {
+                            var type = getTypeOfExpression(expr.expression);
+                            if (type.symbol && type.symbol.flags & 384) {
+                                var name = void 0;
+                                if (expr.kind === 208) {
+                                    name = expr.name.escapedText;
+                                }
+                                else {
+                                    name = ts.escapeLeadingUnderscores(ts.cast(expr.argumentExpression, ts.isLiteralExpression).text);
+                                }
+                                return evaluateEnumMember(expr, type.symbol, name);
+                            }
+                        }
+                        break;
+                }
+                return undefined;
+            }
+            function evaluateEnumMember(expr, enumSymbol, name) {
+                var memberSymbol = enumSymbol.exports.get(name);
+                if (memberSymbol) {
+                    var declaration = memberSymbol.valueDeclaration;
+                    if (declaration !== member) {
+                        if (declaration && isBlockScopedNameDeclaredBeforeUse(declaration, member) && ts.isEnumDeclaration(declaration.parent)) {
+                            return getEnumMemberValue(declaration);
+                        }
+                        error(expr, ts.Diagnostics.A_member_initializer_in_a_enum_declaration_cannot_reference_members_declared_after_it_including_members_defined_in_other_enums);
+                        return 0;
+                    }
+                    else {
+                        error(expr, ts.Diagnostics.Property_0_is_used_before_being_assigned, symbolToString(memberSymbol));
+                    }
+                }
+                return undefined;
+            }
+        }
+        function isConstantMemberAccess(node) {
+            var type = getTypeOfExpression(node);
+            if (type === errorType) {
+                return false;
+            }
+            return node.kind === 79 ||
+                node.kind === 208 && isConstantMemberAccess(node.expression) ||
+                node.kind === 209 && isConstantMemberAccess(node.expression) &&
+                    ts.isStringLiteralLike(node.argumentExpression);
+        }
+        function checkEnumDeclaration(node) {
+            addLazyDiagnostic(function () { return checkEnumDeclarationWorker(node); });
+        }
+        function checkEnumDeclarationWorker(node) {
+            checkGrammarDecoratorsAndModifiers(node);
+            checkCollisionsForDeclarationName(node, node.name);
+            checkExportsOnMergedDeclarations(node);
+            node.members.forEach(checkEnumMember);
+            computeEnumMemberValues(node);
+            var enumSymbol = getSymbolOfNode(node);
+            var firstDeclaration = ts.getDeclarationOfKind(enumSymbol, node.kind);
+            if (node === firstDeclaration) {
+                if (enumSymbol.declarations && enumSymbol.declarations.length > 1) {
+                    var enumIsConst_1 = ts.isEnumConst(node);
+                    ts.forEach(enumSymbol.declarations, function (decl) {
+                        if (ts.isEnumDeclaration(decl) && ts.isEnumConst(decl) !== enumIsConst_1) {
+                            error(ts.getNameOfDeclaration(decl), ts.Diagnostics.Enum_declarations_must_all_be_const_or_non_const);
+                        }
+                    });
+                }
+                var seenEnumMissingInitialInitializer_1 = false;
+                ts.forEach(enumSymbol.declarations, function (declaration) {
+                    if (declaration.kind !== 263) {
+                        return false;
+                    }
+                    var enumDeclaration = declaration;
+                    if (!enumDeclaration.members.length) {
+                        return false;
+                    }
+                    var firstEnumMember = enumDeclaration.members[0];
+                    if (!firstEnumMember.initializer) {
+                        if (seenEnumMissingInitialInitializer_1) {
+                            error(firstEnumMember.name, ts.Diagnostics.In_an_enum_with_multiple_declarations_only_one_declaration_can_omit_an_initializer_for_its_first_enum_element);
+                        }
+                        else {
+                            seenEnumMissingInitialInitializer_1 = true;
+                        }
+                    }
+                });
+            }
+        }
+        function checkEnumMember(node) {
+            if (ts.isPrivateIdentifier(node.name)) {
+                error(node, ts.Diagnostics.An_enum_member_cannot_be_named_with_a_private_identifier);
+            }
+        }
+        function getFirstNonAmbientClassOrFunctionDeclaration(symbol) {
+            var declarations = symbol.declarations;
+            if (declarations) {
+                for (var _i = 0, declarations_9 = declarations; _i < declarations_9.length; _i++) {
+                    var declaration = declarations_9[_i];
+                    if ((declaration.kind === 260 ||
+                        (declaration.kind === 259 && ts.nodeIsPresent(declaration.body))) &&
+                        !(declaration.flags & 16777216)) {
+                        return declaration;
+                    }
+                }
+            }
+            return undefined;
+        }
+        function inSameLexicalScope(node1, node2) {
+            var container1 = ts.getEnclosingBlockScopeContainer(node1);
+            var container2 = ts.getEnclosingBlockScopeContainer(node2);
+            if (isGlobalSourceFile(container1)) {
+                return isGlobalSourceFile(container2);
+            }
+            else if (isGlobalSourceFile(container2)) {
+                return false;
+            }
+            else {
+                return container1 === container2;
+            }
+        }
+        function checkModuleDeclaration(node) {
+            if (node.body) {
+                checkSourceElement(node.body);
+                if (!ts.isGlobalScopeAugmentation(node)) {
+                    registerForUnusedIdentifiersCheck(node);
+                }
+            }
+            addLazyDiagnostic(checkModuleDeclarationDiagnostics);
+            function checkModuleDeclarationDiagnostics() {
+                var isGlobalAugmentation = ts.isGlobalScopeAugmentation(node);
+                var inAmbientContext = node.flags & 16777216;
+                if (isGlobalAugmentation && !inAmbientContext) {
+                    error(node.name, ts.Diagnostics.Augmentations_for_the_global_scope_should_have_declare_modifier_unless_they_appear_in_already_ambient_context);
+                }
+                var isAmbientExternalModule = ts.isAmbientModule(node);
+                var contextErrorMessage = isAmbientExternalModule
+                    ? ts.Diagnostics.An_ambient_module_declaration_is_only_allowed_at_the_top_level_in_a_file
+                    : ts.Diagnostics.A_namespace_declaration_is_only_allowed_at_the_top_level_of_a_namespace_or_module;
+                if (checkGrammarModuleElementContext(node, contextErrorMessage)) {
+                    return;
+                }
+                if (!checkGrammarDecoratorsAndModifiers(node)) {
+                    if (!inAmbientContext && node.name.kind === 10) {
+                        grammarErrorOnNode(node.name, ts.Diagnostics.Only_ambient_modules_can_use_quoted_names);
+                    }
+                }
+                if (ts.isIdentifier(node.name)) {
+                    checkCollisionsForDeclarationName(node, node.name);
+                }
+                checkExportsOnMergedDeclarations(node);
+                var symbol = getSymbolOfNode(node);
+                if (symbol.flags & 512
+                    && !inAmbientContext
+                    && symbol.declarations
+                    && symbol.declarations.length > 1
+                    && isInstantiatedModule(node, ts.shouldPreserveConstEnums(compilerOptions))) {
+                    var firstNonAmbientClassOrFunc = getFirstNonAmbientClassOrFunctionDeclaration(symbol);
+                    if (firstNonAmbientClassOrFunc) {
+                        if (ts.getSourceFileOfNode(node) !== ts.getSourceFileOfNode(firstNonAmbientClassOrFunc)) {
+                            error(node.name, ts.Diagnostics.A_namespace_declaration_cannot_be_in_a_different_file_from_a_class_or_function_with_which_it_is_merged);
+                        }
+                        else if (node.pos < firstNonAmbientClassOrFunc.pos) {
+                            error(node.name, ts.Diagnostics.A_namespace_declaration_cannot_be_located_prior_to_a_class_or_function_with_which_it_is_merged);
+                        }
+                    }
+                    var mergedClass = ts.getDeclarationOfKind(symbol, 260);
+                    if (mergedClass &&
+                        inSameLexicalScope(node, mergedClass)) {
+                        getNodeLinks(node).flags |= 32768;
+                    }
+                }
+                if (isAmbientExternalModule) {
+                    if (ts.isExternalModuleAugmentation(node)) {
+                        var checkBody = isGlobalAugmentation || (getSymbolOfNode(node).flags & 33554432);
+                        if (checkBody && node.body) {
+                            for (var _i = 0, _a = node.body.statements; _i < _a.length; _i++) {
+                                var statement = _a[_i];
+                                checkModuleAugmentationElement(statement, isGlobalAugmentation);
+                            }
+                        }
+                    }
+                    else if (isGlobalSourceFile(node.parent)) {
+                        if (isGlobalAugmentation) {
+                            error(node.name, ts.Diagnostics.Augmentations_for_the_global_scope_can_only_be_directly_nested_in_external_modules_or_ambient_module_declarations);
+                        }
+                        else if (ts.isExternalModuleNameRelative(ts.getTextOfIdentifierOrLiteral(node.name))) {
+                            error(node.name, ts.Diagnostics.Ambient_module_declaration_cannot_specify_relative_module_name);
+                        }
+                    }
+                    else {
+                        if (isGlobalAugmentation) {
+                            error(node.name, ts.Diagnostics.Augmentations_for_the_global_scope_can_only_be_directly_nested_in_external_modules_or_ambient_module_declarations);
+                        }
+                        else {
+                            error(node.name, ts.Diagnostics.Ambient_modules_cannot_be_nested_in_other_modules_or_namespaces);
+                        }
+                    }
+                }
+            }
+        }
+        function checkModuleAugmentationElement(node, isGlobalAugmentation) {
+            switch (node.kind) {
+                case 240:
+                    for (var _i = 0, _a = node.declarationList.declarations; _i < _a.length; _i++) {
+                        var decl = _a[_i];
+                        checkModuleAugmentationElement(decl, isGlobalAugmentation);
+                    }
+                    break;
+                case 274:
+                case 275:
+                    grammarErrorOnFirstToken(node, ts.Diagnostics.Exports_and_export_assignments_are_not_permitted_in_module_augmentations);
+                    break;
+                case 268:
+                case 269:
+                    grammarErrorOnFirstToken(node, ts.Diagnostics.Imports_are_not_permitted_in_module_augmentations_Consider_moving_them_to_the_enclosing_external_module);
+                    break;
+                case 205:
+                case 257:
+                    var name = node.name;
+                    if (ts.isBindingPattern(name)) {
+                        for (var _b = 0, _c = name.elements; _b < _c.length; _b++) {
+                            var el = _c[_b];
+                            checkModuleAugmentationElement(el, isGlobalAugmentation);
+                        }
+                        break;
+                    }
+                case 260:
+                case 263:
+                case 259:
+                case 261:
+                case 264:
+                case 262:
+                    if (isGlobalAugmentation) {
+                        return;
+                    }
+                    break;
+            }
+        }
+        function getFirstNonModuleExportsIdentifier(node) {
+            switch (node.kind) {
+                case 79:
+                    return node;
+                case 163:
+                    do {
+                        node = node.left;
+                    } while (node.kind !== 79);
+                    return node;
+                case 208:
+                    do {
+                        if (ts.isModuleExportsAccessExpression(node.expression) && !ts.isPrivateIdentifier(node.name)) {
+                            return node.name;
+                        }
+                        node = node.expression;
+                    } while (node.kind !== 79);
+                    return node;
+            }
+        }
+        function checkExternalImportOrExportDeclaration(node) {
+            var moduleName = ts.getExternalModuleName(node);
+            if (!moduleName || ts.nodeIsMissing(moduleName)) {
+                return false;
+            }
+            if (!ts.isStringLiteral(moduleName)) {
+                error(moduleName, ts.Diagnostics.String_literal_expected);
+                return false;
+            }
+            var inAmbientExternalModule = node.parent.kind === 265 && ts.isAmbientModule(node.parent.parent);
+            if (node.parent.kind !== 308 && !inAmbientExternalModule) {
+                error(moduleName, node.kind === 275 ?
+                    ts.Diagnostics.Export_declarations_are_not_permitted_in_a_namespace :
+                    ts.Diagnostics.Import_declarations_in_a_namespace_cannot_reference_a_module);
+                return false;
+            }
+            if (inAmbientExternalModule && ts.isExternalModuleNameRelative(moduleName.text)) {
+                if (!isTopLevelInExternalModuleAugmentation(node)) {
+                    error(node, ts.Diagnostics.Import_or_export_declaration_in_an_ambient_module_declaration_cannot_reference_module_through_relative_module_name);
+                    return false;
+                }
+            }
+            if (!ts.isImportEqualsDeclaration(node) && node.assertClause) {
+                var hasError = false;
+                for (var _i = 0, _a = node.assertClause.elements; _i < _a.length; _i++) {
+                    var clause = _a[_i];
+                    if (!ts.isStringLiteral(clause.value)) {
+                        hasError = true;
+                        error(clause.value, ts.Diagnostics.Import_assertion_values_must_be_string_literal_expressions);
+                    }
+                }
+                return !hasError;
+            }
+            return true;
+        }
+        function checkAliasSymbol(node) {
+            var _a, _b, _c, _d, _e;
+            var symbol = getSymbolOfNode(node);
+            var target = resolveAlias(symbol);
+            if (target !== unknownSymbol) {
+                symbol = getMergedSymbol(symbol.exportSymbol || symbol);
+                if (ts.isInJSFile(node) && !(target.flags & 111551) && !ts.isTypeOnlyImportOrExportDeclaration(node)) {
+                    var errorNode = ts.isImportOrExportSpecifier(node) ? node.propertyName || node.name :
+                        ts.isNamedDeclaration(node) ? node.name :
+                            node;
+                    ts.Debug.assert(node.kind !== 277);
+                    if (node.kind === 278) {
+                        var diag = error(errorNode, ts.Diagnostics.Types_cannot_appear_in_export_declarations_in_JavaScript_files);
+                        var alreadyExportedSymbol = (_b = (_a = ts.getSourceFileOfNode(node).symbol) === null || _a === void 0 ? void 0 : _a.exports) === null || _b === void 0 ? void 0 : _b.get((node.propertyName || node.name).escapedText);
+                        if (alreadyExportedSymbol === target) {
+                            var exportingDeclaration = (_c = alreadyExportedSymbol.declarations) === null || _c === void 0 ? void 0 : _c.find(ts.isJSDocNode);
+                            if (exportingDeclaration) {
+                                ts.addRelatedInfo(diag, ts.createDiagnosticForNode(exportingDeclaration, ts.Diagnostics._0_is_automatically_exported_here, ts.unescapeLeadingUnderscores(alreadyExportedSymbol.escapedName)));
+                            }
+                        }
+                    }
+                    else {
+                        ts.Debug.assert(node.kind !== 257);
+                        var importDeclaration = ts.findAncestor(node, ts.or(ts.isImportDeclaration, ts.isImportEqualsDeclaration));
+                        var moduleSpecifier = (_e = (importDeclaration && ((_d = ts.tryGetModuleSpecifierFromDeclaration(importDeclaration)) === null || _d === void 0 ? void 0 : _d.text))) !== null && _e !== void 0 ? _e : "...";
+                        var importedIdentifier = ts.unescapeLeadingUnderscores(ts.isIdentifier(errorNode) ? errorNode.escapedText : symbol.escapedName);
+                        error(errorNode, ts.Diagnostics._0_is_a_type_and_cannot_be_imported_in_JavaScript_files_Use_1_in_a_JSDoc_type_annotation, importedIdentifier, "import(\"".concat(moduleSpecifier, "\").").concat(importedIdentifier));
+                    }
+                    return;
+                }
+                var targetFlags = getAllSymbolFlags(target);
+                var excludedMeanings = (symbol.flags & (111551 | 1048576) ? 111551 : 0) |
+                    (symbol.flags & 788968 ? 788968 : 0) |
+                    (symbol.flags & 1920 ? 1920 : 0);
+                if (targetFlags & excludedMeanings) {
+                    var message = node.kind === 278 ?
+                        ts.Diagnostics.Export_declaration_conflicts_with_exported_declaration_of_0 :
+                        ts.Diagnostics.Import_declaration_conflicts_with_local_declaration_of_0;
+                    error(node, message, symbolToString(symbol));
+                }
+                if (compilerOptions.isolatedModules
+                    && !ts.isTypeOnlyImportOrExportDeclaration(node)
+                    && !(node.flags & 16777216)) {
+                    var typeOnlyAlias = getTypeOnlyAliasDeclaration(symbol);
+                    var isType = !(targetFlags & 111551);
+                    if (isType || typeOnlyAlias) {
+                        switch (node.kind) {
+                            case 270:
+                            case 273:
+                            case 268: {
+                                if (compilerOptions.preserveValueImports) {
+                                    ts.Debug.assertIsDefined(node.name, "An ImportClause with a symbol should have a name");
+                                    var message = isType
+                                        ? ts.Diagnostics._0_is_a_type_and_must_be_imported_using_a_type_only_import_when_preserveValueImports_and_isolatedModules_are_both_enabled
+                                        : ts.Diagnostics._0_resolves_to_a_type_only_declaration_and_must_be_imported_using_a_type_only_import_when_preserveValueImports_and_isolatedModules_are_both_enabled;
+                                    var name = ts.idText(node.kind === 273 ? node.propertyName || node.name : node.name);
+                                    addTypeOnlyDeclarationRelatedInfo(error(node, message, name), isType ? undefined : typeOnlyAlias, name);
+                                }
+                                if (isType && node.kind === 268 && ts.hasEffectiveModifier(node, 1)) {
+                                    error(node, ts.Diagnostics.Cannot_use_export_import_on_a_type_or_type_only_namespace_when_the_isolatedModules_flag_is_provided);
+                                }
+                                break;
+                            }
+                            case 278: {
+                                if (ts.getSourceFileOfNode(typeOnlyAlias) !== ts.getSourceFileOfNode(node)) {
+                                    var message = isType
+                                        ? ts.Diagnostics.Re_exporting_a_type_when_the_isolatedModules_flag_is_provided_requires_using_export_type
+                                        : ts.Diagnostics._0_resolves_to_a_type_only_declaration_and_must_be_re_exported_using_a_type_only_re_export_when_isolatedModules_is_enabled;
+                                    var name = ts.idText(node.propertyName || node.name);
+                                    addTypeOnlyDeclarationRelatedInfo(error(node, message, name), isType ? undefined : typeOnlyAlias, name);
+                                    return;
+                                }
+                            }
+                        }
+                    }
+                }
+                if (ts.isImportSpecifier(node)) {
+                    var targetSymbol = checkDeprecatedAliasedSymbol(symbol, node);
+                    if (isDeprecatedAliasedSymbol(targetSymbol) && targetSymbol.declarations) {
+                        addDeprecatedSuggestion(node, targetSymbol.declarations, targetSymbol.escapedName);
+                    }
+                }
+            }
+        }
+        function isDeprecatedAliasedSymbol(symbol) {
+            return !!symbol.declarations && ts.every(symbol.declarations, function (d) { return !!(ts.getCombinedNodeFlags(d) & 268435456); });
+        }
+        function checkDeprecatedAliasedSymbol(symbol, location) {
+            if (!(symbol.flags & 2097152))
+                return symbol;
+            var targetSymbol = resolveAlias(symbol);
+            if (targetSymbol === unknownSymbol)
+                return targetSymbol;
+            while (symbol.flags & 2097152) {
+                var target = getImmediateAliasedSymbol(symbol);
+                if (target) {
+                    if (target === targetSymbol)
+                        break;
+                    if (target.declarations && ts.length(target.declarations)) {
+                        if (isDeprecatedAliasedSymbol(target)) {
+                            addDeprecatedSuggestion(location, target.declarations, target.escapedName);
+                            break;
+                        }
+                        else {
+                            if (symbol === targetSymbol)
+                                break;
+                            symbol = target;
+                        }
+                    }
+                }
+                else {
+                    break;
+                }
+            }
+            return targetSymbol;
+        }
+        function checkImportBinding(node) {
+            checkCollisionsForDeclarationName(node, node.name);
+            checkAliasSymbol(node);
+            if (node.kind === 273 &&
+                ts.idText(node.propertyName || node.name) === "default" &&
+                ts.getESModuleInterop(compilerOptions) &&
+                moduleKind !== ts.ModuleKind.System && (moduleKind < ts.ModuleKind.ES2015 || ts.getSourceFileOfNode(node).impliedNodeFormat === ts.ModuleKind.CommonJS)) {
+                checkExternalEmitHelpers(node, 131072);
+            }
+        }
+        function checkAssertClause(declaration) {
+            var _a;
+            if (declaration.assertClause) {
+                var validForTypeAssertions = ts.isExclusivelyTypeOnlyImportOrExport(declaration);
+                var override = ts.getResolutionModeOverrideForClause(declaration.assertClause, validForTypeAssertions ? grammarErrorOnNode : undefined);
+                if (validForTypeAssertions && override) {
+                    if (!ts.isNightly()) {
+                        grammarErrorOnNode(declaration.assertClause, ts.Diagnostics.resolution_mode_assertions_are_unstable_Use_nightly_TypeScript_to_silence_this_error_Try_updating_with_npm_install_D_typescript_next);
+                    }
+                    if (ts.getEmitModuleResolutionKind(compilerOptions) !== ts.ModuleResolutionKind.Node16 && ts.getEmitModuleResolutionKind(compilerOptions) !== ts.ModuleResolutionKind.NodeNext) {
+                        return grammarErrorOnNode(declaration.assertClause, ts.Diagnostics.resolution_mode_assertions_are_only_supported_when_moduleResolution_is_node16_or_nodenext);
+                    }
+                    return;
+                }
+                var mode = (moduleKind === ts.ModuleKind.NodeNext) && declaration.moduleSpecifier && getUsageModeForExpression(declaration.moduleSpecifier);
+                if (mode !== ts.ModuleKind.ESNext && moduleKind !== ts.ModuleKind.ESNext) {
+                    return grammarErrorOnNode(declaration.assertClause, moduleKind === ts.ModuleKind.NodeNext
+                        ? ts.Diagnostics.Import_assertions_are_not_allowed_on_statements_that_transpile_to_commonjs_require_calls
+                        : ts.Diagnostics.Import_assertions_are_only_supported_when_the_module_option_is_set_to_esnext_or_nodenext);
+                }
+                if (ts.isImportDeclaration(declaration) ? (_a = declaration.importClause) === null || _a === void 0 ? void 0 : _a.isTypeOnly : declaration.isTypeOnly) {
+                    return grammarErrorOnNode(declaration.assertClause, ts.Diagnostics.Import_assertions_cannot_be_used_with_type_only_imports_or_exports);
+                }
+                if (override) {
+                    return grammarErrorOnNode(declaration.assertClause, ts.Diagnostics.resolution_mode_can_only_be_set_for_type_only_imports);
+                }
+            }
+        }
+        function checkImportDeclaration(node) {
+            if (checkGrammarModuleElementContext(node, ts.isInJSFile(node) ? ts.Diagnostics.An_import_declaration_can_only_be_used_at_the_top_level_of_a_module : ts.Diagnostics.An_import_declaration_can_only_be_used_at_the_top_level_of_a_namespace_or_module)) {
+                return;
+            }
+            if (!checkGrammarDecoratorsAndModifiers(node) && ts.hasEffectiveModifiers(node)) {
+                grammarErrorOnFirstToken(node, ts.Diagnostics.An_import_declaration_cannot_have_modifiers);
+            }
+            if (checkExternalImportOrExportDeclaration(node)) {
+                var importClause = node.importClause;
+                if (importClause && !checkGrammarImportClause(importClause)) {
+                    if (importClause.name) {
+                        checkImportBinding(importClause);
+                    }
+                    if (importClause.namedBindings) {
+                        if (importClause.namedBindings.kind === 271) {
+                            checkImportBinding(importClause.namedBindings);
+                            if (moduleKind !== ts.ModuleKind.System && (moduleKind < ts.ModuleKind.ES2015 || ts.getSourceFileOfNode(node).impliedNodeFormat === ts.ModuleKind.CommonJS) && ts.getESModuleInterop(compilerOptions)) {
+                                checkExternalEmitHelpers(node, 65536);
+                            }
+                        }
+                        else {
+                            var moduleExisted = resolveExternalModuleName(node, node.moduleSpecifier);
+                            if (moduleExisted) {
+                                ts.forEach(importClause.namedBindings.elements, checkImportBinding);
+                            }
+                        }
+                    }
+                }
+            }
+            checkAssertClause(node);
+        }
+ 

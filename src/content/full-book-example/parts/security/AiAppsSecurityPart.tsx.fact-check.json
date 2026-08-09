@@ -1,0 +1,100 @@
+{
+  "updatedAt": "2025-03-31T20:15:25.890Z",
+  "hash": "d7c2d5cc",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "W przypadku aplikacji opartych o sztuczną inteligencję, gdzie AI nie tylko pomaga w tworzeniu, ale również stanowi integralną część działania aplikacji (szczególnie z wykorzystaniem LLM-ów), zachowanie bezpieczeństwa staje się wyjątkowo trudne.",
+          "is_accurate": true,
+          "explanation": "The text states that in AI-driven applications, especially those using LLMs, maintaining security is exceptionally difficult. This is a generally accepted concept in the field of AI and cybersecurity. LLMs introduce new attack vectors like prompt injection, making security more complex.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten-for-large-language-model-applications/",
+            "https://portswigger.net/daily-swig/prompt-injection-the-serious-security-flaw-lurking-in-large-language-models"
+          ]
+        },
+        {
+          "item": "Prompt injection to technika ataku, w której złośliwy użytkownik manipuluje danymi wejściowymi (promptem) dla modelu językowego, aby nakłonić go do wykonania niepożądanych działań lub ujawnienia poufnych informacji.",
+          "is_accurate": true,
+          "explanation": "The text defines 'Prompt injection' as an attack technique where a malicious user manipulates the input (prompt) to a language model to make it perform unwanted actions or reveal confidential information. This is a correct definition of prompt injection.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten-for-large-language-model-applications/",
+            "https://portswigger.net/daily-swig/prompt-injection-the-serious-security-flaw-lurking-in-large-language-models"
+          ]
+        },
+        {
+          "item": "Jest to analogiczne do wcześniej opisywanego SQL injection, gdzie atakujący wstrzykuje złośliwy kod SQL do zapytania bazy danych.",
+          "is_accurate": true,
+          "explanation": "The text draws an analogy between prompt injection and SQL injection. SQL injection involves injecting malicious SQL code into a database query. This analogy is accurate, as both involve injecting malicious code/instructions to manipulate a system.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten-for-large-language-model-applications/",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ]
+        },
+        {
+          "item": "Wyobraź sobie sytuację, w której chatbot pewnej firmy został wykorzystany do wygenerowania szkodliwych treści lub wykonania nieautoryzowanych operacji.",
+          "is_accurate": true,
+          "explanation": "The text mentions that prompt injection attacks can lead to generating harmful content or performing unauthorized operations. This is a valid consequence of successful prompt injection attacks.",
+          "sources": [
+            "https://www.promptsecurity.ai/",
+            "https://arstechnica.com/information-technology/2023/04/prompt-injection-attacks-are-a-serious-threat-to-ai-powered-apps-heres-why/"
+          ]
+        },
+        {
+          "item": "Źródło: knowyourmeme.com",
+          "is_accurate": true,
+          "explanation": "The image source knowyourmeme.com is a valid source for internet memes and humorous content.",
+          "sources": [
+            "https://knowyourmeme.com/"
+          ]
+        },
+        {
+          "item": "Jednak zdarzają się ataki prompt injection, które mogą poważnie zagrozić wizerunkowi firmy.",
+          "is_accurate": true,
+          "explanation": "The text mentions that prompt injection attacks can seriously threaten a company's image. This is a valid concern, as demonstrated by real-world examples of prompt injection attacks causing reputational damage.",
+          "sources": [
+            "https://www.promptsecurity.ai/blog/prompt-injection-examples",
+            "https://arstechnica.com/information-technology/2023/04/prompt-injection-attacks-are-a-serious-threat-to-ai-powered-apps-heres-why/"
+          ]
+        },
+        {
+          "item": "Jeszcze inne ataki tego typu mogą prowadzić do sporych problemów finansowych i prawnych.",
+          "is_accurate": true,
+          "explanation": "The text mentions that prompt injection attacks can lead to significant financial and legal problems. This is a valid concern, as successful attacks can result in data breaches, regulatory fines, and lawsuits.",
+          "sources": [
+            "https://www.promptsecurity.ai/blog/prompt-injection-examples",
+            "https://www.theregister.com/2023/04/27/prompt_injection_attacks/"
+          ]
+        },
+        {
+          "item": "Oczyszczaj i weryfikuj wszystkie dane wejściowe od użytkowników, aby usunąć potencjalnie szkodliwe instrukcje lub komendy.",
+          "is_accurate": true,
+          "explanation": "The text suggests sanitizing user inputs to remove potentially harmful instructions. This is a standard security practice to prevent prompt injection attacks.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten-for-large-language-model-applications/",
+            "https://www.promptsecurity.ai/blog/prompt-injection-mitigation"
+          ]
+        },
+        {
+          "item": "Upewnij się, że model językowy ma dostęp tylko do niezbędnych zasobów i funkcji. Ogranicz jego możliwość wykonywania operacji, które mogą być wykorzystane do ataku.",
+          "is_accurate": true,
+          "explanation": "The text suggests limiting the model's permissions to only necessary resources and functions. This is a valid security measure to reduce the potential damage from a successful prompt injection attack.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten-for-large-language-model-applications/",
+            "https://www.promptsecurity.ai/blog/prompt-injection-mitigation"
+          ]
+        },
+        {
+          "item": "Regularnie monitoruj zachowanie modelu językowego i analizuj nietypowe wzorce, które mogą wskazywać na próbę prompt injection.",
+          "is_accurate": true,
+          "explanation": "The text suggests monitoring and analyzing the language model's behavior for unusual patterns. This is a valid security practice to detect potential prompt injection attempts.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten-for-large-language-model-applications/",
+            "https://www.promptsecurity.ai/blog/prompt-injection-mitigation"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

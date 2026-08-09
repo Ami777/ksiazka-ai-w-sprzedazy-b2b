@@ -1,0 +1,15 @@
+.tools {
+    position: fixed;
+    left: 0;
+    max-width: 100px;
+    top: 10vh;
+    background: #cfcfcf;
+    box-shadow: 0 0 0 1px var(--color-pageSheet);
+    padding: 10px;
+}
+
+@media print {
+    .tools {
+        display: none;
+    }
+}

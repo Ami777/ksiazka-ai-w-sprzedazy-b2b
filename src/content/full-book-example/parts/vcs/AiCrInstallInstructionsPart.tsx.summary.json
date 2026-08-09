@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:12:26.234Z",
+  "hash": "5f8ab768",
+  "data": {
+    "overallTopic": "Konfiguracja automatycznego code review z AI w GitHubie.",
+    "valueProposition": "Dowiesz się, jak zautomatyzować proces code review w swoim projekcie GitHub, wykorzystując AI, co pozwoli na szybsze wykrywanie potencjalnych problemów i poprawę jakości kodu.",
+    "contentOverview": "Rozdział opisuje, jak skonfigurować automatyczny code review z wykorzystaniem AI w repozytorium GitHub. Obejmuje przygotowanie repozytorium, utworzenie pliku konfiguracyjnego workflow, pobranie i zapisanie klucza API OpenAI oraz przesłanie zmian na Git.",
+    "keyPoints": [
+      "Upewnij się, że masz utworzone repozytorium na GitHubie i jesteś na głównej gałęzi.",
+      "Stwórz plik .github/workflows/pr_agent.yml z odpowiednią konfiguracją.",
+      "Pobierz klucz API z platformy OpenAI i nazwij go np. \"pr_agent\".",
+      "Zapisz klucz API OpenAI w ustawieniach GitHub jako secret o nazwie OPENAI_KEY.",
+      "Wyślij plik konfiguracyjny na Git."
+    ]
+  }
+}

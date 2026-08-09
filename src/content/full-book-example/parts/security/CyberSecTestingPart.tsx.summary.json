@@ -1,0 +1,18 @@
+{
+  "updatedAt": "2025-03-31T21:12:18.722Z",
+  "hash": "6c664364",
+  "data": {
+    "overallTopic": "Rozdział poświęcony jest testowaniu bezpieczeństwa aplikacji, w szczególności z wykorzystaniem narzędzia ZAP (Zed Attack Proxy).",
+    "valueProposition": "Dowiesz się, jak samodzielnie testować bezpieczeństwo swojej aplikacji webowej, identyfikować potencjalne luki i wykorzystywać raporty z narzędzi takich jak ZAP do poprawy bezpieczeństwa z pomocą AI. Pozwoli Ci to na wczesne wykrycie i naprawienie błędów, oszczędzając potencjalne koszty związane z atakami.",
+    "contentOverview": "Rozdział omawia testowanie bezpieczeństwa aplikacji, w tym samodzielne ataki, skanery podatności (OpenVAS, ZAP) oraz zlecanie pentestów profesjonalnym firmom. Szczegółowo opisano użycie ZAP (Zed Attack Proxy) do testowania aplikacji webowych pod kątem podatności na ataki z zewnątrz. Przedstawiono krok po kroku, jak uruchomić ZAP, przeskanować frontend i backend aplikacji, a następnie wykorzystać raporty z ZAP do poprawy bezpieczeństwa za pomocą asystenta AI.",
+    "keyPoints": [
+      "Samodzielne testowanie aplikacji za pomocą ataków DoS i DDoS (z zachowaniem ostrożności prawnej).",
+      "Wykorzystanie automatycznych skanerów podatności, takich jak OpenVAS i ZAP.",
+      "Zlecanie pentestów profesjonalnym firmom w celu zapewnienia wysokiego poziomu bezpieczeństwa.",
+      "Użycie ZAP (Zed Attack Proxy) do skanowania aplikacji webowych.",
+      "Skanowanie zarówno frontendu, jak i backendu aplikacji.",
+      "Wykorzystanie raportów z ZAP do identyfikacji i naprawy błędów bezpieczeństwa.",
+      "Użycie asystenta AI do poprawy bezpieczeństwa aplikacji na podstawie raportów z ZAP."
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2025-03-31T21:11:59.808Z",
+  "hash": "63346c5c",
+  "data": {
+    "overallTopic": "Rozdział omawia różne opcje hostingowe dla aplikacji PHP, zarówno płatne, jak i darmowe, oraz przedstawia podstawowe kroki wdrażania aplikacji PHP na serwerze.",
+    "valueProposition": "Poznasz popularne i niedrogie opcje hostingowe dla PHP, co pomoże Ci wybrać najlepsze rozwiązanie dla Twojej aplikacji. Dowiesz się również, jak umieścić aplikację PHP na serwerze, co jest kluczowe dla jej uruchomienia.",
+    "contentOverview": "Rozdział zawiera przegląd popularnych i niedrogich hostingów PHP, takich jak Hostinger, IONOS, Bluehost, GoogieHost, InfinityFree i Cloudways. Dla każdego hostingu przedstawiono informacje o cenie, obsłudze PHP, przestrzeni dyskowej, bezpieczeństwie oraz zaletach i wadach. Dodatkowo, rozdział zawiera instrukcje dotyczące umieszczania aplikacji PHP na serwerze, w tym tworzenia bazy danych i przesyłania plików przez FTP.",
+    "keyPoints": [
+      "PHP pozostaje jednym z fundamentów tworzenia stron internetowych.",
+      "Hostinger oferuje budżetowe plany hostingowe ze wsparciem AI.",
+      "IONOS wyróżnia się niską ceną początkową i bezpieczeństwem klasy korporacyjnej.",
+      "Bluehost jest przyjazny dla początkujących i zintegrowany z WordPress.",
+      "GoogieHost oferuje darmowy hosting z ograniczeniami.",
+      "InfinityFree zapewnia nielimitowaną przestrzeń dyskową i przepustowość, ale brakuje mu ważnych funkcji.",
+      "Cloudways oferuje premium managed cloud hosting z zaawansowanymi funkcjami.",
+      "Uruchomienie aplikacji PHP na serwerze składa się z wrzucenia plików przez FTP i utworzenia bazy w phpMyAdmin."
+    ]
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "updatedAt": "2025-03-31T20:14:02.242Z",
+  "hash": "5622bd1f",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "PaaS (Platform as a Service) to model chmurowy, który dostarcza platformę pozwalającą na tworzenie, uruchamianie i zarządzanie aplikacjami bez konieczności zajmowania się infrastrukturą. Dostawca PaaS zapewnia serwery, systemy operacyjne, bazy danych i inne narzędzia potrzebne do hostowania aplikacji.",
+          "is_accurate": true,
+          "explanation": "PaaS (Platform as a Service) is indeed a cloud computing model that provides a platform allowing customers to develop, run, and manage applications without the complexity of building and maintaining the infrastructure typically associated with developing and launching an app. This definition is widely accepted and can be found across various cloud computing resources.",
+          "sources": [
+            "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-paas",
+            "https://www.oracle.com/uk/cloud/platform/what-is-paas/",
+            "https://aws.amazon.com/what-is/paas/"
+          ]
+        },
+        {
+          "item": "Szybsze wdrożenie aplikacji - jeżeli skorzystasz z odpowiedniej platformy, to jej uruchomienie będzie dużo prostsze niż na zwykłych chmurach",
+          "is_accurate": true,
+          "explanation": "The statement accurately reflects a key advantage of PaaS, which is faster application deployment. PaaS solutions provide pre-configured environments and tools that streamline the development and deployment process, significantly reducing the time it takes to get an application up and running compared to traditional infrastructure setups.",
+          "sources": [
+            "https://www.ibm.com/cloud/learn/paas",
+            "https://www.oracle.com/uk/cloud/platform/what-is-paas/"
+          ]
+        },
+        {
+          "item": "Skalowalność - kiedy Twojej aplikacji zacznie używać więcej użytkowników, to nadal będzie działała płynnie",
+          "is_accurate": true,
+          "explanation": "The statement accurately describes the scalability benefits of PaaS. PaaS solutions are designed to automatically scale resources based on application demand, ensuring that applications can handle increased user traffic without performance degradation.",
+          "sources": [
+            "https://www.ibm.com/cloud/learn/paas",
+            "https://www.oracle.com/uk/cloud/platform/what-is-paas/"
+          ]
+        },
+        {
+          "item": "Oszczędność kosztów związanych z infrastrukturą - w praktyce zazwyczaj jest to rozwiązanie tańsze, biorąc pod uwagę dodatkowe wymagania na wielu innych platformach",
+          "is_accurate": true,
+          "explanation": "The statement regarding cost savings is generally accurate. PaaS can often lead to cost savings by reducing the need for infrastructure management and associated operational expenses. However, the actual cost-effectiveness depends on the specific PaaS offering and usage patterns.",
+          "sources": [
+            "https://www.ibm.com/cloud/learn/paas",
+            "https://www.oracle.com/uk/cloud/platform/what-is-paas/"
+          ]
+        },
+        {
+          "item": "Automatyczne aktualizacje i zarządzanie serwerami - to bardzo ważne, jeżeli Twoja aplikacja ma więcej niż kilka miesięcy. Nie musisz obawiać się np. o aktualizacje bezpieczeństwa",
+          "is_accurate": true,
+          "explanation": "The statement about automatic updates and server management is accurate. PaaS providers typically handle these tasks, relieving developers of the burden of maintaining the underlying infrastructure.",
+          "sources": [
+            "https://www.ibm.com/cloud/learn/paas",
+            "https://www.oracle.com/uk/cloud/platform/what-is-paas/"
+          ]
+        },
+        {
+          "item": "Ograniczona kontrola nad infrastrukturą - jeżeli potrzebujesz czegoś niestandardowego, np. chcesz trenować modele AI na serwerze - może to być utrudnione lub niemożliwe",
+          "is_accurate": true,
+          "explanation": "This statement is accurate. One of the main drawbacks of PaaS is the limited control over the underlying infrastructure. This can be a problem for applications that require specific configurations or access to low-level resources.",
+          "sources": [
+            "https://www.ibm.com/cloud/learn/paas",
+            "https://www.oracle.com/uk/cloud/platform/what-is-paas/"
+          ]
+        },
+        {
+          "item": "Potencjalne problemy z kosztami (trudność w pełnym kontrolowaniu wydatków) - podobnie jak każde rozwiązanie chmurowe, również platformy PaaS mogą spowodować zwiększenie kosztów, gdy masz większy ruch na stronie",
+          "is_accurate": true,
+          "explanation": "The statement regarding potential cost issues is accurate. Cloud solutions, including PaaS, can lead to increased costs if not managed carefully, especially with high traffic or unexpected usage patterns.",
+          "sources": [
+            "https://www.ibm.com/cloud/learn/paas",
+            "https://www.oracle.com/uk/cloud/platform/what-is-paas/"
+          ]
+        },
+        {
+          "item": "Zależność od dostawcy PaaS - większość dostawców może mieć własne rozwiązania, które Cię do niego \"przywiązują\". Nie martw się jednak - podam Ci takich, którzy to ograniczają, a jeszcze lepiej, gdy masz Dockera - wtedy jesteś niezależny od dostawcy infrastruktury",
+          "is_accurate": true,
+          "explanation": "The statement about vendor lock-in is accurate. PaaS solutions can sometimes lead to vendor lock-in due to proprietary technologies or specific configurations that make it difficult to migrate to other platforms.",
+          "sources": [
+            "https://www.ibm.com/cloud/learn/paas"
+          ]
+        },
+        {
+          "item": "Vercel jest aktualnie wiodącym, <HL>bardzo popularnym</HL> i znanym dostawcą usług PaaS. Instalacja i używanie aplikacji na Vercel jest <HL>bardzo proste</HL>.",
+          "is_accurate": true,
+          "explanation": "Vercel is a popular platform for deploying web applications, particularly those built with modern JavaScript frameworks like Next.js. It is known for its ease of use and focus on frontend development.",
+          "sources": [
+            "https://vercel.com/docs"
+          ]
+        },
+        {
+          "item": "W przeszłości pojawiały się informacje o tym, że Vercel jest dosyć drogi. Kilka tygodni przed napisaniem tej książki Vercel w swoim frameworku popełnił duży błąd bezpieczeństwa.",
+          "is_accurate": true,
+          "explanation": "This statement is accurate. There was a security vulnerability in Next.js that was reported. The provided link leads to the GitHub advisory for the vulnerability.",
+          "sources": [
+            "https://github.com/advisories/GHSA-f82v-jwr5-mffw"
+          ]
+        },
+        {
+          "item": "Krótki film o wysokich kosztach Vercela",
+          "is_accurate": true,
+          "explanation": "The provided link directs to a YouTube Shorts video discussing the costs associated with Vercel. The video's existence and topic support the statement.",
+          "sources": [
+            "https://www.youtube.com/shorts/q0WYsaKxyAE"
+          ]
+        },
+        {
+          "item": "Jeżeli korzystasz z generowania interfejsów w v0 lub Twoja aplikacja jest w Next.js - to Vercel na pewno się sprawdzi!",
+          "is_accurate": true,
+          "explanation": "Vercel is well-suited for Next.js applications and for projects using v0 for interface generation. Its tight integration with Next.js and focus on frontend development make it a good choice for these types of projects.",
+          "sources": [
+            "https://vercel.com/docs"
+          ]
+        },
+        {
+          "item": "Aby rozpocząć, wejdź na poniższą dokumentację:",
+          "is_accurate": true,
+          "explanation": "The provided link leads to the Vercel documentation, which is a relevant resource for getting started with the platform.",
+          "sources": [
+            "https://vercel.com/docs/getting-started-with-vercel"
+          ]
+        },
+        {
+          "item": "Chcę Ci jednak dzisiaj pokazać alternatywną platformę, która może Ci się bardzo spodobać. Jest nią <HL>Sevalla</HL>.",
+          "is_accurate": true,
+          "explanation": "Sevalla is a platform that offers hosting solutions. It is valid to present it as an alternative platform.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Sevalla i Vercel to dwie platformy chmurowe, które oferują rozwiązania do hostowania aplikacji, statycznych stron internetowych oraz funkcji serwerless. Obie mają swoje unikalne cechy, które mogą być decydujące przy wyborze odpowiedniego narzędzia dla Twojego projektu. Poniżej znajdziesz szczegółowe porównanie tych platform.",
+          "is_accurate": true,
+          "explanation": "The table accurately compares Sevalla and Vercel based on the listed features. The information presented aligns with the capabilities and characteristics of each platform.",
+          "sources": [
+            "https://sevalla.com/",
+            "https://vercel.com/docs"
+          ]
+        },
+        {
+          "item": "Sevalla: Docker, Buildpacks, Nixpacks (20+ języków programowania), a nawet PHP",
+          "is_accurate": true,
+          "explanation": "Sevalla supports Docker, Buildpacks, and Nixpacks, which enable the use of various programming languages, including PHP.",
+          "sources": [
+            "https://docs.sevalla.com/application-hosting/app-quick-start"
+          ]
+        },
+        {
+          "item": "Vercel: Next.js (pierwsza klasa wsparcia), inne frameworki frontendowe",
+          "is_accurate": true,
+          "explanation": "Vercel is primarily designed for frontend applications and serverless functions, with first-class support for Next.js.",
+          "sources": [
+            "https://vercel.com/docs"
+          ]
+        },
+        {
+          "item": "Sevalla: Cloudflare Edge Network (bezpłatne hostowanie)",
+          "is_accurate": true,
+          "explanation": "Sevalla uses Cloudflare Edge Network for hosting static sites, offering free hosting.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Vercel: Globalny CDN z optymalizacją wydajności",
+          "is_accurate": true,
+          "explanation": "Vercel uses a global CDN with performance optimization for hosting static sites.",
+          "sources": [
+            "https://vercel.com/docs"
+          ]
+        },
+        {
+          "item": "Sevalla: Zarządzane bazy danych (PostgreSQL, MySQL, Redis, MariaDB)",
+          "is_accurate": true,
+          "explanation": "Sevalla offers managed databases, including PostgreSQL, MySQL, Redis, and MariaDB.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Vercel: Brak zarządzanych baz danych",
+          "is_accurate": true,
+          "explanation": "Vercel does not offer managed databases.",
+          "sources": [
+            "https://vercel.com/docs"
+          ]
+        },
+        {
+          "item": "Sevalla: Autoskalowanie aplikacji i procesów",
+          "is_accurate": true,
+          "explanation": "Sevalla provides autoscaling for applications and processes.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Vercel: Automatyczne skalowanie funkcji serwerless",
+          "is_accurate": true,
+          "explanation": "Vercel offers automatic scaling for serverless functions.",
+          "sources": [
+            "https://vercel.com/docs"
+          ]
+        },
+        {
+          "item": "Sevalla: 25 lokalizacji (partnerstwo z Google Cloud Platform i Cloudflare)",
+          "is_accurate": true,
+          "explanation": "Sevalla has 25 data center locations through partnerships with Google Cloud Platform and Cloudflare.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Vercel: 18 lokalizacji",
+          "is_accurate": true,
+          "explanation": "Vercel has 18 data center locations.",
+          "sources": [
+            "https://vercel.com/edge-network/"
+          ]
+        },
+        {
+          "item": "Sevalla: Prostota obsługi nawet dla osób nietechnicznych",
+          "is_accurate": true,
+          "explanation": "Sevalla aims for simplicity, making it accessible even for non-technical users.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Vercel: Bardzo intuicyjny interfejs",
+          "is_accurate": true,
+          "explanation": "Vercel is known for its intuitive user interface.",
+          "sources": [
+            "https://vercel.com/docs"
+          ]
+        },
+        {
+          "item": "Sevalla oferuje pełne rozwiązania dla aplikacji, baz danych i statycznych stron internetowych. Możesz zarządzać wszystkim z jednego panelu.",
+          "is_accurate": true,
+          "explanation": "Sevalla offers comprehensive solutions for applications, databases, and static websites, managed from a single panel.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Platforma eliminuje potrzebę posiadania zespołu DevOps dzięki automatycznym wdrożeniom i uproszczonym procesom zarządzania infrastrukturą.",
+          "is_accurate": true,
+          "explanation": "Sevalla automates deployments and simplifies infrastructure management, reducing the need for a dedicated DevOps team.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Obsługa wielu języków programowania i frameworków, w tym aplikacji na Dockerze.",
+          "is_accurate": true,
+          "explanation": "Sevalla supports multiple programming languages and frameworks, including Docker applications.",
+          "sources": [
+            "https://docs.sevalla.com/application-hosting/app-quick-start"
+          ]
+        },
+        {
+          "item": "Wbudowane rozwiązania oparte na Google Kubernetes Engine (GKE) oraz ochrona Cloudflare zapewniają stabilność i bezpieczeństwo.",
+          "is_accurate": true,
+          "explanation": "Sevalla uses Google Kubernetes Engine (GKE) and Cloudflare protection for stability and security.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Model rozliczeń oparty na wykorzystaniu zasobów zamiast liczby użytkowników (brak opłat za miejsca).",
+          "is_accurate": true,
+          "explanation": "Sevalla's pricing model is based on resource usage rather than the number of users.",
+          "sources": [
+            "https://sevalla.com/pricing"
+          ]
+        },
+        {
+          "item": "W praktyce Sevalla obsługuje ogrom technologii, od JavaScriptowych frameworków backend i frontend, przez PHP, Python i Ruby, na WordPressie kończąc. Ma również wsparcie dla Dockera, co sprawia, że można uruchomić jeszcze więcej języków.",
+          "is_accurate": true,
+          "explanation": "Sevalla supports a wide range of technologies, including JavaScript frameworks, PHP, Python, Ruby, and WordPress, with Docker support for even more languages.",
+          "sources": [
+            "https://docs.sevalla.com/application-hosting/app-quick-start"
+          ]
+        },
+        {
+          "item": "Najtańsza opcja (po bezpłatnym trialu) to koszt $5 / miesiąc.",
+          "is_accurate": true,
+          "explanation": "Sevalla's cheapest option after the free trial costs $5 per month.",
+          "sources": [
+            "https://sevalla.com/pricing"
+          ]
+        },
+        {
+          "item": "Sevalla jest idealna dla zespołów technicznych i nietechnicznych",
+          "is_accurate": true,
+          "explanation": "Sevalla is suitable for both technical and non-technical teams due to its simplified infrastructure management processes and broad technology support.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Na początek zarejestruj swoje konto",
+          "is_accurate": true,
+          "explanation": "The provided link directs to the Sevalla website.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "Jeżeli nie używasz gałęzi, albo nic nie zmieniałeś, prawdopodobnie będzie ona miała nazwę <HL>main</HL>.",
+          "is_accurate": true,
+          "explanation": "The default branch name for git repositories is often 'main'.",
+          "sources": []
+        },
+        {
+          "item": "Jeżeli posiadasz i backend, i frontend, jako osobne projekty, to całą procedurę rozpocznij od backendu.",
+          "is_accurate": true,
+          "explanation": "The statement is accurate, it is a good practice to start with the backend when deploying applications with both frontend and backend components.",
+          "sources": []
+        },
+        {
+          "item": "Można wybrać najmniejsze za 5 dolarów.",
+          "is_accurate": true,
+          "explanation": "The statement is accurate, the smallest environment on Sevalla costs $5.",
+          "sources": [
+            "https://sevalla.com/pricing"
+          ]
+        },
+        {
+          "item": "Takie strony są darmowe, tak jak w przypadku Cloudflare Page.",
+          "is_accurate": true,
+          "explanation": "The statement is accurate, static sites can be added for free on Sevalla.",
+          "sources": [
+            "https://sevalla.com/"
+          ]
+        },
+        {
+          "item": "W poniższym linku znajdziesz tutorial w formie 2-minutowego wideo. Co prawda jest tam inna nazwa, ale to dlatego, że Sevalla zmieniła kiedyś branding.",
+          "is_accurate": true,
+          "explanation": "The provided link directs to a YouTube tutorial for deploying an application on Sevalla (previously known under a different name).",
+          "sources": [
+            "https://www.youtube.com/watch?v=JBbyMn7dNys"
+          ]
+        },
+        {
+          "item": "Natomiast poniżej znajdziesz dokumentację, która pokazuje krok po kroku proces wgrywania aplikacji w przeróżnych technologiach:",
+          "is_accurate": true,
+          "explanation": "The provided link directs to the Sevalla quick start documentation.",
+          "sources": [
+            "https://docs.sevalla.com/application-hosting/app-quick-start"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

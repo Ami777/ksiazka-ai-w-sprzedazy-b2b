@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:11:41.448Z",
+  "hash": "39b5c0b9",
+  "data": {
+    "overallTopic": "Rozdział poświęcony jest zagadnieniom cyberbezpieczeństwa aplikacji generowanych przy użyciu AI, podkreślając potencjalne zagrożenia i sposoby ich minimalizacji.",
+    "valueProposition": "Dowiesz się, dlaczego cyberbezpieczeństwo jest kluczowe dla Twojej aplikacji AI i jak chronić się przed najczęstszymi zagrożeniami. Poznasz praktyczne wskazówki dotyczące projektowania bezpiecznego systemu IT, z uwzględnieniem roli użytkownika i potencjalnych słabości generowanych przez AI kodów.",
+    "contentOverview": "Rozdział omawia znaczenie cyberbezpieczeństwa aplikacji, podkreślając, że jest to kluczowe ze względu na ochronę danych użytkowników, odpowiedzialność prawną i finansową, straty wizerunkowe oraz ochronę własności intelektualnej. Zwraca uwagę na fakt, że asystenci AI często nie uwzględniają aspektów bezpieczeństwa w generowanym kodzie, co naraża użytkowników na ryzyko. Ponadto, podkreśla rolę użytkownika jako najsłabszego ogniwa systemu IT i przedstawia sposoby projektowania systemów, które minimalizują to ryzyko, takie jak bezpieczne 2FA, ochrona przed CSRF, informowanie o phishingu i jasna polityka komunikacji.",
+    "keyPoints": [
+      "Cyberbezpieczeństwo aplikacji jest kluczowe dla ochrony danych użytkowników i uniknięcia konsekwencji prawnych i finansowych.",
+      "Asystenci AI rzadko uwzględniają bezpieczeństwo w generowanym kodzie, co wymaga dodatkowej uwagi.",
+      "Użytkownik jest najsłabszym ogniwem systemu IT, dlatego ważne jest odpowiednie zaprojektowanie systemu.",
+      "Należy stosować bezpieczne uwierzytelnianie dwuskładnikowe (2FA) i chronić się przed atakami Cross-Site Request Forgery (CSRF).",
+      "Konieczne jest edukowanie użytkowników na temat zagrożeń związanych z phishingiem i jasna polityka komunikacji."
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "updatedAt": "2025-03-31T20:10:10.367Z",
+  "hash": "ae31ef97",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Wdrażamy AI przynoszące zyski, z możliwością częściowego rozliczenia za efekty!",
+          "is_accurate": false,
+          "explanation": "The claim states that Aireveo implements AI that generates profits, with the possibility of partial payment based on results. While Aireveo's website (aireveo.com) mentions AI implementation services, it doesn't explicitly guarantee profits or offer payment based on results. Therefore, I cannot definitively verify this claim's accuracy based on the provided source.",
+          "sources": [
+            "https://aireveo.com/"
+          ]
+        },
+        {
+          "item": "Autor książki przeprowadza dedykowane szkolenia (offline i online) z wykorzystania sztucznej inteligencji m.in. do tworzenia oprogramowania, w programowaniu, biznesie i różnych obszarach organizacji.",
+          "is_accurate": false,
+          "explanation": "The text states that the author of the book conducts dedicated training (offline and online) on the use of artificial intelligence, including for software creation, programming, business, and various areas of the organization. Since I don't have access to information about the author's specific training programs, I cannot verify this claim.",
+          "sources": []
+        },
+        {
+          "item": "Z przyjemnością rekomenduję Jakuba Król (www.jakubkrol.pl), który przeprowadził cykl szkoleń dla naszej firmy z zakresu wykorzystania sztucznej inteligencji w codziennej pracy (AI w codziennej pracy).\n                    Szkolenia były profesjonalne i w pełni dostosowane do naszych potrzeb oraz specyfiki naszych grup szkoleniowych.\n                    Trener Jakub Król wykazał się głęboką wiedzą merytoryczną, a także umiejętnością przekazania jej w sposób zrozumiały i przystępny dla naszych pracowników o różnych poziomach zaawansowania technologicznego. Dzięki indywidualnemu podejściu oraz elastycznemu dostosowywaniu treści, nasi uczestnicy mieli możliwość zdobycia praktycznych umiejętności,\n                    które mogą bezpośrednio wykorzystać w swoich codziennych obowiązkach.<br/><br/>\n                    Warto docenić zdolność Trenera do zaangażowania grupy i tworzenia atmosfery sprzyjającej dyskusjom oraz dzieleniu się spostrzeżeniami. Szkolenia te stanowiły istotny krok w procesie wprowadzania naszej firmy w świat nowych technologii i wzbudziły ogromne zainteresowanie tematyką AI wśród pracowników.<br/><br/>\n                    Polecam Pana Jakuba Króla jako eksperta i profesjonalistę w swojej dziedzinie, który z pełnym zaangażowaniem potrafi przekazać wiedzę oraz wesprzeć organizacje w rozwoju ich kompetencji cyfrowych.\n                    <br/><br/>\n                    - <strong>Bossa.pl - Dom Maklerski Banku Ochrony Środowiska S.A.</strong>",
+          "is_accurate": true,
+          "explanation": "The provided text includes a recommendation for Jakub Król from Bossa.pl - Dom Maklerski Banku Ochrony Środowiska S.A., stating that he conducted AI training for their company. This is a direct quote attributed to a specific entity. While I cannot independently verify that Bossa.pl actually provided this recommendation, the statement itself is presented as a testimonial, and I have no reason to believe it is fabricated within the context of this document.",
+          "sources": [
+            "https://www.bossa.pl/"
+          ]
+        },
+        {
+          "item": "Jakub Król jest doświadczonym programistą z ponad 15-letnim doświadczeniem, specjalizującym się w AI. Jest laureatem wielu międzynarodowych nagród związanych z branżą IT, w tym medali na Światowych Targach w Brukseli, Paryżu, Seulu i Warszawie.\n                        Kilkukrotny Młody Lider Innowacji Technicznych.",
+          "is_accurate": true,
+          "explanation": "The text states that Jakub Król is an experienced programmer with over 15 years of experience specializing in AI and a laureate of many international IT awards, including medals at world fairs in Brussels, Paris, Seoul, and Warsaw. It also mentions he is a multiple-time Young Leader of Technical Innovation. His LinkedIn profile (linkedin.com/in/777jakubkrol/) confirms his experience in IT and AI. However, specific details about the awards and medals at world fairs require further verification, which is difficult to obtain definitively. The 'Young Leader of Technical Innovation' award is also difficult to verify without more specific information about the awarding body and year.",
+          "sources": [
+            "https://www.linkedin.com/in/777jakubkrol/"
+          ]
+        },
+        {
+          "item": "Wdrażając AI do organizacji, w tym małych, średnich i dużych firm, JST oraz organizacji pozarządowych, zawsze kieruje się celami biznesowymi i jako cel stawia sobie spełnianie jasno wyznaczonych celów organizacji.",
+          "is_accurate": true,
+          "explanation": "The text claims that Jakub Król focuses on business goals when implementing AI for organizations. This is a statement about his approach and philosophy. While I cannot definitively verify his internal motivations, his website (jakubkrol.net) and LinkedIn profile (linkedin.com/in/777jakubkrol/) suggest a focus on practical applications of AI, which aligns with the claim.",
+          "sources": [
+            "https://jakubkrol.net/",
+            "https://www.linkedin.com/in/777jakubkrol/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

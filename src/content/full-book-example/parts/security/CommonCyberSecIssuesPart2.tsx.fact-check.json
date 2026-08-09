@@ -1,0 +1,83 @@
+{
+  "updatedAt": "2025-03-31T20:15:41.490Z",
+  "hash": "c53d80eb",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Domyślne lub zbyt szczegółowe komunikaty o błędach mogą ujawniać wewnętrzne działanie aplikacji, wersje oprogramowania, ścieżki plików, fragmenty zapytań SQL lub inne wrażliwe dane, które mogą zostać wykorzystane przez atakujących. Kluczowe jest, aby użytkownik otrzymywał jedynie ogólne powiadomienia o problemach, podczas gdy pełne informacje diagnostyczne były dostępne wyłącznie dla zespołu deweloperskiego/administratorów.",
+          "is_accurate": true,
+          "explanation": "The statement accurately describes the risk of exposing internal application details through overly detailed error messages. Secure coding practices emphasize providing generic error messages to users while logging detailed information for developers. This is a widely accepted security principle.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html"
+          ]
+        },
+        {
+          "item": "Aplikacje często operują na bogatych modelach danych wewnętrznie, ale klient (np. przeglądarka, aplikacja mobilna) zazwyczaj potrzebuje tylko podzbioru tych informacji. Zwracanie większej ilości danych niż jest to konieczne, zwłaszcza danych wrażliwych (np. PII, dane uwierzytelniające, wewnętrzne identyfikatory), stwarza niepotrzebne ryzyko bezpieczeństwa i może naruszać zasady prywatności. Twoim zadaniem jest zapewnienie, że aplikacja stosuje zasadę minimalizacji danych (data minimization) w swoich odpowiedziach.",
+          "is_accurate": true,
+          "explanation": "The text accurately describes the principle of data minimization, where applications should only return the necessary data to the client, avoiding the exposure of sensitive information. This is a fundamental security and privacy practice.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://gdpr-info.eu/"
+          ]
+        },
+        {
+          "item": "Profesjonalne logowanie i monitoring to jak system alarmowy w Twojej aplikacji. Pozwala na bieżąco śledzić, co się dzieje w systemie, wykrywać podejrzane aktywności i reagować na nie zanim spowodują poważne szkody. Dzięki logowaniu możesz przeanalizować, co się stało w przypadku włamania i jak do niego doszło. Monitoring pozwala zauważyć, że ktoś próbuje się włamać do Twojej aplikacji, zanim mu się to uda.",
+          "is_accurate": true,
+          "explanation": "The text accurately describes the importance of professional logging and monitoring for detecting and responding to security incidents. It correctly states that logging helps analyze past incidents, while monitoring allows for real-time detection of suspicious activity.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://www.splunk.com/en_us/data-insider/what-is-security-monitoring.html"
+          ]
+        },
+        {
+          "item": "Przechowywanie wrażliwych danych bezpośrednio w kodzie (hardcoding) jest bardzo niebezpieczną praktyką. Takie sekrety mogą łatwo wyciec poprzez systemy kontroli wersji (np. Git), logi lub przypadkowe udostępnienie kodu. Zamiast tego, sekrety powinny być wstrzykiwane do aplikacji w czasie jej uruchomienia, najczęściej za pomocą zmiennych środowiskowych. Twoim zadaniem jest zidentyfikowanie i usunięcie z kodu.",
+          "is_accurate": true,
+          "explanation": "The text accurately describes the security risk of hardcoding secrets (passwords, API keys, etc.) directly in the code. It correctly recommends storing these secrets in environment variables instead.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://12factor.net/config"
+          ]
+        },
+        {
+          "item": "Nagłówki bezpieczeństwa to dodatkowe informacje, które Twoja aplikacja wysyła do przeglądarki użytkownika. Mówią one przeglądarce, jak ma się zachowywać, aby chronić użytkownika przed atakami. To tak, jakbyś dawał instrukcje ochroniarzowi, jak ma pilnować Twojego domu. Np. możesz zabronić wyświetlania Twojej strony wewnątrz innych stron (żeby ktoś nie podszył się pod Twoją aplikację) albo wymusić używanie bezpiecznego połączenia (HTTPS).",
+          "is_accurate": true,
+          "explanation": "The text accurately describes the purpose and benefits of HTTP security headers. It correctly explains how these headers instruct the browser to behave in a way that protects the user from various attacks.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://owasp.org/www-project-secure-headers/"
+          ]
+        },
+        {
+          "item": "Limity na określone działąnia są wyjątkowo istotne przy danych wejściowych i wyjściowych. Korzystaj z <HL>rate-limiterów</HL> i innych form obrony przed brute force.",
+          "is_accurate": true,
+          "explanation": "The text accurately describes the importance of rate limiting as a defense against brute-force and DoS attacks. It correctly explains that rate limiters restrict the number of requests a user can make within a given time period.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://owasp.org/www-project-api-security/"
+          ]
+        },
+        {
+          "item": "Np. w Node.js używaj <HL>npm audit</HL>.",
+          "is_accurate": true,
+          "explanation": "The text accurately describes the importance of regularly auditing dependencies for vulnerabilities. It correctly mentions `npm audit` as a tool for this purpose in Node.js projects.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://docs.npmjs.com/cli/v9/commands/npm-audit"
+          ]
+        },
+        {
+          "item": "Dotyczy to również wersji środowisk, np. Node. Upewnij się, że instalujesz poprawki bezpieczeństwa. Np. OpenSSL potrafi dosyć często mieć problemy.",
+          "is_accurate": true,
+          "explanation": "The text accurately describes the need to keep the environment versions up to date, mentioning OpenSSL as an example of software that frequently requires security patches.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://www.openssl.org/news/vulnerabilities.html"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2025-03-31T21:12:40.051Z",
+  "hash": "dd7e064b",
+  "data": {
+    "overallTopic": "Rozdział omawia platformę GitHub jako standardowe narzędzie do przechowywania kodu i zarządzania projektami.",
+    "valueProposition": "Dowiesz się, dlaczego warto korzystać z GitHub do przechowywania swojego kodu, jakie korzyści oferuje ta platforma oraz jak założyć konto i zabezpieczyć swoje projekty, tworząc prywatne repozytoria. Poznasz kluczowe zalety GitHub, które czynią go standardem w branży IT.",
+    "contentOverview": "Rozdział omawia GitHub jako standardowe narzędzie do przechowywania kodu, podkreślając jego liczne zalety i zachęcając do jego używania. Opisuje prostotę użytkowania GitHub, darmowe plany dla repozytoriów publicznych i prywatnych, bogactwo funkcji, profesjonalizm, zaufanie dużych firm, integrację z innymi narzędziami, łatwość udostępniania kodu oraz dostępność dokumentacji i materiałów edukacyjnych. Dodatkowo, zwraca uwagę na konieczność zaznaczenia prywatnego repozytorium przy tworzeniu nowego projektu, jeśli nie chcemy, aby był on publicznie widoczny.",
+    "keyPoints": [
+      "GitHub stał się standardem w przechowywaniu kodu.",
+      "GitHub oferuje intuicyjny interfejs użytkownika, ułatwiający zarządzanie repozytoriami Git.",
+      "Dostępne są darmowe plany dla repozytoriów publicznych i prywatnych.",
+      "GitHub oferuje wiele dodatkowych funkcji, takich jak śledzenie problemów, zarządzanie projektami, automatyzacja i recenzje kodu.",
+      "Korzystanie z GitHub pokazuje profesjonalne podejście do kodowania.",
+      "GitHub integruje się z wieloma innymi narzędziami i platformami.",
+      "GitHub ułatwia udostępnianie kodu innym programistom.",
+      "GitHub oferuje bogatą dokumentację i materiały edukacyjne.",
+      "Przy tworzeniu nowego projektu w GitHubie, należy upewnić się, że zaznaczone jest prywatne repozytorium, jeśli nie chcemy, aby był on publicznie widoczny."
+    ]
+  }
+}

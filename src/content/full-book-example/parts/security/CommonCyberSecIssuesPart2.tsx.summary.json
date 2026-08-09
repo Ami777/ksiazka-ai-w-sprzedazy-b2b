@@ -1,0 +1,18 @@
+{
+  "updatedAt": "2025-03-31T21:12:15.812Z",
+  "hash": "3b5037d8",
+  "data": {
+    "overallTopic": "Rozdział omawia kluczowe aspekty cyberbezpieczeństwa, które należy wziąć pod uwagę podczas tworzenia aplikacji, aby uniknąć typowych błędów i zapewnić bezpieczeństwo danych.",
+    "valueProposition": "Dowiesz się, jak zabezpieczyć swoją aplikację przed typowymi zagrożeniami cybernetycznymi, takimi jak wycieki danych, ataki brute force i luki w zabezpieczeniach bibliotek. Zdobędziesz praktyczne wskazówki dotyczące minimalizacji ryzyka i ochrony poufnych informacji.",
+    "contentOverview": "Rozdział omawia kluczowe aspekty cyberbezpieczeństwa w kontekście tworzenia aplikacji, koncentrując się na zapobieganiu wyciekom danych, bezpiecznym raportowaniu błędów, profesjonalnym logowaniu i monitoringu, ukrywaniu poufnych danych (takich jak klucze API), dbaniu o nagłówki bezpieczeństwa, ustawianiu limitów oraz regularnym sprawdzaniu podatności paczek i bibliotek. Podkreśla znaczenie minimalizacji danych, konfiguracji środowiskowej i stosowania narzędzi do audytu bezpieczeństwa.",
+    "keyPoints": [
+      "Należy zapobiegać wyciekom danych poprzez filtrowanie i wyświetlanie tylko niezbędnych informacji.",
+      "Komunikaty o błędach powinny być ogólne dla użytkowników, a szczegółowe informacje diagnostyczne dostępne tylko dla zespołu deweloperskiego.",
+      "Profesjonalne logowanie i monitoring pozwalają na bieżąco śledzić, co się dzieje w systemie i reagować na podejrzane aktywności.",
+      "Klucze API i hasła powinny być przechowywane w ustawieniach środowiska, a nie bezpośrednio w kodzie.",
+      "Nagłówki bezpieczeństwa HTTP pomagają chronić użytkowników przed atakami, takimi jak XSS i Clickjacking.",
+      "Limity na określone działania (rate limiting) chronią przed atakami typu brute force i DoS.",
+      "Regularne sprawdzanie paczek i bibliotek pod kątem podatności jest kluczowe dla utrzymania bezpieczeństwa aplikacji."
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2025-03-31T21:07:18.818Z",
+  "hash": "ec50e82c",
+  "data": {
+    "overallTopic": "Rozdział omawia proces publikacji aplikacji, czyli udostępnienia jej użytkownikom, oraz różne metody i potencjalne problemy związane z tym procesem.",
+    "valueProposition": "Dowiesz się, jak przygotować i wdrożyć swoją aplikację, aby była dostępna dla użytkowników, unikając typowych błędów i problemów. Poznasz różne metody wdrażania dla różnych typów aplikacji i nauczysz się, jak wybrać odpowiednią opcję.",
+    "contentOverview": "Rozdział omawia proces publikacji aplikacji, czyli udostępnienia jej użytkownikom. Wyjaśnia, czym jest deployment i jakie czynniki wpływają na wybór odpowiedniej metody wdrożenia. Przedstawia tabelę porównującą różne metody wdrażania dla różnych typów aplikacji, takie jak aplikacje PHP, mobilne, serwery dedykowane, Docker, strony statyczne i platformy PaaS. Ponadto, rozdział porusza potencjalne problemy związane z wdrażaniem, takie jak nieodpowiedni wybór opcji, problemy ze skalowaniem i niekontrolowane koszty. Zawiera również wskazówki dotyczące przygotowania aplikacji do publikacji, w tym prompt dla AI oraz checklistę.",
+    "keyPoints": [
+      "Deployment to proces wrzucenia aplikacji tak, aby była dostępna dla innych.",
+      "Sposób wdrożenia zależy od użytych technologii, architektury aplikacji i sposobu komunikacji między komponentami.",
+      "Istnieją różne metody wdrażania dla różnych typów aplikacji, np. FTP dla PHP, sklepy dla aplikacji mobilnych, Docker dla konteneryzacji.",
+      "Należy uważać na potencjalne problemy, takie jak nieodpowiedni wybór opcji, problemy ze skalowaniem i niekontrolowane koszty.",
+      "Przed wdrożeniem należy upewnić się, że aplikacja jest przygotowana na uruchomienie produkcyjne, kod jest zabezpieczony i wysokiej jakości, a klucze i hasła są w zmiennych środowiskowych.",
+      "Ważne jest monitorowanie aplikacji po wdrożeniu."
+    ]
+  }
+}

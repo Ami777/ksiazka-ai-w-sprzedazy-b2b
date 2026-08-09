@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2025-03-31T21:12:44.818Z",
+  "hash": "1befe055",
+  "data": {
+    "overallTopic": "Rozdział omawia zalety korzystania z systemów kontroli wersji (VCS) dla osób niebędących programistami, które używają AI do tworzenia aplikacji.",
+    "valueProposition": "Dowiesz się, jak system kontroli wersji (VCS) może ułatwić zarządzanie projektem tworzonym przy pomocy AI, nawet jeśli nie jesteś programistą. Zrozumiesz, jak VCS chroni przed utratą danych, pozwala na eksperymentowanie i ułatwia powrót do poprzednich wersji w razie problemów.",
+    "contentOverview": "Rozdział omawia korzyści płynące z używania systemów kontroli wersji (VCS) dla osób, które nie są programistami, a korzystają z AI do tworzenia aplikacji. Wyjaśnia, jak VCS pomaga w śledzeniu historii zmian, powrocie do poprzednich wersji, tworzeniu kopii zapasowych i eksperymentowaniu z nowymi funkcjami bez ryzyka uszkodzenia działającej wersji projektu.",
+    "keyPoints": [
+      "VCS rejestruje każdą modyfikację w plikach, umożliwiając przeglądanie historii zmian i zrozumienie ewolucji projektu.",
+      "VCS przechowuje migawki wszystkich wersji plików, umożliwiając powrót do wcześniejszych, działających wersji w przypadku błędów.",
+      "VCS działa jako system kopii zapasowych, chroniąc przed utratą danych w wyniku awarii lub błędów.",
+      "VCS umożliwia tworzenie gałęzi (branch), pozwalając na eksperymentowanie z nowymi funkcjami bez wpływu na główną linię rozwoju."
+    ]
+  }
+}

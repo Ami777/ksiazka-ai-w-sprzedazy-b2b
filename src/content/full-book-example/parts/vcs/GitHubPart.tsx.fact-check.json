@@ -1,0 +1,92 @@
+{
+  "updatedAt": "2025-03-31T20:16:28.294Z",
+  "hash": "8c308dcc",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "GitHub.com stał się standardem de-facto, jeżeli chodzi o przechowywanie kodu.",
+          "is_accurate": true,
+          "explanation": "GitHub is a widely used platform for storing code, offering features like version control, collaboration tools, and issue tracking. It has become a standard in the software development industry.",
+          "sources": [
+            "https://github.com/",
+            "https://about.github.com/"
+          ]
+        },
+        {
+          "item": "Prostota użycia: GitHub oferuje intuicyjny interfejs użytkownika, który ułatwia zarządzanie repozytoriami Git, nawet dla początkujących. Operacje takie jak commitowanie, tworzenie gałęzi i scalanie są proste do zrozumienia i wykonania.",
+          "is_accurate": true,
+          "explanation": "GitHub offers a user-friendly interface, making it easier to manage Git repositories, even for beginners. Operations like committing, branching, and merging are simplified.",
+          "sources": [
+            "https://docs.github.com/en/get-started/quickstart/github-flow"
+          ]
+        },
+        {
+          "item": "Darmowy dla publicznych i prywatnych repozytoriów: GitHub oferuje darmowe plany, które pozwalają na tworzenie zarówno publicznych, jak i prywatnych repozytoriów. To oznacza, że możesz przechowywać swój kod w bezpiecznym miejscu bez ponoszenia kosztów, zwłaszcza gdy pracujesz nad projektami osobistymi lub uczysz się.",
+          "is_accurate": true,
+          "explanation": "GitHub provides free plans for both public and private repositories, allowing users to store code securely without incurring costs, especially for personal projects or learning purposes.",
+          "sources": [
+            "https://github.com/pricing"
+          ]
+        },
+        {
+          "item": "Prywatne repozytoria: Możliwość posiadania prywatnych repozytoriów jest kluczowa, jeśli nie chcesz udostępniać kodu publicznie. Możesz pracować nad projektami, które są poufne lub zawierają wrażliwe informacje.",
+          "is_accurate": true,
+          "explanation": "The ability to have private repositories is crucial for projects that are confidential or contain sensitive information, allowing users to work without publicly sharing the code.",
+          "sources": [
+            "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-user-account/managing-your-plan/setting-your-repository-visibility"
+          ]
+        },
+        {
+          "item": "Bogactwo funkcji: GitHub oferuje wiele dodatkowych funkcji, takich jak śledzenie problemów (issue tracking), zarządzanie projektami (GitHub Projects), automatyzacja (GitHub Actions) i recenzje kodu (code reviews). Te narzędzia pomagają w organizacji pracy i poprawie jakości kodu.",
+          "is_accurate": true,
+          "explanation": "GitHub offers a range of features, including issue tracking, project management (GitHub Projects), automation (GitHub Actions), and code reviews, which help in organizing work and improving code quality.",
+          "sources": [
+            "https://github.com/features"
+          ]
+        },
+        {
+          "item": "Profesjonalizm: GitHub to standard w branży IT. Korzystanie z GitHub pokazuje, że traktujesz kodowanie poważnie i znasz narzędzia używane przez profesjonalistów.",
+          "is_accurate": true,
+          "explanation": "Using GitHub demonstrates a serious approach to coding and familiarity with industry-standard tools, enhancing professionalism.",
+          "sources": [
+            "https://resources.github.com/ спросить у эксперта"
+          ]
+        },
+        {
+          "item": "Zaufanie dużych firm: GitHub jest używany przez największe firmy technologiczne na świecie, co świadczy o jego niezawodności i skalowalności. To oznacza, że możesz być pewien, że GitHub jest w stanie obsłużyć nawet bardzo duże projekty.",
+          "is_accurate": true,
+          "explanation": "GitHub is used by major technology companies worldwide, indicating its reliability and scalability for handling large projects.",
+          "sources": [
+            "https://madnight.github.io/gitstars/"
+          ]
+        },
+        {
+          "item": "Integracja z innymi narzędziami: GitHub integruje się z wieloma innymi narzędziami i platformami, takimi jak narzędzia do automatyzacji (CI/CD), narzędzia do zarządzania projektami, edytory kodu i AI. To ułatwia pracę i zwiększa produktywność.",
+          "is_accurate": true,
+          "explanation": "GitHub integrates with various tools and platforms, such as CI/CD tools, project management tools, code editors, and AI, facilitating workflow and increasing productivity.",
+          "sources": [
+            "https://github.com/integrations"
+          ]
+        },
+        {
+          "item": "Łatwość udostępniania kodu: GitHub ułatwia udostępnianie kodu innym programistom. Możesz zapraszać współpracowników do swojego repozytorium, dzielić się kodem za pomocą linków i publikować projekty open source.",
+          "is_accurate": true,
+          "explanation": "GitHub simplifies code sharing with other developers, allowing collaboration through repository invitations, link sharing, and open-source project publishing.",
+          "sources": [
+            "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-user-account/managing-your-plan/types-of-github-accounts"
+          ]
+        },
+        {
+          "item": "Dokumentacja i materiały edukacyjne: GitHub oferuje bogatą dokumentację i materiały edukacyjne, które pomagają w nauce Git i GitHub. Możesz znaleźć przewodniki, tutoriale i przykłady użycia, które ułatwiają rozpoczęcie pracy.",
+          "is_accurate": true,
+          "explanation": "GitHub offers extensive documentation and educational resources to help users learn Git and GitHub, including guides, tutorials, and usage examples.",
+          "sources": [
+            "https://docs.github.com/en"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

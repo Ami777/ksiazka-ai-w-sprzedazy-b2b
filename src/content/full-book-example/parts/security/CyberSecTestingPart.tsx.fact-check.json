@@ -1,0 +1,83 @@
+{
+  "updatedAt": "2025-03-31T20:15:47.526Z",
+  "hash": "c27add70",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Wykonaj atak DoS za pomocą bezpłatnego narzędzia ab lub innych.",
+          "is_accurate": true,
+          "explanation": "The text suggests using 'ab' for DoS attacks. 'ab' (ApacheBench) is a command line tool for benchmarking the Apache HTTP server. It can be used to simulate a DoS attack by sending a large number of requests to a server. This is a valid use case, although ethical considerations apply.",
+          "sources": [
+            "https://httpd.apache.org/docs/2.4/programs/ab.html"
+          ]
+        },
+        {
+          "item": "Przeprowadź atak DDoS za pomocą odpowiedniego narzędzia. Przykładowo, możesz użyć narzędzi takich jak LOIC (Low Orbit Ion Cannon) lub Hulk, ale pamiętaj, że przeprowadzanie ataków DDoS jest nielegalne i może prowadzić do poważnych konsekwencji prawnych. Testuj tylko na własnych systemach lub za zgodą właściciela testowanego systemu.",
+          "is_accurate": true,
+          "explanation": "The text mentions LOIC (Low Orbit Ion Cannon) and Hulk as tools for DDoS attacks. LOIC is a well-known open-source network stress testing application, often used in DDoS attacks. Hulk is another tool designed to generate high volumes of traffic to overwhelm web servers. The text correctly warns that using these tools for DDoS attacks is illegal without permission.",
+          "sources": [
+            "https://sourceforge.net/projects/loic/",
+            "https://github.com/grafov/hulk"
+          ]
+        },
+        {
+          "item": "OpenVAS, ZAP (Zed Attack Proxy) lub inne",
+          "is_accurate": true,
+          "explanation": "The text mentions OpenVAS and ZAP (Zed Attack Proxy) as automatic vulnerability scanners. Both are well-known and widely used tools in the cybersecurity field. OpenVAS is a comprehensive vulnerability scanner, and ZAP is a popular web application security scanner.",
+          "sources": [
+            "https://www.openvas.org/",
+            "https://www.zaproxy.org/"
+          ]
+        },
+        {
+          "item": "https://owasp.org/www-community/Vulnerability_Scanning_Tools",
+          "is_accurate": true,
+          "explanation": "The provided URL (https://owasp.org/www-community/Vulnerability_Scanning_Tools) leads to the OWASP (Open Web Application Security Project) page on vulnerability scanning tools. OWASP is a reputable source for web application security information and resources.",
+          "sources": [
+            "https://owasp.org/www-community/Vulnerability_Scanning_Tools"
+          ]
+        },
+        {
+          "item": "Bardzo polecam tę drogę, jeżeli chcesz stworzyć poważny i bezpieczny produkt - możesz tak sporo oszczędzić!",
+          "is_accurate": true,
+          "explanation": "The text recommends pentests by professional firms for creating secure products. This is a generally accepted best practice in software development. Professional penetration testers can identify vulnerabilities that might be missed by internal teams or automated tools.",
+          "sources": []
+        },
+        {
+          "item": "Moim ulubionym narzędziem jest ZAP (Zed Attack Proxy). Ponieważ jest bardzo prosty w użyciu, całkowicie darmowy i ciągle aktualizowany - nie masz wymówek!",
+          "is_accurate": true,
+          "explanation": "The text expresses a preference for ZAP (Zed Attack Proxy) due to its ease of use, free availability, and continuous updates. This is a subjective opinion, but ZAP is indeed known for these characteristics.",
+          "sources": [
+            "https://www.zaproxy.org/"
+          ]
+        },
+        {
+          "item": "Źródło: zaproxy.org",
+          "is_accurate": true,
+          "explanation": "The image source is zaproxy.org, which is the official website for the OWASP ZAP project.",
+          "sources": [
+            "https://www.zaproxy.org/"
+          ]
+        },
+        {
+          "item": "https://www.zaproxy.org/download/",
+          "is_accurate": true,
+          "explanation": "The URL provided (https://www.zaproxy.org/download/) is the official download page for the OWASP ZAP tool.",
+          "sources": [
+            "https://www.zaproxy.org/download/"
+          ]
+        },
+        {
+          "item": "W interfejsie ZAP wybierz Quick Start -> Automated Scan. W polu URL to attack wpisz adres swojej aplikacji. Zacznij od frontendu. Przykładowy, prawidłowy adres to http://localhost:3000. Po kliknieciu przycisku Attact / Start Scan ZAP zacznie atakować.",
+          "is_accurate": true,
+          "explanation": "The text describes the process of using ZAP to scan a web application by entering the URL in the 'URL to attack' field and starting the scan. It also provides an example URL 'http://localhost:3000'. This is a correct description of how to use ZAP for basic vulnerability scanning.",
+          "sources": [
+            "https://www.zaproxy.org/docs/desktop/start/features/ascan/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

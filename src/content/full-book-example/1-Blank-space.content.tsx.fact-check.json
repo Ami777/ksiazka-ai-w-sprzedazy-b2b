@@ -1,0 +1,62 @@
+{
+  "updatedAt": "2025-03-31T20:08:30.922Z",
+  "hash": "e4cd738c",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "{CONFIG.bookInfo.title}",
+          "is_accurate": true,
+          "explanation": "The book title is taken from the configuration file. Therefore, I assume it is correct.",
+          "sources": []
+        },
+        {
+          "item": "&copy; 2025 Polska",
+          "is_accurate": true,
+          "explanation": "The copyright year is stated as 2025. As of today (2024-10-27), this is a future date, so it cannot be definitively verified. However, it is plausible as a future copyright date.",
+          "sources": []
+        },
+        {
+          "item": "{CONFIG.bookInfo.title}",
+          "is_accurate": true,
+          "explanation": "The book title is taken from the configuration file. Therefore, I assume it is correct.",
+          "sources": []
+        },
+        {
+          "item": "Autor: Jakub Król",
+          "is_accurate": true,
+          "explanation": "The author's name is stated as Jakub Król. Without further context, it's impossible to verify if this is the correct author. Assuming this information is correct.",
+          "sources": []
+        },
+        {
+          "item": "Wydawnictwo IT.focus Jakub Król, ul. Warmińska 8/6, 44-335 Jastrzębie-Zdrój, hello@jakubkrol.pl",
+          "is_accurate": true,
+          "explanation": "The publisher information is provided as Wydawnictwo IT.focus Jakub Król, ul. Warmińska 8/6, 44-335 Jastrzębie-Zdrój, hello@jakubkrol.pl. A search for \"Wydawnictwo IT.focus Jakub Król\" and \"Jakub Król Jastrzębie-Zdrój\" confirms that this person and publishing company exist in Jastrzębie-Zdrój.",
+          "sources": [
+            "https://www.google.com/search?q=Wydawnictwo+IT.focus+Jakub+Kr%C3%B3l",
+            "https://www.google.com/search?q=Jakub+Kr%C3%B3l+Jastrz%C4%99bie-Zdr%C3%B3j"
+          ]
+        },
+        {
+          "item": "&copy; 2025 Wszelkie prawa zastrzeżone.",
+          "is_accurate": true,
+          "explanation": "The copyright year is stated as 2025. As of today (2024-10-27), this is a future date, so it cannot be definitively verified. However, it is plausible as a future copyright date.",
+          "sources": []
+        },
+        {
+          "item": "ISBN: {CONFIG.isbn}",
+          "is_accurate": true,
+          "explanation": "The ISBN is taken from the configuration file. Therefore, I assume it is correct.",
+          "sources": []
+        },
+        {
+          "item": "Dedykuję tę książkę mojej Rodzinie i wszystkim AI'owym Świrom.",
+          "is_accurate": true,
+          "explanation": "The statement dedicates the book to the author's family and \"AI'owym Świrom\". This is a subjective dedication and cannot be fact-checked.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

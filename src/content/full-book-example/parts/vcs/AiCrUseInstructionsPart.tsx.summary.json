@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2025-03-31T21:12:34.280Z",
+  "hash": "9de326bc",
+  "data": {
+    "overallTopic": "Rozdział omawia proces wykorzystania AI do poprawy kodu poprzez iteracyjne Pull Requesty i sugestie kodu.",
+    "valueProposition": "Dowiesz się, jak zintegrować AI z procesem tworzenia kodu, aby automatycznie identyfikować i poprawiać błędy, co prowadzi do wyższej jakości kodu i oszczędności czasu. Zrozumiesz, jak efektywnie wykorzystywać Pull Requesty i sugestie AI w celu optymalizacji swojego workflow.",
+    "contentOverview": "Rozdział opisuje, jak efektywnie wykorzystywać gałęzie Git i Pull Requesty w połączeniu z sugestiami AI do poprawy kodu. Wyjaśnia proces tworzenia gałęzi, commitowania zmian, tworzenia Pull Requestów, kopiowania sugestii kodu od AI, dawania AI do poprawy kodu, commitowania poprawek i iterowania w pętli aż do uzyskania idealnego kodu. Na koniec opisuje proces akceptacji i mergowania kodu do głównej gałęzi.",
+    "keyPoints": [
+      "Przed każdą zmianą kodu, przejdź na nową gałąź (feat/ lub fix/).",
+      "Po zakończeniu zmian, scommituj i wypchnij je na repozytorium.",
+      "Utwórz nowy Pull Request na GitHubie.",
+      "Skopiuj kod z PR Code Suggestions.",
+      "Wklej skopiowany kod do AI, aby go poprawiła.",
+      "Scommituj i wypchnij poprawiony kod.",
+      "Kontynuuj pętlę poprawek, aż kod będzie idealny.",
+      "Użyj /improve w komentarzu do Pull Requesta, aby ponownie uruchomić proces weryfikacji.",
+      "Po akceptacji, zmerguj kod do głównej gałęzi i pobierz zmiany (git pull)."
+    ]
+  }
+}

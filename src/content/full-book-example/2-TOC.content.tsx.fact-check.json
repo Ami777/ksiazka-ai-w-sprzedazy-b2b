@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2025-03-31T20:09:20.209Z",
+  "hash": "9ca29031",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "\"Spis treści\" as the title for TableOfContents",
+          "is_accurate": true,
+          "explanation": "The text provides a title \"Spis treści\" for the TableOfContents component. \"Spis treści\" translates to \"Table of Contents\" in Polish. This is a direct translation and a standard title for a table of contents.",
+          "sources": [
+            "https://translate.google.com/?sl=pl&tl=en&text=spis%20tre%C5%9Bci&op=translate"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

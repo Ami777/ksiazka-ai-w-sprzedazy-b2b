@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2025-03-31T20:16:31.539Z",
+  "hash": "3012de14",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Jeżeli kodujesz z użyciem jednego z narzędzi AI, które działają jako wtyczka do edytora kodu lub jako osobny edytor kodu, to istnieje duża szansa, że używasz VSCode (lub czegoś, co jest na nim bazowane, np. Cursor).",
+          "is_accurate": true,
+          "explanation": "The text states that many AI coding tools work as VSCode plugins or are based on VSCode (like Cursor). VSCode is a popular and widely used code editor, and many plugins and tools are built for it. Cursor is also mentioned as an example of an editor based on VSCode. This statement aligns with common knowledge and available information about code editors and AI coding tools.",
+          "sources": [
+            "https://code.visualstudio.com/",
+            "https://www.cursor.sh/"
+          ]
+        },
+        {
+          "item": "Poniżej znajdziesz doskonałe materiały, które pokażą Ci, jak w VSCode zacząć używać VCS, konkretniej Gita, a jeszcze konkretniej GitHub.",
+          "is_accurate": true,
+          "explanation": "The YouTube video linked provides an introduction to using Git with VS Code. The Visual Studio Code documentation provides an overview of source control integration within VS Code, including Git. Therefore, the claim that these resources show how to use VCS (specifically Git and GitHub) in VS Code is accurate.",
+          "sources": [
+            "https://www.youtube.com/watch?v=i_23KUAEtUM",
+            "https://code.visualstudio.com/docs/sourcecontrol/overview"
+          ]
+        },
+        {
+          "item": "Podstawy Git",
+          "is_accurate": true,
+          "explanation": "The linked resource provides information on Git basics. Therefore, the claim that this resource covers Git basics is accurate.",
+          "sources": [
+            "https://docs.github.com/en/get-started/git-basics"
+          ]
+        },
+        {
+          "item": "Podstawy GitHub",
+          "is_accurate": true,
+          "explanation": "The linked resource provides information on using GitHub. Therefore, the claim that this resource covers using GitHub is accurate.",
+          "sources": [
+            "https://docs.github.com/en/get-started/using-github"
+          ]
+        },
+        {
+          "item": "Interaktywny kurs Git+GitHub",
+          "is_accurate": true,
+          "explanation": "The linked resource provides an interactive course for learning Git and GitHub. Therefore, the claim that this resource is an interactive course for Git and GitHub is accurate.",
+          "sources": [
+            "https://skills.github.com/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

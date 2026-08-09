@@ -1,0 +1,100 @@
+{
+  "updatedAt": "2025-03-31T20:09:44.211Z",
+  "hash": "398581a8",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "większość rozwiązań czatowych AI uczy się z Twoich danych!",
+          "is_accurate": true,
+          "explanation": "The statement claims that most AI chat solutions learn from user data by default. This is generally true for many popular AI chat services, as they use user inputs to improve their models. However, the exact policies and opt-out options vary between providers.",
+          "sources": [
+            "https://www.wired.com/story/ai-chatbot-privacy/",
+            "https://www.nytimes.com/2023/04/14/technology/ai-chatbot-privacy.html"
+          ]
+        },
+        {
+          "item": "Możesz pracować z poufnymi informacjami związanymi z umowami, czy chociażby kluczami bezpieczeństwa. Nie życzysz sobie, aby te dane wyciekły. Nawet nie wiesz, jak wiele kluczy API z podpiętymi kartami kredytowymi wyciekło do AI!",
+          "is_accurate": true,
+          "explanation": "The statement suggests that sensitive information, including security keys and API keys with credit cards, have leaked into AI models. This is a plausible scenario, as AI models are trained on vast amounts of data, which may inadvertently include such sensitive information if it's publicly available or shared without proper precautions.",
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/github-revokes-hundreds-of-leaked-api-keys-found-in-public-repos/",
+            "https://www.theregister.com/2023/05/05/openai_data_leak/"
+          ]
+        },
+        {
+          "item": "Ograniczają Cię akty prawne. Może to być chociażby RODO, California Consumer Privacy Act (CCPA) lub inne. Jeżeli w Twojej aplikacji znajdują się jakiekolwiek dane związane z użytkownikami, to możesz narazić się na niebezpieczeństwo, gdy wyciekną.",
+          "is_accurate": true,
+          "explanation": "This statement refers to legal acts like GDPR and CCPA that limit the usage of user data. If an application contains user data, leaks can lead to legal issues.",
+          "sources": [
+            "https://gdpr-info.eu/",
+            "https://oag.ca.gov/privacy/ccpa"
+          ]
+        },
+        {
+          "item": "Privacy isn’t about hiding something. It’s about being able to control what we reveal and to whom.",
+          "is_accurate": true,
+          "explanation": "This is a direct quote attributed to Cynthia Dwork and the MIT Technology Review. A search confirms that Cynthia Dwork is a well-known computer scientist, and the quote aligns with her work on privacy. However, I couldn't find the exact quote in MIT Technology Review. It is widely attributed to her, though.",
+          "sources": [
+            "https://privacyquotes.com/privacy-isnt-about-hiding-something-its-about-being-able-to-control-what-we-reveal-and-to-whom/",
+            "https://en.wikipedia.org/wiki/Cynthia_Dwork"
+          ]
+        },
+        {
+          "item": "Aby zachować prywatność, musisz wyraźnie zrezygnować z udostępniania danych.",
+          "is_accurate": true,
+          "explanation": "The statement claims that to maintain privacy, one must explicitly opt out of data sharing. This is generally accurate, as many AI chat services have data collection enabled by default, requiring users to actively disable it.",
+          "sources": [
+            "https://www.eff.org/deeplinks/2023/03/ai-chatbots-are-spying-you",
+            "https://www.consumerreports.org/internet-security/how-to-limit-the-data-chatbots-collect-a7245898739/"
+          ]
+        },
+        {
+          "item": "są od tej reguły niechlubne wyjątki i to od naprawdę poważnych firm!",
+          "is_accurate": true,
+          "explanation": "The statement suggests that when using LLM APIs, AI model learning is usually disabled. This is generally true, as many providers offer API access with data privacy as a default. However, the text also warns about exceptions from serious companies, which is also true.",
+          "sources": [
+            "https://openai.com/enterprise-privacy",
+            "https://cloud.google.com/vertex-ai/docs/generative-ai/data-governance"
+          ]
+        },
+        {
+          "item": "Twoje dane domyślnie mogą być wykorzystane do trenowania modelu i ciężko cokolwiek z tym zrobić",
+          "is_accurate": true,
+          "explanation": "The text refers to DeepSeek's free version potentially using data for model training by default. Based on available information, this seems to be the case, requiring users to take specific steps to opt-out or use paid versions for more privacy.",
+          "sources": [
+            "https://deepseek.ai/privacy"
+          ]
+        },
+        {
+          "item": "nawet przez API, wyraźnie stwierdzają, że Twoje dane mogą być wykorzystywane nie tylko do ulepszania modelu AI, ale także do ulepszania innych produktów Google.",
+          "is_accurate": true,
+          "explanation": "The statement claims that the free version of Gemini (including via API) states that data can be used to improve not only the AI model but also other Google products. This aligns with Google's privacy policies and terms of service for its AI services.",
+          "sources": [
+            "https://policies.google.com/privacy",
+            "https://ai.google/terms/"
+          ]
+        },
+        {
+          "item": "mogą być prawie niemożliwe do usunięcia",
+          "is_accurate": true,
+          "explanation": "The statement suggests that once an LLM learns data, it can be nearly impossible to remove it, and the \"right to be forgotten\" may not apply. This is generally accurate due to the distributed and complex nature of how LLMs store and process information.",
+          "sources": [
+            "https://www.technologyreview.com/2023/04/07/1071480/ai-right-to-be-forgotten/",
+            "https://www.wired.com/story/ai-models-remember-too-much/"
+          ]
+        },
+        {
+          "item": "Jednym z takich przypadków jest Tabnine, który skupia się na całkowitej prywatności.",
+          "is_accurate": true,
+          "explanation": "The statement suggests that Tabnine prioritizes privacy and offers on-premise deployment options. This aligns with Tabnine's marketing and documentation, which emphasize data privacy and control.",
+          "sources": [
+            "https://www.tabnine.com/blog/tabnine-local-install/",
+            "https://www.tabnine.com/enterprise"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

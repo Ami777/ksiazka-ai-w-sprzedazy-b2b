@@ -1,0 +1,29 @@
+{
+  "updatedAt": "2025-03-31T20:16:36.521Z",
+  "hash": "12b34675",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Część {{chapterNumber}}:",
+          "is_accurate": true,
+          "explanation": "The text 'Część {{chapterNumber}}:' translates to 'Part {{chapterNumber}}:' in English. This is a direct translation and doesn't contain any factual claims that need verification.",
+          "sources": []
+        },
+        {
+          "item": "Prompt",
+          "is_accurate": true,
+          "explanation": "The text 'Prompt' is presented as a translation of 'Prompt', which is accurate. The comment suggests it might not be translated in most languages, which is a statement about translation practices, not a factual claim about the word itself. Therefore, the translation is accurate.",
+          "sources": []
+        },
+        {
+          "item": "Odpowiedź AI",
+          "is_accurate": true,
+          "explanation": "The text 'Odpowiedź AI' translates to 'AI Response' in English. This is a direct translation and doesn't contain any factual claims that need verification.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

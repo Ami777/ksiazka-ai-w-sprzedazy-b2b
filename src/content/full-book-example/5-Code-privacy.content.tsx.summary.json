@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2025-03-31T21:11:32.932Z",
+  "hash": "c2ae0c98",
+  "data": {
+    "overallTopic": "Rozdział dotyczy ochrony prywatności kodu podczas korzystania z narzędzi AI.",
+    "valueProposition": "Dowiesz się, dlaczego Twoje dane mogą wyciekać podczas korzystania z AI i jak temu zapobiec. Poznasz praktyczne kroki, aby chronić swój kod i uniknąć potencjalnych problemów prawnych i konkurencyjnych.",
+    "contentOverview": "Rozdział omawia kwestie prywatności kodu podczas korzystania z generatorów AI, chatów i asystentów AI. Wyjaśnia, dlaczego domyślne ustawienia wielu narzędzi AI stanowią ryzyko naruszenia prywatności, prezentuje przykłady wycieków danych i omawia, jak włączyć prywatność w popularnych narzędziach, takich jak ChatGPT i Perplexity. Ponadto, rozdział przestrzega przed bezpłatnymi narzędziami, które mogą wykorzystywać dane użytkowników do celów wykraczających poza ulepszanie modelu AI, oraz przedstawia najlepsze praktyki ochrony kodu.",
+    "keyPoints": [
+      "Większość czatowych rozwiązań AI domyślnie uczy się z danych użytkowników, co stwarza ryzyko naruszenia prywatności.",
+      "Wyciek danych może prowadzić do strat w konkurencyjności i odpowiedzialności prawnej.",
+      "Aby zachować prywatność, należy wyraźnie zrezygnować z udostępniania danych w ustawieniach narzędzi AI.",
+      "Bezpłatne narzędzia AI mogą mieć mniej przejrzyste zasady prywatności i wykorzystywać dane do różnych celów.",
+      "Dane, które wyciekną i zostaną wykorzystane do uczenia modelu AI, mogą być trudne lub niemożliwe do usunięcia.",
+      "Należy czytać warunki użytkowania, rezygnować z udostępniania danych, korzystać z narzędzi priorytetowo traktujących prywatność i anonimizować kod przed użyciem narzędzi AI."
+    ]
+  }
+}

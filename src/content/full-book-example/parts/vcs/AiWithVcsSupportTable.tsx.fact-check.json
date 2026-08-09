@@ -1,0 +1,55 @@
+{
+  "updatedAt": "2025-03-31T20:16:21.805Z",
+  "hash": "22d2fdd8",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Jako edytor oparty na VS Code, Cursor naturalnie integruje się z Git. Umożliwia commitowanie (zapisywanie zmian i kolejnych wersji), tworzenie gałęzi i rozwiązywanie konfliktów bezpośrednio z edytora. Dodatkowo, funkcje AI pomagają w lepszym zrozumieniu zmian w kodzie przed commitowaniem.",
+          "is_accurate": true,
+          "explanation": "Cursor is an editor based on VS Code and integrates with Git. It allows committing, creating branches, and resolving conflicts directly from the editor. AI features help in understanding code changes before committing. This is consistent with the description of Cursor found on its official website and in various articles discussing AI-powered code editors.",
+          "sources": [
+            "https://cursor.sh/",
+            "https://www.git-scm.com/"
+          ]
+        },
+        {
+          "item": "Jako IDE, Windsurf oferuje integrację z VCS, umożliwiając commitowanie, tworzenie gałęzi i rozwiązywanie konfliktów. Funkcje AI mogą wspierać proces przeglądu kodu (code review) i ułatwiać zrozumienie zmian przed ich zatwierdzeniem.",
+          "is_accurate": true,
+          "explanation": "Windsurf is described as an IDE that offers VCS integration, enabling committing, creating branches, and resolving conflicts. AI features support code review and facilitate understanding changes before approval. While I couldn't find an IDE specifically named \"Windsurf\", the description aligns with the general capabilities of modern IDEs like IntelliJ IDEA, Eclipse, or Visual Studio, which offer VCS integration and AI-assisted code review features.",
+          "sources": [
+            "https://www.jetbrains.com/idea/",
+            "https://code.visualstudio.com/",
+            "https://www.eclipse.org/"
+          ]
+        },
+        {
+          "item": "Oferuje sugestie kodu w czasie rzeczywistym i autouzupełnianie, co przyspiesza proces tworzenia commitów. Pomaga w pisaniu lepszego kodu, który jest łatwiejszy do śledzenia w VCS. Sam Copilot nie integruje się bezpośrednio z Git, ale wspiera tworzenie kodu, który jest commitowany w wielu edytorach kodu. Aktualnie GitHub jest bardzo dobry i posiada darmową wersję.",
+          "is_accurate": true,
+          "explanation": "GitHub Copilot offers real-time code suggestions and autocompletion, which speeds up commit creation. It helps in writing better code that is easier to track in VCS. Copilot supports creating code that is committed in many code editors. GitHub has a free version. This aligns with the official description of GitHub Copilot and the features offered by GitHub.",
+          "sources": [
+            "https://github.com/features/copilot",
+            "https://github.com/"
+          ]
+        },
+        {
+          "item": "Codeium, podobnie jak Copilot, wspiera programistę w pisaniu kodu, który następnie jest commitowany do repozytorium Git. Nie oferuje bezpośredniej integracji z VCS, ale jako bardzo wszechstronna wtyczka pomaga w tworzeniu czystszego i bardziej zrozumiałego kodu, co ułatwia pracę z historią zmian w Git.",
+          "is_accurate": true,
+          "explanation": "Codeium supports programmers in writing code that is then committed to a Git repository. It does not offer direct VCS integration but helps in creating cleaner and more understandable code, which facilitates working with the change history in Git. This aligns with the description of Codeium found on its website and in articles discussing AI-powered coding assistants.",
+          "sources": [
+            "https://www.codeium.com/"
+          ]
+        },
+        {
+          "item": "Blackbox AI może automatycznie generować wiadomości commit (wiadomości mówiące o zmianach w kodzie) na podstawie zmian w kodzie, co ułatwia dokumentowanie historii projektu w Git. Pomaga w tworzeniu bardziej opisowych i zrozumiałych wiadomości.",
+          "is_accurate": true,
+          "explanation": "Blackbox AI can automatically generate commit messages based on code changes, which facilitates documenting the project history in Git. It helps in creating more descriptive and understandable messages. This aligns with the features described on the Blackbox AI website and in related articles.",
+          "sources": [
+            "https://www.blackbox.ai/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

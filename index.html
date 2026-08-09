@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="">
+<head>
+    <meta charset="UTF-8"/>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Book</title>
+    <link href="/book-styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Inconsolata:wdth,wght@50..200,200..900&family=Merriweather:ital,opsz,wdth,wght@0,18..144,87..112,300..900;1,18..144,87..112,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/src/main.tsx"></script>
+<script type="module">
+    window.PagedConfig = {
+        // after: This is defined in Tools.tsx!,
+
+        before: function () {
+            class NoChapterTitleHandler extends Paged.Handler {
+                constructor(chunker, polisher, caller) {
+                    super(chunker, polisher, caller);
+                }
+
+                afterPageLayout(pageFragment, page) {
+                    const hasNoMargin = pageFragment.querySelector(".no-chapter-title");
+                    if (hasNoMargin) {
+                        const leftMargin = page.element.querySelector(".pagedjs_margin-left-top");
+                        if (leftMargin) {
+                            leftMargin.innerHTML = "";
+                        }
+                    }
+                }
+            }
+
+            Paged.registerHandlers(NoChapterTitleHandler);
+
+            console.log('Registered', NoChapterTitleHandler.name);
+
+            // ----------------------
+
+            if (document.querySelector('body').classList.contains('medium-print')) {
+
+                class SectionTitlePageResizerHandler extends Paged.Handler {
+                    constructor(chunker, polisher, caller) {
+                        super(chunker, polisher, caller);
+                    }
+
+                    afterPageLayout(pageFragment, page) {
+                        const chapterTitle = pageFragment.querySelector(".section-title");
+                        const container = pageFragment.querySelector('.pagedjs_page_content');
+
+                        container.style.transform = 'scale(0.95)';
+                        container.style.transformOrigin = 'center center';
+
+                        if (chapterTitle) {
+
+                            chapterTitle.style.paddingTop = '10mm';
+                            container.style.transform += 'translateX(2mm)';
+                        }
+
+                    }
+                }
+
+                Paged.registerHandlers(SectionTitlePageResizerHandler);
+
+                console.log('Registered', SectionTitlePageResizerHandler.name);
+
+            }
+
+            // ----------------------
+
+            class TocPageNumberHandler extends Paged.Handler {
+                constructor(chunker, polisher, caller) {
+                    super(chunker, polisher, caller);
+                }
+
+                afterPageLayout(pageFragment, page) {
+                    const tocElementsRef = [...pageFragment.querySelectorAll(".toc")].map(el => el.dataset.chapterOrigIndex);
+
+                    for (const ref of tocElementsRef) {
+                        const el = document.querySelector(`[data-chapter-ref-index="${ref}"]`);
+                        if (el) {
+                            el.innerText = page.position + 1;
+                        }
+                    }
+                }
+            }
+
+            Paged.registerHandlers(TocPageNumberHandler);
+
+            console.log('Registered', TocPageNumberHandler.name);
+
+            // ----------------------
+
+            class RepeatTableHeadersHandler extends Paged.Handler {
+                constructor(chunker, polisher, caller) {
+                    super(chunker, polisher, caller)
+                    this.splitTablesRefs = []
+                }
+
+                afterPageLayout(pageElement, page, breakToken, chunker) {
+                    this.chunker = chunker
+                    this.splitTablesRefs = []
+
+                    // Znajdź wszystkie tabele na aktualnej stronie
+                    const tablesOnPage = pageElement.querySelectorAll("table");
+
+                    // Sprawdź które z tych tabel są podzielone (mają odpowiedniki w źródle)
+                    for (let table of tablesOnPage) {
+                        if (table.dataset.ref) {
+                            const sourceTable = chunker.source.querySelector(`[data-ref='${table.dataset.ref}']`);
+                            if (sourceTable) {
+                                this.splitTablesRefs.push(table.dataset.ref);
+                            }
+                        }
+                    }
+
+                    if (breakToken) {
+                        const node = breakToken.node
+                        const tables = this.findAllAncestors(node, "table")
+
+                        if (node.tagName === "TABLE") tables.push(node)
+
+                        if (tables.length > 0) {
+                            this.splitTablesRefs = tables.map(t => t.dataset.ref)
+
+                            let thead = node.tagName === "THEAD" ? node : this.findFirstAncestor(node, "thead")
+                            if (thead) {
+                                let lastTheadNode = thead.hasChildNodes() ? thead.lastChild : thead
+                                breakToken.node = this.nodeAfter(lastTheadNode, chunker.source)
+                            }
+
+                            this.hideEmptyTables(pageElement, node)
+                        }
+                    }
+                }
+
+                hideEmptyTables(pageElement, breakTokenNode) {
+                    this.splitTablesRefs.forEach(ref => {
+                        let table = pageElement.querySelector("[data-ref='" + ref + "']")
+                        if (table) {
+                            let sourceBody = table.querySelector("tbody > tr")
+                            if (!sourceBody || this.refEquals(sourceBody.firstElementChild, breakTokenNode)) {
+                                table.style.visibility = "hidden"
+                                table.style.position = "absolute"
+                                let lineSpacer = table.nextSibling
+                                if (lineSpacer) {
+                                    lineSpacer.style.visibility = "hidden"
+                                    lineSpacer.style.position = "absolute"
+                                }
+                            }
+                        }
+                    })
+                }
+
+                refEquals(a, b) {
+                    return a && a.dataset && b && b.dataset && a.dataset.ref === b.dataset.ref
+                }
+
+                findFirstAncestor(element, selector) {
+                    while (element.parentNode && element.parentNode.nodeType === 1) {
+                        if (element.parentNode.matches(selector)) return element.parentNode
+                        element = element.parentNode
+                    }
+                    return null
+                }
+
+                findAllAncestors(element, selector) {
+                    const ancestors = []
+                    while (element.parentNode && element.parentNode.nodeType === 1) {
+                        if (element.parentNode.matches(selector)) ancestors.unshift(element.parentNode)
+                        element = element.parentNode
+                    }
+                    return ancestors
+                }
+
+                layout(rendered, layout) {
+                    this.splitTablesRefs.forEach(ref => {
+                        const renderedTable = rendered.querySelector("[data-ref='" + ref + "']")
+                        if (renderedTable) {
+                            if (!renderedTable.getAttribute("repeated-headers")) {
+                                const sourceTable = this.chunker.source.querySelector("[data-ref='" + ref + "']")
+                                this.repeatColgroup(sourceTable, renderedTable)
+                                this.repeatTHead(sourceTable, renderedTable)
+                                renderedTable.setAttribute("repeated-headers", true)
+                            }
+                        }
+                    })
+                }
+
+                repeatColgroup(sourceTable, renderedTable) {
+                    let colgroup = sourceTable.querySelectorAll("colgroup")
+                    let firstChild = renderedTable.firstChild
+                    colgroup.forEach((colgroup) => {
+                        let clonedColgroup = colgroup.cloneNode(true)
+                        renderedTable.insertBefore(clonedColgroup, firstChild)
+                    })
+                }
+
+                repeatTHead(sourceTable, renderedTable) {
+                    let thead = sourceTable.querySelector("thead")
+                    if (thead) {
+                        let clonedThead = thead.cloneNode(true)
+                        renderedTable.insertBefore(clonedThead, renderedTable.firstChild)
+                    }
+                }
+
+                nodeAfter(node, limiter) {
+                    if (limiter && node === limiter) return
+                    let significantNode = this.nextSignificantNode(node)
+                    if (significantNode) return significantNode
+                    if (node.parentNode) {
+                        while ((node = node.parentNode)) {
+                            if (limiter && node === limiter) return
+                            significantNode = this.nextSignificantNode(node)
+                            if (significantNode) return significantNode
+                        }
+                    }
+                }
+
+                nextSignificantNode(sib) {
+                    while ((sib = sib.nextSibling)) {
+                        if (!this.isIgnorable(sib)) return sib
+                    }
+                    return null
+                }
+
+                isIgnorable(node) {
+                    return (
+                        (node.nodeType === 8)
+                        || ((node.nodeType === 3) && this.isAllWhitespace(node))
+                    )
+                }
+
+                isAllWhitespace(node) {
+                    return !(/[^\t\n\r ]/.test(node.textContent))
+                }
+            }
+
+            Paged.registerHandlers(RepeatTableHeadersHandler)
+            console.log('Registered', RepeatTableHeadersHandler.name);
+        }
+    }
+</script>
+</body>
+</html>

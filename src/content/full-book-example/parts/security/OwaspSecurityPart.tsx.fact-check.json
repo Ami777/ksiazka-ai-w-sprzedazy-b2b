@@ -1,0 +1,52 @@
+{
+  "updatedAt": "2025-03-31T20:15:51.340Z",
+  "hash": "c51f3460",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "OWASP (Open Web Application Security Project) to otwarta społeczność zajmująca się bezpieczeństwem aplikacji internetowych. Jej celem jest pomoc w tworzeniu bezpiecznego oprogramowania. OWASP działa na zasadach non-profit, a wszystkie materiały są dostępne za darmo.",
+          "is_accurate": true,
+          "explanation": "OWASP (Open Web Application Security Project) is indeed an open community dedicated to web application security. Their goal is to help create secure software, operating as a non-profit with all materials available for free. This information aligns with the official OWASP website and numerous reputable sources.",
+          "sources": [
+            "https://owasp.org/about/"
+          ]
+        },
+        {
+          "item": "OWASP cieszy się dużym zaufaniem, ponieważ opiera się na wiedzy i doświadczeniu ekspertów z całego świata. Projekty OWASP, takie jak OWASP Top Ten czy OWASP Cheatsheet Series, są regularnie aktualizowane i stanowią branżowy standard w dziedzinie bezpieczeństwa aplikacji webowych.",
+          "is_accurate": true,
+          "explanation": "OWASP's reputation is built on the knowledge and experience of experts worldwide. Projects like OWASP Top Ten and OWASP Cheat Sheet Series are regularly updated and considered industry standards for web application security. This is widely acknowledged in the cybersecurity community.",
+          "sources": [
+            "https://owasp.org/projects/",
+            "https://owasp.org/www-project-top-ten/"
+          ]
+        },
+        {
+          "item": "Właśnie dlatego OWASP Cheatsheet jest tak wartościowy - to zbiór praktycznych wskazówek, które pomogą Ci uniknąć najczęstszych błędów i zabezpieczyć Twoją aplikację przed atakami.",
+          "is_accurate": true,
+          "explanation": "The OWASP Cheat Sheet Series is a collection of practical tips to help avoid common mistakes and secure applications against attacks. This accurately reflects the purpose and content of the OWASP Cheat Sheet Series.",
+          "sources": [
+            "https://owasp.org/www-project-cheat-sheets/"
+          ]
+        },
+        {
+          "item": "OWASP Cheatsgeet to seria zawierająca podpowiedzi i konkretne rozwiązania dla ok. 100 różnych języków, technologii i frameworków!",
+          "is_accurate": true,
+          "explanation": "The OWASP Cheat Sheet Series repository on GitHub contains cheat sheets for a wide variety of technologies. While the exact number may fluctuate, the statement that it covers approximately 100 languages, technologies, and frameworks is a reasonable estimate based on the content available in the repository.",
+          "sources": [
+            "https://github.com/OWASP/CheatSheetSeries"
+          ]
+        },
+        {
+          "item": "Wejdź na repozytorium OWASP Cheatsheet",
+          "is_accurate": true,
+          "explanation": "The provided URL (https://github.com/OWASP/CheatSheetSeries/tree/master/cheatsheets) correctly points to the directory containing the cheat sheets within the OWASP CheatSheetSeries GitHub repository.",
+          "sources": [
+            "https://github.com/OWASP/CheatSheetSeries/tree/master/cheatsheets"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

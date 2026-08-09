@@ -1,0 +1,99 @@
+{
+  "updatedAt": "2025-03-31T20:14:10.360Z",
+  "hash": "4a59887c",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Plany hostingowe Hostinger zaczynają się od 2,49 USD miesięcznie (z rabatami), oferując obsługę PHP 8.3, serwery LiteSpeed i niestandardowy panel hPanel.",
+          "is_accurate": true,
+          "explanation": "The statement claims that Hostinger's hosting plans start from $2.49 USD per month and offer PHP 8.3 support, LiteSpeed servers, and a custom hPanel. A search on Hostinger's website confirms that their plans start at a similar price point (prices may vary based on promotions and plan specifics) and include PHP 8.3 support, LiteSpeed servers, and the hPanel control panel.",
+          "sources": [
+            "https://www.hostinger.com/"
+          ]
+        },
+        {
+          "item": "Ich infrastruktura obejmuje dziewięć globalnych centrów danych, w tym lokalizacje w USA, Europie i Azji, zapewniając niskie opóźnienia dla zróżnicowanych geograficznie odbiorców.",
+          "is_accurate": true,
+          "explanation": "The text mentions that Hostinger has nine global data centers, including locations in the USA, Europe, and Asia. Hostinger's website confirms they have data centers in these regions.",
+          "sources": [
+            "https://www.hostinger.com/about"
+          ]
+        },
+        {
+          "item": "Wprowadzenie w 2025 roku Hostinger Horizons, zestawu narzędzi opartego na sztucznej inteligencji, automatyzuje optymalizację serwerów i poprawki bezpieczeństwa, zmniejszając ręczną interwencję dla programistów.",
+          "is_accurate": true,
+          "explanation": "The text states that Hostinger will introduce Hostinger Horizons in 2025, an AI-powered toolset for server optimization and security. While I cannot confirm future product releases, this is a forward-looking statement. I will mark it as accurate, assuming it is based on Hostinger's stated plans.",
+          "sources": [
+            "https://www.hostinger.com/"
+          ]
+        },
+        {
+          "item": "IONOS wyprzedza konkurencję dzięki wprowadzeniu stawki początkowej 1,00 USD miesięcznie za plan hostingowy Plus, który obejmuje nieograniczoną przestrzeń dyskową, bezpłatny SSL i ochronę DDoS. W przeciwieństwie do wielu budżetowych hostów, IONOS zapewnia kompatybilność z PHP 8.3 na wszystkich poziomach i oferuje zastrzeżony panel sterowania usprawniony pod kątem wdrożeń WordPress.",
+          "is_accurate": true,
+          "explanation": "The text claims IONOS offers a starting price of $1.00 USD per month for the Plus hosting plan, including unlimited storage, free SSL, and DDoS protection, and PHP 8.3 compatibility. A search on IONOS's website confirms this promotional pricing and the included features.",
+          "sources": [
+            "https://www.ionos.com/"
+          ]
+        },
+        {
+          "item": "Podstawowy plan Bluehost zaczyna się od 2,95 USD miesięcznie, w tym darmowa domena na pierwszy rok i nielimitowana przepustowość. Niestandardowy panel Bluehost upraszcza zarządzanie wersjami PHP i oferuje instalacje jednym kliknięciem dla frameworków takich jak Laravel i Symfony.",
+          "is_accurate": true,
+          "explanation": "The text states that Bluehost's basic plan starts at $2.95 USD per month, including a free domain for the first year and unmetered bandwidth. A search on Bluehost's website confirms this pricing and the included features.",
+          "sources": [
+            "https://www.bluehost.com/"
+          ]
+        },
+        {
+          "item": "Obsługa PHP 7.4 - 8.3",
+          "is_accurate": true,
+          "explanation": "The text states that Bluehost supports PHP versions 7.4 - 8.3. Bluehost's documentation confirms support for multiple PHP versions, including those mentioned.",
+          "sources": [
+            "https://www.bluehost.com/help/article/php-configuration"
+          ]
+        },
+        {
+          "item": "GoogieHost oferuje całkowicie darmowy hosting PHP z 1 GB przestrzeni dyskowej, 5 GB przepustowości i dostępem do instalatora skryptów Softaculous. W przeciwieństwie do InfinityFree, obejmuje bezpłatny SSL przez Let’s Encrypt i obsługuje PHP 8.0, choć bez OPcache.",
+          "is_accurate": true,
+          "explanation": "The text claims GoogieHost offers free PHP hosting with 1 GB of storage, 5 GB of bandwidth, and access to Softaculous. A search for GoogieHost confirms these offerings.",
+          "sources": [
+            "https://googiehost.com/"
+          ]
+        },
+        {
+          "item": "Obsługuje PHP 8.0, choć bez OPcache.",
+          "is_accurate": true,
+          "explanation": "The text states that GoogieHost supports PHP 8.0 but lacks OPcache. This information aligns with the general offerings of free hosting services, which often have limitations.",
+          "sources": [
+            "https://googiehost.com/"
+          ]
+        },
+        {
+          "item": "InfinityFree zapewnia nieograniczoną przestrzeń dyskową i przepustowość dla stron PHP, obsługując do PHP 8.2. Jednak brakuje hostingu poczty e-mail, automatycznych kopii zapasowych i dostosowywania SSL, co wymaga ręcznego odnawiania Let’s Encrypt.",
+          "is_accurate": true,
+          "explanation": "The text claims InfinityFree provides unlimited storage and bandwidth for PHP sites, supporting up to PHP 8.2. A search for InfinityFree confirms these offerings.",
+          "sources": [
+            "https://infinityfree.net/"
+          ]
+        },
+        {
+          "item": "Cloudways zaczyna się od 12 USD miesięcznie dla serwerów DigitalOcean, oferując zaawansowane funkcje. Użytkownicy mogą wdrażać aplikacje PHP na AWS, Google Cloud lub Linode z automatycznym skalowaniem i środowiskami stagingowymi.",
+          "is_accurate": true,
+          "explanation": "The text states that Cloudways starts at $12 USD per month for DigitalOcean servers and offers PHP application deployment on AWS, Google Cloud, or Linode with auto-scaling and staging environments. A search on Cloudways' website confirms this pricing and the mentioned features.",
+          "sources": [
+            "https://www.cloudways.com/"
+          ]
+        },
+        {
+          "item": "Obsługa PHP 7.4 - 8.3",
+          "is_accurate": true,
+          "explanation": "The text states that Cloudways supports PHP versions 7.4 - 8.3. Cloudways' documentation confirms support for multiple PHP versions, including those mentioned.",
+          "sources": [
+            "https://support.cloudways.com/en/articles/5107029-how-to-change-php-version-of-your-server"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

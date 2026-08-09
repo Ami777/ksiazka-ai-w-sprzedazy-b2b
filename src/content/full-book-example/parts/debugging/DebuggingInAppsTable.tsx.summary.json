@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:11:51.812Z",
+  "hash": "9d2b0c8b",
+  "data": {
+    "overallTopic": "Rozdział omawia metody i narzędzia debugowania dla różnych platform i typów aplikacji.",
+    "valueProposition": "Poznasz metody i narzędzia debugowania dla różnych platform, co pomoże Ci w identyfikacji i rozwiązywaniu problemów w Twoich aplikacjach. Zdobędziesz wiedzę na temat specyfiki debugowania w zależności od platformy, co usprawni proces tworzenia i utrzymania aplikacji.",
+    "contentOverview": "Rozdział zawiera tabelę przedstawiającą różne platformy i aplikacje, metody debugowania, narzędzia używane do debugowania oraz poziom trudności debugowania dla każdej z platform. Obejmuje WordPress, strony i PWA, aplikacje webowe, aplikacje mobilne (Android i iOS) oraz inne aplikacje (np. desktopowe).",
+    "keyPoints": [
+      "WordPress: Wyświetlanie komunikatów błędów, włączanie trybu debugowania, sprawdzanie logów serwera. Używanie wtyczek do debugowania i panelu administracyjnego WordPress.",
+      "Strony i PWA: Używanie narzędzi deweloperskich w przeglądarce (konsola, elementy, sieć), alerty JavaScript.",
+      "Aplikacje webowe: Debugowanie po stronie serwera (logi, debuggery) oraz używanie narzędzi deweloperskich przeglądarki i narzędzi do debugowania backendu.",
+      "Aplikacje mobilne (Android i iOS): Używanie logów aplikacji, debugowanie zdalne przez USB. Wykorzystanie Android Studio (Android), Xcode (iOS) i narzędzi deweloperskich przeglądarki (do debugowania WebView).",
+      "Inne (np. aplikacje desktopowe): Wyświetlanie komunikatów błędów, logowanie do plików. Używanie debuggerów specyficznych dla języka i platformy."
+    ]
+  }
+}

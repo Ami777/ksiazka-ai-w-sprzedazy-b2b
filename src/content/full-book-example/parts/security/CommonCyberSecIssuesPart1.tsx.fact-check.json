@@ -1,0 +1,100 @@
+{
+  "updatedAt": "2025-03-31T20:15:34.086Z",
+  "hash": "73cb0d18",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Najpopularniejsze zagrożenia według organizacji OWASP, zajmującej się cyberbezpieczeństwem aplikacji.",
+          "is_accurate": true,
+          "explanation": "OWASP (Open Worldwide Application Security Project) is a non-profit organization focused on improving software security. The statement accurately reflects OWASP's role in the field of application security.",
+          "sources": [
+            "https://owasp.org/about/"
+          ]
+        },
+        {
+          "item": "Ataki Cross-Site Scripting (XSS) polegają na wstrzykiwaniu złośliwego kodu do stron internetowych, które oglądają Twoi użytkownicy. Wyobraź sobie, że ktoś w komentarzu na Twojej stronie umieszcza kod, który kradnie hasła odwiedzających.",
+          "is_accurate": true,
+          "explanation": "Cross-Site Scripting (XSS) attacks involve injecting malicious code into websites viewed by users. This injected code can steal passwords, cookies, or redirect users to malicious sites. The description provided is accurate.",
+          "sources": [
+            "https://owasp.org/www-community/attacks/xss/",
+            "https://portswigger.net/web-security/cross-site-scripting"
+          ]
+        },
+        {
+          "item": "Ataki SQL Injection polegają na wstrzykiwaniu złośliwego kodu SQL do zapytań do bazy danych. To tak, jakby ktoś próbował włamać się do Twojej bazy danych przez lukę w formularzu logowania.",
+          "is_accurate": true,
+          "explanation": "SQL Injection attacks involve injecting malicious SQL code into database queries. This can lead to unauthorized access, modification, or deletion of data. The description provided is accurate.",
+          "sources": [
+            "https://owasp.org/www-community/attacks/SQL_Injection",
+            "https://portswigger.net/web-security/sql-injection"
+          ]
+        },
+        {
+          "item": "SQL Injection to rodzaj ataku, w którym złośliwy kod SQL jest wstrzykiwany do zapytania do bazy danych. Może to prowadzić do nieautoryzowanego dostępu do danych, ich modyfikacji lub usunięcia.",
+          "is_accurate": true,
+          "explanation": "SQL Injection is indeed a type of attack where malicious SQL code is injected into a database query, potentially leading to unauthorized data access, modification, or deletion. The provided definition is accurate.",
+          "sources": [
+            "https://owasp.org/www-community/attacks/SQL_Injection",
+            "https://portswigger.net/web-security/sql-injection"
+          ]
+        },
+        {
+          "item": "XSS (Cross-Site Scripting) to rodzaj ataku, w którym złośliwe skrypty są wstrzykiwane do stron internetowych oglądanych przez innych użytkowników. Może to prowadzić do kradzieży ciasteczek, przekierowań lub wyświetlania fałszywych treści.",
+          "is_accurate": true,
+          "explanation": "XSS (Cross-Site Scripting) attacks involve injecting malicious scripts into web pages viewed by other users. This can lead to cookie theft, redirects, or displaying fake content. The provided definition is accurate.",
+          "sources": [
+            "https://owasp.org/www-community/attacks/xss/",
+            "https://portswigger.net/web-security/cross-site-scripting"
+          ]
+        },
+        {
+          "item": "Single Sign-On (SSO) pozwala użytkownikom logować się do wielu aplikacji za pomocą jednego zestawu danych uwierzytelniających. To tak, jakbyś miał jeden klucz do wszystkich drzwi w swoim domu. Dzięki temu użytkownicy nie muszą pamiętać wielu haseł, a Ty zwiększasz bezpieczeństwo, kontrolując dostęp w jednym miejscu.",
+          "is_accurate": true,
+          "explanation": "Single Sign-On (SSO) allows users to log in to multiple applications with one set of credentials. This simplifies the login process and can enhance security by centralizing access control. The description is accurate.",
+          "sources": [
+            "https://www.cloudflare.com/learning/access-management/what-is-single-sign-on/",
+            "https://auth0.com/learn/single-sign-on/"
+          ]
+        },
+        {
+          "item": "OAuth to protokół autoryzacji, który umożliwia jednej aplikacji dostęp do zasobów innej aplikacji w imieniu użytkownika, bez konieczności udostępniania hasła. To tak, jakbyś dawał kelnerowi klucz do swojego samochodu, żeby zaparkował, ale nie dajesz mu dowodu rejestracyjnego. Dzięki temu użytkownicy mogą korzystać z różnych aplikacji bez obawy o bezpieczeństwo swoich danych.",
+          "is_accurate": true,
+          "explanation": "OAuth is an authorization protocol that allows one application to access resources of another application on behalf of a user without sharing the password. The description is accurate.",
+          "sources": [
+            "https://oauth.net/2/",
+            "https://www.cloudflare.com/learning/access-management/oauth/"
+          ]
+        },
+        {
+          "item": "SHA512 to jak bardzo silny sejf na Twoje hasło. Zamiast przechowywać hasło w postaci zwykłego tekstu (który każdy mógłby przeczytać), SHA512 zamienia je w ciąg niezrozumiałych znaków. Nawet jeśli ktoś ukradnie ten ciąg znaków, nie będzie mógł z niego odtworzyć Twojego hasła.",
+          "is_accurate": true,
+          "explanation": "SHA512 is a cryptographic hash function. It transforms data into a fixed-size string of characters. It is used for password hashing, but is considered less secure than more modern algorithms like bcrypt or Argon2.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/SHA-2",
+            "https://www.geeksforgeeks.org/sha-512-algorithm-in-cryptography/"
+          ]
+        },
+        {
+          "item": "Bcrypt to funkcja, która robi to samo co SHA512, ale jeszcze lepiej. Dodaje dodatkowe zabezpieczenia, które sprawiają, że złamanie hasła jest jeszcze trudniejsze. Można powiedzieć, że to sejf z podwójnym dnem i zamkiem szyfrowym.",
+          "is_accurate": true,
+          "explanation": "Bcrypt is a password-hashing function based on the Blowfish cipher. It includes a salt and is designed to be computationally intensive, making it resistant to brute-force attacks. The description is accurate.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bcrypt",
+            "https://www.geeksforgeeks.org/bcrypt-password-hashing/"
+          ]
+        },
+        {
+          "item": "Każda inna, szczegółowa informacja dot. błędu powinna trafić wyłącznie do logów/Ciebie.",
+          "is_accurate": true,
+          "explanation": "The statement accurately describes the importance of avoiding the display of detailed error messages to users, as these can expose sensitive information. Detailed error information should be logged for developers but not shown to end-users.",
+          "sources": [
+            "https://owasp.org/www-project-top-ten/",
+            "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

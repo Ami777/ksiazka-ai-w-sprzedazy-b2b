@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2025-03-31T21:12:07.680Z",
+  "hash": "abba49bc",
+  "data": {
+    "overallTopic": "Rozdział dotyczy praw autorskich do kodu generowanego przez AI i ich wpływu na różne aspekty działalności, takie jak sprzedaż firmy, zatrudnianie pracowników i świadczenie usług.",
+    "valueProposition": "Dowiesz się o złożonej sytuacji prawnej dotyczącej praw autorskich do kodu generowanego przez AI, co pozwoli Ci uniknąć problemów prawnych i zabezpieczyć swoje interesy w projektach wykorzystujących AI. Zrozumiesz, jak brak jasnych praw własności intelektualnej może wpłynąć na wartość Twojego startupu i jakie kroki podjąć, aby zminimalizować ryzyko naruszenia praw autorskich.",
+    "contentOverview": "Rozdział omawia kwestie praw autorskich związane z kodem generowanym przez AI, w tym ogólne zasady, wyjątki, niuanse oraz implikacje dla sprzedaży firmy, zatrudniania pracowników, świadczenia usług i ryzyka naruszenia praw autorskich osób trzecich. Podkreśla znaczenie dokumentowania wkładu człowieka w proces tworzenia kodu i zachowania ostrożności w korzystaniu z kodu generowanego przez AI w projektach komercyjnych.",
+    "keyPoints": [
+      "Kod wygenerowany wyłącznie przez AI nie podlega ochronie praw autorskich w większości jurysdykcji.",
+      "Znaczące modyfikacje kodu przez człowieka mogą podlegać ochronie praw autorskich.",
+      "W Chinach istnieje możliwość ochrony praw autorskich dla dzieł generowanych przez AI, jeśli można wykazać wkład intelektualny człowieka.",
+      "Należy zachować ostrożność w korzystaniu z kodu generowanego przez AI w projektach komercyjnych ze względu na ryzyko naruszenia praw autorskich.",
+      "Brak jasnych praw własności intelektualnej do kodu generowanego przez AI może utrudnić sprzedaż startupu lub pozyskanie inwestorów.",
+      "W umowach o pracę warto zawrzeć klauzule o poufności i zakazie konkurencji, aby chronić know-how firmy.",
+      "Należy jasno informować klientów o ograniczeniach związanych z prawami autorskimi do kodu generowanego przez AI.",
+      "Istnieje ryzyko, że kod generowany przez AI będzie naruszał prawa autorskie osób trzecich, jeśli AI został wytrenowany na danych zawierających takie chronione elementy."
+    ]
+  }
+}

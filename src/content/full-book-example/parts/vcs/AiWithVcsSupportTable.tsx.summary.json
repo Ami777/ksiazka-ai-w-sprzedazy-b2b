@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:12:36.906Z",
+  "hash": "22d2fdd8",
+  "data": {
+    "overallTopic": "Rozdział omawia narzędzia AI integrujące się z systemami kontroli wersji (VCS) jak Git, ułatwiając zarządzanie kodem i historią zmian.",
+    "valueProposition": "Poznasz narzędzia AI, które pomogą Ci efektywniej zarządzać kodem w systemach kontroli wersji, usprawnią proces commitowania, tworzenia gałęzi i rozwiązywania konfliktów. Dowiesz się, jak AI może wspierać przegląd kodu i automatyczne generowanie wiadomości commit.",
+    "contentOverview": "Rozdział przedstawia tabelę porównawczą narzędzi AI wspierających pracę z systemami kontroli wersji (VCS) takimi jak Git. Opisuje integrację popularnych edytorów i asystentów AI z Git, w tym funkcje commitowania, tworzenia gałęzi, rozwiązywania konfliktów oraz wsparcie w przeglądzie kodu i generowaniu wiadomości commit.",
+    "keyPoints": [
+      "Cursor integruje się z Git, umożliwiając commitowanie, tworzenie gałęzi i rozwiązywanie konfliktów bezpośrednio z edytora.",
+      "Windsurf oferuje integrację z VCS, wspierając przegląd kodu i ułatwiając zrozumienie zmian przed zatwierdzeniem.",
+      "GitHub Copilot przyspiesza tworzenie commitów poprzez sugestie kodu w czasie rzeczywistym i autouzupełnianie.",
+      "Codeium pomaga w tworzeniu czystszego i bardziej zrozumiałego kodu, co ułatwia pracę z historią zmian w Git.",
+      "Blackbox AI może automatycznie generować wiadomości commit na podstawie zmian w kodzie, ułatwiając dokumentowanie historii projektu."
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2025-03-31T21:11:30.079Z",
+  "hash": "12f22500",
+  "data": {
+    "overallTopic": "Rozdział omawia przygotowania i wybory, których należy dokonać przed rozpoczęciem tworzenia aplikacji z wykorzystaniem AI, w tym wybór typu aplikacji, technologii i gotowych stacków technologicznych.",
+    "valueProposition": "Dowiesz się, jak odpowiednio przygotować się przed rozpoczęciem tworzenia aplikacji z pomocą AI, aby uniknąć błędów i wybrać optymalne rozwiązania technologiczne. Poznasz różne typy aplikacji, technologie oraz gotowe stacki technologiczne, co pozwoli Ci lepiej nakierować AI i efektywnie zbudować swoją aplikację.",
+    "contentOverview": "Rozdział omawia przygotowania przed rozpoczęciem tworzenia aplikacji z pomocą AI, podkreślając kluczowy wybór odpowiedniego rodzaju aplikacji i sposobu jej wykonania. Zawiera sugestie dotyczące wyboru typu aplikacji, technologii oraz gotowych stacków technologicznych dla aplikacji webowych, takich jak MERN, MEAN, React z Node.js i MySQL, Next.js, TypeScript z NestJS i React, a także klasyczne rozwiązania PHP (Laravel, Symfony, LAMP Stack) oraz rozwiązania serverless i cloud-native (Jamstack, Cloudflare Stack). Dodatkowo, wspomina o Pythonie jako języku często podpowiadanym przez narzędzia AI.",
+    "keyPoints": [
+      "Wybór odpowiedniego rodzaju aplikacji i sposobu jej dystrybucji jest kluczowy przed rozpoczęciem pracy z AI.",
+      "Należy rozważyć różne typy aplikacji: strony internetowe, aplikacje webowe, mobilne, desktopowe, PWA.",
+      "Wybór technologii determinuje cenę serwerów, prostotę obsługi, możliwości aplikacji i łatwość jej budowania.",
+      "Gotowe stacki technologiczne upraszczają proces tworzenia aplikacji webowej, oferując sprawdzone narzędzia.",
+      "JavaScript dominuje w ekosystemie aplikacji webowych, oferując szeroki wybór frameworków i bibliotek.",
+      "PHP nadal pozostaje istotnym językiem w rozwoju aplikacji webowych, oferując sprawdzone frameworki i integracje.",
+      "Architektura serverless eliminuje potrzebę zarządzania serwerami, pozwalając skupić się na rozwoju funkcjonalności.",
+      "Python jest często podpowiadany przez narzędzia AI i jest wszechstronnym językiem.",
+      "Zrozumienie kodu generowanego przez AI daje większą kontrolę nad procesem tworzenia aplikacji."
+    ]
+  }
+}

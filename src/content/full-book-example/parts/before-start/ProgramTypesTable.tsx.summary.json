@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2025-03-31T21:11:46.492Z",
+  "hash": "a0ffac80",
+  "data": {
+    "overallTopic": "Rozdział omawia różne typy aplikacji, ich charakterystykę, zalety i wady.",
+    "valueProposition": "Poznasz różne typy aplikacji dostępne do wyboru, co pomoże Ci zdecydować, który typ aplikacji jest najlepszy dla Twojego projektu. Zrozumiesz zalety i wady każdego typu aplikacji, co ułatwi Ci podjęcie świadomej decyzji.",
+    "contentOverview": "Rozdział przedstawia różne typy aplikacji, takie jak strony webowe, aplikacje webowe, aplikacje mobilne, progresywne aplikacje webowe (PWA) i aplikacje desktopowe. Dla każdego typu aplikacji omówione są jego zalety i wady oraz podane przykłady.",
+    "keyPoints": [
+      "Strony webowe są łatwe w tworzeniu i hostingu, ale mają ograniczoną interaktywność.",
+      "Aplikacje webowe są kompatybilne międzyplatformowo i nie wymagają instalacji, ale wymagają połączenia z internetem.",
+      "Aplikacje mobilne są zoptymalizowane dla urządzeń mobilnych i mogą działać offline, ale wymagają instalacji i są specyficzne dla platformy.",
+      "PWA oferują wrażenia zbliżone do aplikacji natywnych i mogą działać offline, ale mają ograniczony dostęp do zasobów urządzenia.",
+      "Aplikacje desktopowe mają pełny dostęp do zasobów systemu i mogą działać offline, ale są specyficzne dla platformy i wymagają instalacji.",
+      "Istnieją również inne specjalistyczne aplikacje, takie jak systemy wbudowane i narzędzia wiersza poleceń, które są wysoce wyspecjalizowane, ale mają ograniczony interfejs użytkownika."
+    ]
+  }
+}

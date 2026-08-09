@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2025-03-31T20:09:17.764Z",
+  "hash": "6a4ac140",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "ignorowanie tych kwestii może prowadzić do poważnych konsekwencji, takich jak spory prawne, utrata praw do własnego kodu, a nawet problemy finansowe.",
+          "is_accurate": true,
+          "explanation": "The statement is a general warning about the legal risks associated with AI-generated code, such as disputes, loss of rights, and financial problems. This is a reasonable assessment given the novel legal landscape surrounding AI and copyright. While I cannot verify the specific magnitude of these risks, the general sentiment aligns with expert opinions on the topic.",
+          "sources": [
+            "https://www.wipo.int/wipo_magazine/en/2020/01/article_0003.html",
+            "https://www.eff.org/deeplinks/2023/08/ai-and-copyright-us-copyright-office-releases-guidance"
+          ]
+        },
+        {
+          "item": "Wyobraź sobie, że tworzysz innowacyjny produkt oparty na kodzie wygenerowanym przez AI, a później okazuje się, że nie masz do niego pełnych praw. Albo że nieświadomie naruszasz prawa autorskie osób trzecich, używając kodu wygenerowanego przez AI, który bazuje na chronionych materiałach.",
+          "is_accurate": true,
+          "explanation": "The statement suggests potential issues like lacking full rights to AI-generated code or infringing on third-party copyrights. This aligns with the current legal uncertainties surrounding AI-generated content and copyright law. The US Copyright Office, for example, has issued guidance on copyrighting AI-generated works, emphasizing human authorship.",
+          "sources": [
+            "https://www.copyright.gov/ai/",
+            "https://www.eff.org/deeplinks/2023/08/ai-and-copyright-us-copyright-office-releases-guidance"
+          ]
+        },
+        {
+          "item": "Oprócz tego autor nie jest prawnikiem, więc nie są to porady prawne. Po prostu dużo pracuje z prawnikami. Zawsze zachęcam do kontaktu z własnymi prawnikami!",
+          "is_accurate": true,
+          "explanation": "This is a disclaimer stating that the author is not a lawyer and the content is not legal advice, recommending consultation with a lawyer. This is a standard and reasonable disclaimer.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

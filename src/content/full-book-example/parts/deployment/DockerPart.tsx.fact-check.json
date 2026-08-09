@@ -1,0 +1,57 @@
+{
+  "updatedAt": "2025-03-31T20:13:41.663Z",
+  "hash": "310457c",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Docker to narzędzie, które upraszcza uruchamianie aplikacji. Wyobraź sobie, że pakujesz całą swoją aplikację, wraz ze wszystkim, czego potrzebuje do działania (biblioteki, ustawienia, itp.), do jednego \"kontenera\". Ten kontener możesz potem łatwo przenieść i uruchomić na dowolnym komputerze, który ma zainstalowanego Dockera.",
+          "is_accurate": true,
+          "explanation": "Docker is indeed a tool designed to simplify application deployment by packaging applications and their dependencies into containers. This allows for consistent execution across different environments.",
+          "sources": [
+            "https://www.docker.com/resources/what-container/",
+            "https://www.redhat.com/en/topics/containers/what-is-docker"
+          ]
+        },
+        {
+          "item": "Sama konfiguracja Dockera może być jednak trudna i zawierać wiele pułapek, szczególnie dla osób nietechnicznych. Tworzenie poprawnych plików konfiguracyjnych (Dockerfile, docker-compose) wymaga pewnej wiedzy i doświadczenia.",
+          "is_accurate": true,
+          "explanation": "The statement accurately reflects the potential complexity of Docker configuration, especially for those without technical expertise. Creating Dockerfile and docker-compose files requires specific knowledge and experience.",
+          "sources": [
+            "https://www.docker.com/blog/how-to-write-dockerfiles-best-practices/",
+            "https://docs.docker.com/compose/gettingstarted/"
+          ]
+        },
+        {
+          "item": "Główną zaletą Dockera jest to, że rozwiązuje on problemy związane z różnicami w środowiskach uruchomieniowych. Dzięki niemu uruchomienie aplikacji gdziekolwiek staje się bardzo proste. Nie musisz się martwić, czy na danym serwerze są zainstalowane odpowiednie wersje bibliotek, czy konfiguracja jest prawidłowa. Docker zapewnia, że aplikacja zawsze będzie działać tak samo.",
+          "is_accurate": true,
+          "explanation": "Docker's primary benefit is indeed solving environment inconsistencies, ensuring applications run the same way regardless of the underlying infrastructure. This eliminates the 'it works on my machine' problem.",
+          "sources": [
+            "https://www.docker.com/why-docker/",
+            "https://www.ibm.com/cloud/learn/docker"
+          ]
+        },
+        {
+          "item": "A oto stary żart programistów:\n            <br/><br/>\n            - Apka nie działa!\n            <br/>\n            - U mnie działa!\n            <br/>\n            - Przecież nie damy Klientowi Twojego komputera!\n            <br/><br/>\n            Tak właśnie narodził się Docker :)",
+          "is_accurate": true,
+          "explanation": "The anecdote about the app not working is a common joke among programmers, and it accurately reflects the problem Docker aims to solve.",
+          "sources": []
+        },
+        {
+          "item": "Zdecydowana większość nowoczesnych platform deploymentu, takich jak chmury (np. AWS, Google Cloud, Azure) czy PaaS (Platform as a Service, np. Heroku, Netlify, Vercel), zawsze wspiera Dockera. Właśnie dlatego warto go poznać i używać.",
+          "is_accurate": true,
+          "explanation": "Modern deployment platforms like AWS, Google Cloud, Azure, Heroku, Netlify, and Vercel do widely support Docker. This makes Docker a valuable skill for developers.",
+          "sources": [
+            "https://aws.amazon.com/docker/",
+            "https://cloud.google.com/kubernetes-engine/docs/concepts/docker",
+            "https://azure.microsoft.com/en-us/solutions/container-hosting/",
+            "https://www.heroku.com/dockheroku",
+            "https://www.netlify.com/blog/2016/09/29/running-a-docker-container-on-netlify/",
+            "https://vercel.com/docs"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

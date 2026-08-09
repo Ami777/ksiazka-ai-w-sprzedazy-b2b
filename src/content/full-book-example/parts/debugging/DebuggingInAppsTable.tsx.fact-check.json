@@ -1,0 +1,93 @@
+{
+  "updatedAt": "2025-03-31T20:13:37.047Z",
+  "hash": "6791a0ad",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Wyświetlanie komunikatów błędów, włączanie trybu debugowania, sprawdzanie logów serwera.",
+          "is_accurate": true,
+          "explanation": "WordPress debugging methods include displaying error messages, enabling debug mode, and checking server logs. This is standard practice for WordPress development and troubleshooting.",
+          "sources": [
+            "https://wordpress.org/documentation/article/debugging-in-wordpress/",
+            "https://www.wpbeginner.com/wp-tutorials/how-to-find-wordpress-errors-and-fix-them/"
+          ]
+        },
+        {
+          "item": "Wtyczki do debugowania (np. Query Monitor), panel administracyjny WordPress.",
+          "is_accurate": true,
+          "explanation": "WordPress debugging tools include debugging plugins like Query Monitor and the WordPress admin panel. Query Monitor is a popular plugin for debugging database queries, hooks, and other aspects of WordPress.",
+          "sources": [
+            "https://wordpress.org/plugins/query-monitor/",
+            "https://www.wpbeginner.com/wp-tutorials/how-to-find-wordpress-errors-and-fix-them/"
+          ]
+        },
+        {
+          "item": "Używanie narzędzi developerskich w przeglądarce (konsola, elementy, sieć), alerty JavaScript.",
+          "is_accurate": true,
+          "explanation": "Debugging websites and PWAs involves using browser developer tools (console, elements, network) and JavaScript alerts. These are common techniques for front-end debugging.",
+          "sources": [
+            "https://developer.chrome.com/docs/devtools/",
+            "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/alert"
+          ]
+        },
+        {
+          "item": "Przeglądarki (np. Chrome, Firefox) z narzędziami developerskimi.",
+          "is_accurate": true,
+          "explanation": "Browser developer tools (e.g., Chrome, Firefox) are essential for debugging websites and PWAs. These tools provide features for inspecting HTML, CSS, JavaScript, and network activity.",
+          "sources": [
+            "https://developer.chrome.com/docs/devtools/",
+            "https://developer.mozilla.org/en-US/docs/Tools/Web_Console"
+          ]
+        },
+        {
+          "item": "Podobnie jak strony i PWA, dodatkowo debugowanie po stronie serwera (logi, debuggery).",
+          "is_accurate": true,
+          "explanation": "Debugging web applications involves both client-side (browser developer tools) and server-side debugging (logs, debuggers). This is because web applications often have both front-end and back-end components.",
+          "sources": []
+        },
+        {
+          "item": "Narzędzia developerskie przeglądarki, narzędzia do debugowania backendu (np. Xdebug).",
+          "is_accurate": true,
+          "explanation": "Backend debugging tools include browser developer tools and backend debuggers like Xdebug. Xdebug is a popular debugger for PHP.",
+          "sources": [
+            "https://xdebug.org/"
+          ]
+        },
+        {
+          "item": "Używanie logów aplikacji, debugowanie zdalne przez USB.",
+          "is_accurate": true,
+          "explanation": "Debugging mobile applications (Android and iOS) involves using application logs and remote debugging via USB. This allows developers to inspect the application's behavior on a device.",
+          "sources": [
+            "https://developer.android.com/studio/debug",
+            "https://developer.apple.com/library/archive/documentation/DeveloperTools/Conceptual/RemoteDebugging/Introduction/Introduction.html"
+          ]
+        },
+        {
+          "item": "Android Studio (Android), Xcode (iOS), narzędzia developerskie przeglądarki (do debugowania WebView).",
+          "is_accurate": true,
+          "explanation": "Android Studio (Android) and Xcode (iOS) are the primary IDEs for developing and debugging mobile applications. Browser developer tools can be used for debugging WebViews within mobile apps.",
+          "sources": [
+            "https://developer.android.com/studio",
+            "https://developer.apple.com/xcode/"
+          ]
+        },
+        {
+          "item": "Wyświetlanie komunikatów błędów, logowanie do plików.",
+          "is_accurate": true,
+          "explanation": "Debugging desktop applications involves displaying error messages and logging to files. These are common techniques for identifying and resolving issues.",
+          "sources": []
+        },
+        {
+          "item": "Debuggery specyficzne dla języka i platformy (np. Visual Studio Debugger).",
+          "is_accurate": true,
+          "explanation": "Debugging tools for desktop applications include debuggers specific to the language and platform, such as the Visual Studio Debugger. Visual Studio Debugger is commonly used for debugging .NET applications.",
+          "sources": [
+            "https://learn.microsoft.com/en-us/visualstudio/debugger/debugger-feature-tour?view=vs-2022"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

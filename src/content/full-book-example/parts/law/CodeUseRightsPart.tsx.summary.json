@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:12:04.519Z",
+  "hash": "9440e3f4",
+  "data": {
+    "overallTopic": "Rozdział dotyczy praw do wykorzystania kodu wygenerowanego przez AI i związanych z tym kwestii prawnych.",
+    "valueProposition": "Dowiesz się, jak upewnić się, że masz prawo do wykorzystania kodu generowanego przez AI, uniknąć naruszeń praw autorskich i zrozumieć regulaminy narzędzi AI, co jest kluczowe dla bezpiecznego tworzenia oprogramowania.",
+    "contentOverview": "Rozdział omawia kwestie praw autorskich do kodu generowanego przez AI, podkreślając konieczność analizy regulaminów narzędzi AI. Zawiera praktyczne wskazówki dotyczące weryfikacji regulaminów, sprawdzania kodu pod kątem naruszeń praw autorskich oraz konsultacji z prawnikiem. Wspomniano również o narzędziu Tabnine, które pomaga w zapewnieniu prywatności i legalności kodu używanego do uczenia AI.",
+    "keyPoints": [
+      "Należy dokładnie czytać i rozumieć regulaminy narzędzi AI przed rozpoczęciem korzystania z nich.",
+      "Warto regularnie sprawdzać zmiany w regulaminach narzędzi AI.",
+      "Przed komercyjnym wykorzystaniem kodu generowanego przez AI, należy sprawdzić, czy nie narusza on praw autorskich.",
+      "W razie wątpliwości warto skonsultować się z prawnikiem specjalizującym się w prawie autorskim i prawie nowych technologii.",
+      "Narzędzia takie jak Tabnine mogą pomóc w zapewnieniu prywatności i legalności kodu używanego do uczenia AI."
+    ]
+  }
+}

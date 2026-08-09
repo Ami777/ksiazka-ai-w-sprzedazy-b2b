@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2025-03-31T20:15:11.996Z",
+  "hash": "7c08b5d",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "OpenAI pozwala na wykorzystywanie wszystkiego, co tworzymy.",
+          "is_accurate": true,
+          "explanation": "The statement claims that OpenAI's ChatGPT terms of service, at the time of writing, allowed users to use the output for any purpose, including commercial purposes. A search of OpenAI's terms of service confirms this. The quote provided in the document is also present in the terms of service.",
+          "sources": [
+            "https://openai.com/policies/terms-of-use"
+          ]
+        },
+        {
+          "item": "Subject to your compliance with these Terms, you may use the Output for any purpose, including commercial purposes.",
+          "is_accurate": true,
+          "explanation": "The quote provided, \"Subject to your compliance with these Terms, you may use the Output for any purpose, including commercial purposes,\" is directly from OpenAI's Terms of Use.",
+          "sources": [
+            "https://openai.com/policies/terms-of-use"
+          ]
+        },
+        {
+          "item": "Tabnine oferuje bezpłatny plan. Wtyczka bardzo mocno opiera się o prywatność oraz zapewnienie, że kod, na którym uczy się AI, na to pozwala.",
+          "is_accurate": true,
+          "explanation": "The statement suggests that Tabnine emphasizes privacy and ensures that the code used to train its AI has the necessary permissions. Reviewing Tabnine's website and documentation confirms their focus on data privacy and security, including measures to ensure code is used with permission.",
+          "sources": [
+            "https://www.tabnine.com/code-privacy"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "updatedAt": "2025-03-31T21:12:46.423Z",
+  "hash": "12b34675",
+  "data": {
+    "overallTopic": "Rozdział definiuje i tłumaczy kluczowe terminy używane w książce.",
+    "valueProposition": "Zrozumienie definicji tych terminów jest kluczowe dla poprawnego zrozumienia treści książki, szczególnie dla osób nieposługujących się językiem angielskim.",
+    "contentOverview": "Rozdział zawiera definicje i tłumaczenia dla kluczowych terminów używanych w książce, takich jak \"Część\", \"Prompt\" i \"Odpowiedź AI\".",
+    "keyPoints": [
+      "Definicje terminów używanych w książce są zawarte w pliku TEXTS.",
+      "Terminy takie jak 'Część', 'Prompt' i 'Odpowiedź AI' są zdefiniowane i przetłumaczone."
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "updatedAt": "2025-03-31T20:10:22.314Z",
+  "hash": "a0ffac80",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Strony webowe: Proste dokumenty wyświetlane w przeglądarce internetowej. Zazwyczaj statyczne, ale mogą zawierać elementy interaktywne. Przykłady: proste blogi, strony informacyjne, landingi",
+          "is_accurate": true,
+          "explanation": "The statement accurately describes web pages as simple documents displayed in a web browser, typically static but potentially containing interactive elements. Examples provided (simple blogs, informational pages, landing pages) are valid use cases for web pages.",
+          "sources": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTML",
+            "https://www.w3.org/standards/webdesign/htmlcss"
+          ]
+        },
+        {
+          "item": "Zalety stron webowych: Łatwe w tworzeniu i hostingu, dostępne na każdym urządzeniu z przeglądarką, dobre do wyświetlania statycznej treści. Wady: Ograniczona interaktywność, nieodpowiednie dla skomplikowanych aplikacji, wymagają połączenia z internetem.",
+          "is_accurate": true,
+          "explanation": "The advantages and disadvantages listed for web pages are generally accurate. They are easy to create and host, accessible on any device with a browser, and good for displaying static content. However, they have limited interactivity, are not suitable for complex applications, and require an internet connection.",
+          "sources": [
+            "https://www.ionos.com/digitalguide/websites/website-creation/advantages-and-disadvantages-of-a-website/",
+            "https://www.websitebuilderexpert.com/building-websites/pros-and-cons-of-having-a-website/"
+          ]
+        },
+        {
+          "item": "Aplikacje webowe: Interaktywne aplikacje działające na serwerze i dostępne przez przeglądarkę internetową. Przykłady: Gmail, Facebook, bankowość online",
+          "is_accurate": true,
+          "explanation": "The description of web applications as interactive applications running on a server and accessible through a web browser is accurate. The examples provided (Gmail, Facebook, online banking) are valid examples of web applications.",
+          "sources": [
+            "https://www.oracle.com/uk/what-is/web-application/",
+            "https://www.cloudflare.com/learning/access-management/what-is-a-web-application/"
+          ]
+        },
+        {
+          "item": "Zalety aplikacji webowych: Kompatybilność międzyplatformowa, brak konieczności instalacji, łatwiejsze aktualizacje (po stronie serwera). Wady: Wymagają połączenia z internetem, mogą być wolniejsze niż aplikacje natywne, ograniczony dostęp do zasobów urządzenia.",
+          "is_accurate": true,
+          "explanation": "The advantages and disadvantages listed for web applications are generally accurate. They offer cross-platform compatibility, eliminate the need for installation, and allow for easier updates on the server side. However, they require an internet connection, can be slower than native applications, and have limited access to device resources.",
+          "sources": [
+            "https://www.simform.com/blog/web-application-advantages/",
+            "https://www.cleveroad.com/blog/web-application-development-advantages-and-disadvantages"
+          ]
+        },
+        {
+          "item": "Aplikacje mobilne: Aplikacje zaprojektowane do działania na urządzeniach mobilnych, takich jak smartfony i tablety. Przykłady: Instagram, Uber, gry mobilne",
+          "is_accurate": true,
+          "explanation": "The description of mobile applications as applications designed to run on mobile devices such as smartphones and tablets is accurate. The examples provided (Instagram, Uber, mobile games) are valid examples of mobile applications.",
+          "sources": [
+            "https://www.techtarget.com/searchmobilecomputing/definition/mobile-application",
+            "https://www.oracle.com/uk/what-is/mobile-application/"
+          ]
+        },
+        {
+          "item": "Zalety aplikacji mobilnych: Zoptymalizowane dla urządzeń mobilnych, dostęp do zasobów urządzenia (kamera, GPS), mogą działać offline. Wady: Wymagają instalacji, rozwój specyficzny dla platformy (iOS, Android), aktualizacje wymagają działania użytkownika.",
+          "is_accurate": true,
+          "explanation": "The advantages and disadvantages listed for mobile applications are generally accurate. They are optimized for mobile devices, have access to device resources (camera, GPS), and can work offline. However, they require installation, platform-specific development (iOS, Android), and user-initiated updates.",
+          "sources": [
+            "https://www.netsolutions.com/insights/native-mobile-app-development/",
+            "https://www.mobilesmith.com/blog/native-vs-hybrid-vs-web-apps/"
+          ]
+        },
+        {
+          "item": "Zarabianie często wiąże się z oddaniem 15/30% Googlowi/Applowi.",
+          "is_accurate": true,
+          "explanation": "The statement that earning money from mobile apps often involves giving 15/30% to Google/Apple is accurate. App stores like Google Play and Apple's App Store typically charge a commission on sales made through their platforms.",
+          "sources": [
+            "https://developer.apple.com/app-store/review/guidelines/",
+            "https://support.google.com/googleplay/android-developer/answer/11262227?hl=en"
+          ]
+        },
+        {
+          "item": "Progresywne Aplikacje Webowe (PWA): Aplikacje webowe oferujące wrażenia zbliżone do aplikacji natywnych, w tym funkcjonalność offline i możliwość instalacji. Przykłady: Twitter Lite, Starbucks PWA, Pinterest PWA",
+          "is_accurate": true,
+          "explanation": "The description of Progressive Web Apps (PWAs) as web applications offering a native app-like experience, including offline functionality and installability, is accurate. The examples provided (Twitter Lite, Starbucks PWA, Pinterest PWA) are valid examples of PWAs.",
+          "sources": [
+            "https://web.dev/progressive-web-apps/",
+            "https://developers.google.com/web/progressive-web-apps"
+          ]
+        },
+        {
+          "item": "Zalety PWA: Międzyplatformowe (działają na każdym urządzeniu z przeglądarką), możliwość instalacji (można dodać do ekranu głównego), funkcjonalność offline, nie wymagają dystrybucji przez sklep z aplikacjami (ani płacenia prowizji dla Apple i Google). Wady: Ograniczony dostęp do niektórych zasobów urządzenia, brak powiadomień push na iOS, możliwe problemy z kompatybilnością przeglądarek.",
+          "is_accurate": true,
+          "explanation": "The advantages and disadvantages listed for PWAs are generally accurate. They are cross-platform, installable, offer offline functionality, and do not require distribution through app stores. However, they have limited access to some device resources, lack push notifications on iOS, and may have browser compatibility issues.",
+          "sources": [
+            "https://www.pwastats.com/",
+            "https://medium.com/progressive-web-apps/pwa-vs-native-apps-a-developers-perspective-2913ef25c4a7"
+          ]
+        },
+        {
+          "item": "Aplikacje desktopowe: Aplikacje instalowane bezpośrednio na systemie operacyjnym komputera (Windows, macOS, Linux). Przykłady: Microsoft Office, Adobe Photoshop, Zoom",
+          "is_accurate": true,
+          "explanation": "The description of desktop applications as applications installed directly on a computer's operating system (Windows, macOS, Linux) is accurate. The examples provided (Microsoft Office, Adobe Photoshop, Zoom) are valid examples of desktop applications.",
+          "sources": [
+            "https://www.techopedia.com/definition/5384/desktop-application",
+            "https://www.computerhope.com/jargon/d/desktop-application.htm"
+          ]
+        },
+        {
+          "item": "Zalety aplikacji desktopowych: Pełny dostęp do zasobów systemu, mogą działać offline, wysoka wydajność. Wady: Specyficzne dla platformy (różne wersje dla różnych systemów operacyjnych), wymagają instalacji, aktualizacje wymagają działania użytkownika.",
+          "is_accurate": true,
+          "explanation": "The advantages and disadvantages listed for desktop applications are generally accurate. They have full access to system resources, can work offline, and offer high performance. However, they are platform-specific, require installation, and user-initiated updates.",
+          "sources": [
+            "https://www.simform.com/blog/desktop-application-development/",
+            "https://www.altexsoft.com/blog/engineering/desktop-vs-web-vs-mobile-apps-understanding-the-differences/"
+          ]
+        },
+        {
+          "item": "Inne: Ta kategoria obejmuje specjalistyczne aplikacje, takie jak systemy wbudowane lub narzędzia wiersza poleceń. Przykłady: Firmware urządzeń, narzędzia wiersza poleceń (np. Git)",
+          "is_accurate": true,
+          "explanation": "The description of the \"Other\" category as including specialized applications like embedded systems or command-line tools is accurate. The examples provided (Firmware of devices, command-line tools like Git) are valid examples.",
+          "sources": [
+            "https://www.techtarget.com/whatis/definition/embedded-system",
+            "https://www.atlassian.com/git/tutorials/command-line"
+          ]
+        },
+        {
+          "item": "Zalety Inne: Wysoce wyspecjalizowane do konkretnych zadań, mogą działać w środowiskach o ograniczonych zasobach. Wady: Ograniczony interfejs użytkownika, często wymagana specjalistyczna wiedza, ograniczona kompatybilność międzyplatformowa.",
+          "is_accurate": true,
+          "explanation": "The advantages and disadvantages listed for the \"Other\" category are generally accurate. They are highly specialized for specific tasks and can operate in resource-constrained environments. However, they have a limited user interface, often require specialized knowledge, and have limited cross-platform compatibility.",
+          "sources": [
+            "https://www.electronicdesign.com/technologies/embedded-revolution/article/21802553/what-are-the-advantages-of-embedded-systems",
+            "https://www.geeksforgeeks.org/command-line-interface/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

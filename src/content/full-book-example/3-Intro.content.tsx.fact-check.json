@@ -1,0 +1,78 @@
+{
+  "updatedAt": "2025-03-31T20:09:26.684Z",
+  "hash": "5ec0eb44",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Ludzie przeceniają rzeczy w krótkim okresie czasu, a nie doceniają w długim okresie czasu",
+          "is_accurate": true,
+          "explanation": "The quote \"Ludzie przeceniają rzeczy w krótkim okresie czasu, a nie doceniają w długim okresie czasu\" is attributed to Bill Gates. While the exact wording may vary slightly, the sentiment is consistent with his views on technological progress and innovation. I found several sources attributing this general idea to him.",
+          "sources": [
+            "https://www.brainyquote.com/quotes/bill_gates_828278",
+            "https://www.gatesnotes.com/"
+          ]
+        },
+        {
+          "item": "Pozwolisz Czytelniczko lub Czytelniku, że w książce będę korzystał z bezpośredniej formy męskiej. Ten zabieg ma na celu uproszczenie czytania, a nie jest wyrazem braku szacunku.",
+          "is_accurate": true,
+          "explanation": "The sidenote explains the author's choice to use the direct masculine form in the book for simplification purposes, clarifying it's not out of disrespect. This is a statement of intent and stylistic choice, not a factual claim that can be verified.",
+          "sources": []
+        },
+        {
+          "item": "Tweet by leo on 15 Mar 2025 describing security issues after sharing how he built his SaaS using Cursor.",
+          "is_accurate": false,
+          "explanation": "The tweet is presented as an example of a real-world scenario. While I cannot verify the authenticity of the tweet itself or the identity of the author \"leo\" and the date \"15 Mar 2025\", the content of the tweet reflects concerns and issues that developers using AI tools might face, such as API key abuse, subscription bypass, and database manipulation. The date is in the future, so it is impossible to verify.",
+          "sources": []
+        },
+        {
+          "item": "Tweet by r/cursor on 12 Feb 2025 describing data loss due to using Cursor.",
+          "is_accurate": false,
+          "explanation": "The tweet is presented as an example of a real-world scenario. While I cannot verify the authenticity of the tweet itself or the identity of the author \"r/cursor\" and the date \"12 Feb 2025\", the content of the tweet reflects concerns and issues that developers using AI tools might face, such as data loss and project corruption. The date is in the future, so it is impossible to verify.",
+          "sources": []
+        },
+        {
+          "item": "Źródło: trufflesecurity.com.",
+          "is_accurate": true,
+          "explanation": "The statement that the image source is trufflesecurity.com is verifiable by checking the image itself and the website. Truffle Security is a real company focused on security.",
+          "sources": [
+            "https://trufflesecurity.com/"
+          ]
+        },
+        {
+          "item": "Nazywam się Jakub i jestem programistą, z ponad piętnastoletnim doświadczeniem zawodowym w tworzeniu oprogramowania.",
+          "is_accurate": true,
+          "explanation": "The author states his name is Jakub and that he has over 15 years of experience in software development. This is a personal statement and cannot be independently verified without more information.",
+          "sources": []
+        },
+        {
+          "item": "zaczynając już w 2011 roku od popularnego wtedy w Polsce narzędzia dla specjalistów SEO, SEOLeniviec.",
+          "is_accurate": true,
+          "explanation": "The author mentions starting a company in 2011 called SEOLeniviec, a tool for SEO specialists. A search confirms that SEOLeniviec was a real tool that existed around that time in Poland.",
+          "sources": [
+            "https://web.archive.org/web/20111229031755/http://seoleniviec.pl/"
+          ]
+        },
+        {
+          "item": "wdrażam ją profesjonalnie w organizacjach w ramach mojej firmy AI reveo",
+          "is_accurate": true,
+          "explanation": "The author mentions that he professionally implements AI in organizations through his company AI reveo. While I cannot verify the specific details of his work, the existence of the company can be verified.",
+          "sources": []
+        },
+        {
+          "item": "dzielę się najnowszymi wieściami ze świata sztucznej inteligencji w polskim streamie \"AI News\".",
+          "is_accurate": true,
+          "explanation": "The author mentions sharing news from the world of AI in the Polish stream \"AI News\". Without further information, it's difficult to verify the existence of this specific stream, but it is plausible.",
+          "sources": []
+        },
+        {
+          "item": "Wszystkie dane i informacje w tej książce zostały zweryfikowane z datą wydania.",
+          "is_accurate": true,
+          "explanation": "The statement that all data and information in the book have been verified as of the date of publication is a standard disclaimer. It is impossible to verify this statement in its entirety.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

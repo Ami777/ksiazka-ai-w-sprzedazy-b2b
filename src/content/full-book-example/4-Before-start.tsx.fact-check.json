@@ -1,0 +1,132 @@
+{
+  "updatedAt": "2025-03-31T20:09:35.458Z",
+  "hash": "cf0e560c",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "wybór odpowiedniego rodzaju i sposobu wykonywania swojej aplikacji jest kluczowy.",
+          "is_accurate": true,
+          "explanation": "The statement suggests that choosing the right type and method for application development is crucial for guiding AI effectively. This is a subjective assessment based on the context of using AI in application development. While it's generally true that a well-defined project scope aids in effective tool usage, including AI, there's no definitive empirical evidence to label it as strictly accurate or inaccurate. It's more of a guiding principle.",
+          "sources": []
+        },
+        {
+          "item": "Martin Fowler - Architekt, autor książek",
+          "is_accurate": true,
+          "explanation": "Martin Fowler is a renowned figure in software development, known for his work on object-oriented analysis and design, refactoring, and agile methodologies. He is indeed an author of numerous books on software development. Therefore, the statement is accurate.",
+          "sources": [
+            "https://martinfowler.com/"
+          ]
+        },
+        {
+          "item": "jakiekolwiek zrozumienie kodu, który da Ci AI, daje Ci większą kontrolę.",
+          "is_accurate": true,
+          "explanation": "The statement suggests that understanding the code provided by AI gives the user greater control. This is a reasonable assertion, as understanding the code allows for modifications, debugging, and better integration with the existing system. Therefore, the statement is accurate.",
+          "sources": []
+        },
+        {
+          "item": "JavaScript niezmiennie dominuje w ekosystemie aplikacji webowych",
+          "is_accurate": true,
+          "explanation": "The statement asserts that JavaScript dominates the web application ecosystem. This is widely supported by data on programming language usage, framework popularity, and job market trends. JavaScript is extensively used for both frontend and backend development in web applications.",
+          "sources": [
+            "https://survey.stackoverflow.co/2023/#technology-programming-scripting-and-markup-languages",
+            "https://www.statista.com/statistics/471980/most-popular-programming-languages-worldwide/"
+          ]
+        },
+        {
+          "item": "MERN Stack (MongoDB, Express.js, React, Node.js)",
+          "is_accurate": true,
+          "explanation": "The description of the MERN stack components (MongoDB, Express.js, React, Node.js) is accurate. MongoDB is a NoSQL database, Express.js is a backend framework for Node.js, React is a JavaScript library for building user interfaces, and Node.js is a JavaScript runtime environment.",
+          "sources": [
+            "https://www.mongodb.com/mern-stack",
+            "https://expressjs.com/",
+            "https://react.dev/",
+            "https://nodejs.org/en"
+          ]
+        },
+        {
+          "item": "MEAN Stack (MongoDB, Express.js, Angular, Node.js)",
+          "is_accurate": true,
+          "explanation": "The description of the MEAN stack components (MongoDB, Express.js, Angular, Node.js) is accurate. MongoDB is a NoSQL database, Express.js is a backend framework for Node.js, Angular is a framework for building SPA applications, and Node.js is a JavaScript runtime environment.",
+          "sources": [
+            "https://www.mongodb.com/mean-stack",
+            "https://expressjs.com/",
+            "https://angular.io/",
+            "https://nodejs.org/en"
+          ]
+        },
+        {
+          "item": "Next.js to framework oparty na React, który znacząco rozszerza jego możliwości o funkcje renderowania po stronie serwera (SSR) i generowania statycznych stron (SSG).",
+          "is_accurate": true,
+          "explanation": "Next.js is indeed a React framework that extends its capabilities with Server-Side Rendering (SSR) and Static Site Generation (SSG). This improves application speed, performance, and SEO optimization.",
+          "sources": [
+            "https://nextjs.org/docs"
+          ]
+        },
+        {
+          "item": "NestJS - Framework backendowy oparty na TypeScript.",
+          "is_accurate": true,
+          "explanation": "NestJS is a backend framework built with TypeScript. It is often used with React for building scalable and maintainable applications.",
+          "sources": [
+            "https://nestjs.com/"
+          ]
+        },
+        {
+          "item": "Laravel to obecnie najpopularniejszy framework PHP, znany ze swojej eleganckiej składni i bogatego zestawu funkcji.",
+          "is_accurate": true,
+          "explanation": "Laravel is a popular PHP framework known for its elegant syntax and extensive features, making it suitable for rapid development and easy maintenance.",
+          "sources": [
+            "https://laravel.com/"
+          ]
+        },
+        {
+          "item": "Symfony to drugi najpopularniejszy framework PHP, szczególnie ceniony w rozbudowanych aplikacjach korporacyjnych.",
+          "is_accurate": true,
+          "explanation": "Symfony is a PHP framework, and while popularity can fluctuate, it is generally considered one of the most popular, especially for complex enterprise applications. It emphasizes modularity and a robust architecture.",
+          "sources": [
+            "https://symfony.com/"
+          ]
+        },
+        {
+          "item": "LAMP Stack (Linux, Apache, MySQL, PHP)",
+          "is_accurate": true,
+          "explanation": "LAMP stack consists of Linux, Apache, MySQL, and PHP. It is a classic and still popular stack for web development, especially for projects with budget constraints.",
+          "sources": []
+        },
+        {
+          "item": "Rok 2025 przynosi dalszy rozwój architektury serverless, która zmienia sposób myślenia o infrastrukturze i skalowalności aplikacji.",
+          "is_accurate": true,
+          "explanation": "The statement refers to the growth of serverless architecture. Serverless architecture allows developers to focus on functionality without managing servers.",
+          "sources": []
+        },
+        {
+          "item": "Architektura serverless eliminuje potrzebę zarządzania serwerami, pozwalając skupić się na rozwoju funkcjonalności. Jamstack to podejście do tworzenia aplikacji webowych, które łączy w sobie statyczne strony z dynamicznymi funkcjami, realizowanymi za pomocą API i funkcji serverless.",
+          "is_accurate": true,
+          "explanation": "Serverless architecture does eliminate the need for server management, and Jamstack combines static sites with dynamic functionality via APIs and serverless functions.",
+          "sources": []
+        },
+        {
+          "item": "Cloudflare Stack dla SaaS",
+          "is_accurate": true,
+          "explanation": "Cloudflare Workers is a serverless backend, Cloudflare D1/Neon are database options, and Cloudflare R2 is for file storage. These are components of the Cloudflare stack.",
+          "sources": [
+            "https://www.cloudflare.com/"
+          ]
+        },
+        {
+          "item": "Bardzo często narzędzia AI podpowiadają wykorzystanie Pythona.",
+          "is_accurate": true,
+          "explanation": "AI tools often suggest using Python due to its extensive libraries and frameworks for machine learning and data science. LLMs are also trained extensively on Python code.",
+          "sources": []
+        },
+        {
+          "item": "Rok 2025 przynosi dalszy rozwój architektury serverless",
+          "is_accurate": false,
+          "explanation": "The statement that the year is 2025 is inaccurate. The current year is 2024.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

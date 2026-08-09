@@ -1,0 +1,210 @@
+@page :right {
+    @bottom-right-corner {
+        color: gray;
+        font-size: 12px;
+        content: counter(page);
+        margin-bottom: 8mm;
+    }
+}
+
+@page :left {
+    @bottom-left-corner {
+        color: gray;
+        font-size: 12px;
+        content: counter(page);
+        margin-bottom: 8mm;
+    }
+}
+
+@page :blank {
+    @bottom-left-corner {
+        content: none;
+    }
+    @bottom-right-corner {
+        content: none;
+    }
+}
+
+@page :first {
+    @bottom-left-corner {
+        content: none;
+    }
+    @bottom-right-corner {
+        content: none;
+    }
+}
+
+.section-title {
+    width: auto;
+    padding: 4mm 5mm;
+    /*padding-top: 10mm;*/
+    position: running(chapTitle);
+}
+
+@page :left {
+    @left-top {
+        content: element(chapTitle);
+        font-family: "Montserrat", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-size: 12px;
+        font-style: normal;
+        height: 8mm;
+        width: 50mm;
+        top: 56mm;
+        transform: rotate(-90deg);
+        transform-origin: top left;
+        position: relative;
+    }
+}
+
+.full-background {
+    position: running(fullbg);
+}
+
+.full-background.full-abs {
+    page-break-before: always;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+}
+
+.medium-print-chapter {
+    page-break-before: right;
+}
+
+@media screen {
+    .full-background.full-abs {
+        position: relative;
+        height: 100vh;
+    }
+}
+
+.full-background-padding {
+    padding: var(--pagedjs-margin-top) var(--pagedjs-margin-right) var(--pagedjs-margin-bottom) var(--pagedjs-margin-left);
+}
+
+@page {
+    @top-left {
+        content: element(fullbg);
+    }
+}
+
+.top-minus-margin {
+    top: calc(var(--pagedjs-margin-top) * -1);
+}
+
+.bottom-minus-margin {
+    bottom: calc(var(--pagedjs-margin-bottom) * -1);
+}
+
+.left-minus-margin {
+    left: calc(var(--pagedjs-margin-left) * -1);
+}
+
+.right-minus-margin {
+    right: calc(var(--pagedjs-margin-right) * -1);
+}
+
+.full-bg-element-container {
+    margin-bottom: calc(var(--pagedjs-margin-top) + 30px);
+}
+
+.full-bg-element {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: calc(var(--pagedjs-margin-top) * -1);
+    z-index: -1;
+
+    margin-top: calc(var(--pagedjs-margin-top) * -1);
+    margin-left: calc(var(--pagedjs-margin-left) * -1);
+    margin-right: calc(var(--pagedjs-margin-right) * -1);
+
+    padding-top: var(--pagedjs-margin-top);
+    padding-left: var(--pagedjs-margin-left);
+    padding-right: var(--pagedjs-margin-right);
+    padding-bottom: var(--pagedjs-margin-top);
+}
+
+body.medium-print .full-bg-element {
+    top: -5.5mm;
+    transform: scale(1.05263);
+}
+
+.black-contour {
+    text-shadow: 1px 0 black,
+    -1px 0 black,
+    0 1px black,
+    0 -1px black,
+    1px 1px black,
+    -1px 1px black,
+    1px -1px black,
+    -1px -1px black;
+}
+
+@page {
+    size: 206.4mm 260.4mm; /* Rozmiar strony 8x10 cali + spad */
+    margin: 15mm 17mm; /* Twoje marginesy */
+    /* Brak definicji spadu */
+}
+
+@media print {
+    body {
+        width: 206.4mm; /* Szerokość body = szerokość strony */
+        height: 260.4mm; /* Wysokość body = wysokość strony */
+        margin: 0; /* Margines body na zero */
+    }
+}
+
+.bleed-mark {
+    position: absolute;
+    top: 0;
+    width: calc(100% - 3.2mm);
+    height: calc(100% - 6.4mm);
+    box-sizing: border-box;
+    pointer-events: none;
+    border: 1px dashed rgba(255, 0, 0, 0.3); /* Wizualny znacznik spadu */
+    margin-top: 3.2mm;
+    margin-bottom: 6.4mm;
+}
+
+.bleed-mark--left {
+    left: 3.2mm; /* Przesunięcie w lewo dla stron lewych */
+    border-right: none;
+}
+
+.bleed-mark--right {
+    right: 3.2mm; /* Przesunięcie w prawo dla stron prawych */
+    border-left: none;
+}
+
+.pagedjs_pagebox:hover .bleed-mark, .pagedjs_pagebox:hover .margin-mark {
+    display: none;
+}
+
+.margin-mark {
+    position: absolute;
+    top: 0;
+    width: calc(100% - 6.4mm - 12.4mm);
+    height: calc(100% - 6.4mm * 2);
+    box-sizing: border-box;
+    pointer-events: none;
+    border: 1px dashed rgba(0, 13, 255, 0.3); /* Wizualny znacznik marginesu */
+    margin-top: 6.4mm;
+    margin-bottom: calc(6.4mm * 2);
+}
+
+.margin-mark--left {
+    left: 6.4mm; /* Przesunięcie w lewo dla stron lewych */
+    /*border-right: none;*/
+}
+
+.margin-mark--right {
+    right: 6.4mm; /* Przesunięcie w prawo dla stron prawych */
+    /*border-left: none;*/
+}

@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:12:12.681Z",
+  "hash": "f5a9afd4",
+  "data": {
+    "overallTopic": "Rozdział poświęcony jest omówieniu najczęstszych zagrożeń cyberbezpieczeństwa w aplikacjach i sposobom ich unikania.",
+    "valueProposition": "Dowiesz się, jak zabezpieczyć swoją aplikację przed popularnymi atakami, takimi jak XSS i SQL Injection, oraz jak prawidłowo przechowywać hasła użytkowników. Zdobędziesz wiedzę na temat bezpiecznego uwierzytelniania i autoryzacji, co pomoże Ci chronić dane użytkowników i uniknąć potencjalnych problemów z bezpieczeństwem.",
+    "contentOverview": "Rozdział omawia najczęstsze zagrożenia związane z cyberbezpieczeństwem aplikacji i przedstawia sposoby radzenia sobie z nimi. Podkreśla znaczenie sprawdzania i czyszczenia danych od użytkowników, ochrony przed atakami XSS i SQL Injection, stosowania silnych algorytmów hashowania oraz odpowiedniego uwierzytelniania. Ponadto, zwraca uwagę na ostrożność w prezentowaniu komunikatów o błędach, aby nie ujawniać wrażliwych informacji.",
+    "keyPoints": [
+      "Zawsze sprawdzaj i oczyszczaj dane wprowadzane przez użytkowników, aby chronić się przed atakami XSS i SQL Injection.",
+      "Używaj bezpiecznych metod dostępu do bazy danych i nigdy nie ufaj danym od użytkownika.",
+      "Stosuj odpowiednie hashe (np. SHA512, Bcrypt) oraz sól do przechowywania haseł.",
+      "Rozważ uproszczenie logowania za pomocą SSO (Single Sign-On) lub wykorzystaj OAuth do bezpiecznej autoryzacji.",
+      "Ogranicz informacje zawarte w komunikatach o błędach, aby nie ujawniać szczegółów działania aplikacji potencjalnym atakującym."
+    ]
+  }
+}

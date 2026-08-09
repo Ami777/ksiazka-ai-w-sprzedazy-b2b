@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2025-03-31T21:12:28.845Z",
+  "hash": "5b645fc",
+  "data": {
+    "overallTopic": "Rozdział omawia potencjalne błędy bezpieczeństwa i inne problemy w kodzie generowanym przez AI.",
+    "valueProposition": "Dowiesz się o potencjalnych zagrożeniach związanych z bezpieczeństwem w kodzie generowanym przez AI oraz o innych problemach, które mogą się pojawić, co pozwoli Ci lepiej kontrolować i weryfikować kod generowany przez AI.",
+    "contentOverview": "Rozdział omawia potencjalne błędy bezpieczeństwa w kodzie generowanym przez AI, podkreślając, że AI może popełniać błędy, zwłaszcza gdy nie zadaje się jej pytań o bezpieczeństwo. Zwraca uwagę na to, że nawet narzędzia takie jak GitHub Copilot, mimo skanowania kodu pod kątem bezpieczeństwa, mogą nie być wystarczające. Dodatkowo, rozdział wymienia inne potencjalne problemy w kodzie generowanym przez AI, takie jak błędy logiczne, nieoptymalne rozwiązania, niska jakość kodu i powtórzenia.",
+    "keyPoints": [
+      "AI może popełniać błędy związane z bezpieczeństwem, szczególnie gdy nie jest o to pytana.",
+      "Nawet narzędzia skanujące kod mogą nie wychwycić wszystkich problemów z bezpieczeństwem.",
+      "Kod generowany przez AI może zawierać błędy logiczne, nieoptymalne rozwiązania, być niskiej jakości i zawierać powtórzenia.",
+      "Powtórzenia w kodzie mogą prowadzić do większej ilości pracy i dodatkowych błędów przy aktualizacjach."
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2025-04-10T20:34:49.164Z",
+  "hash": "2845f48",
+  "data": {
+    "overallTopic": "This chapter introduces the book's title, subtitle, and author.",
+    "valueProposition": "This chapter serves as the title page, introducing the book and its author. Readers will get a first impression of the book's topic and style.",
+    "contentOverview": "This chapter presents the title and subtitle of the book, along with the author's name. The title is \"AI CODE TO LAUNCH\" and the subtitle is \"Jak nie spie...ć startu Vibe Kodowanej aplikacji.\". The author is Jakub Król, AI reveo.",
+    "keyPoints": [
+      "The book title is AI CODE TO LAUNCH.",
+      "The subtitle is about avoiding messing up the launch of a Vibe Coded application.",
+      "The author is Jakub Król from AI reveo."
+    ]
+  }
+}

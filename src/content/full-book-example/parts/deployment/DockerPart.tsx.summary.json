@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:11:54.181Z",
+  "hash": "86767b40",
+  "data": {
+    "overallTopic": "Rozdział omawia narzędzie Docker i jego zastosowanie w upraszczaniu uruchamiania aplikacji, a także wykorzystanie AI do konfiguracji Dockera.",
+    "valueProposition": "Dowiesz się, jak Docker ułatwia uruchamianie aplikacji w różnych środowiskach i dlaczego warto go używać. Zrozumiesz, jak AI może pomóc w konfiguracji Dockera, oszczędzając czas i unikając potencjalnych problemów.",
+    "contentOverview": "Rozdział wprowadza do Dockera, narzędzia upraszczającego uruchamianie aplikacji poprzez pakowanie jej wraz z zależnościami do kontenera. Wyjaśnia, jak Docker rozwiązuje problemy związane z różnicami w środowiskach uruchomieniowych i dlaczego warto go używać, szczególnie w kontekście nowoczesnych platform deploymentu. Opisuje również, jak AI może pomóc w konfiguracji Dockera, prezentując gotową komendę do wygenerowania plików konfiguracyjnych.",
+    "keyPoints": [
+      "Docker upraszcza uruchamianie aplikacji, pakując ją wraz z zależnościami do kontenera.",
+      "Docker rozwiązuje problemy związane z różnicami w środowiskach uruchomieniowych.",
+      "Konfiguracja Dockera może być trudna, ale AI może w tym pomóc.",
+      "Większość nowoczesnych platform deploymentu wspiera Dockera.",
+      "Docker zapewnia, że aplikacja zawsze będzie działać tak samo, niezależnie od środowiska."
+    ]
+  }
+}

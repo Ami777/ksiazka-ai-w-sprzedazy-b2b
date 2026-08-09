@@ -1,0 +1,65 @@
+{
+  "updatedAt": "2025-03-31T20:15:18.350Z",
+  "hash": "abba49bc",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "kod wygenerowany wyłącznie przez AI nie podlega ochronie praw autorskich, ponieważ wymaga się udziału człowieka w procesie twórczym",
+          "is_accurate": true,
+          "explanation": "The statement accurately reflects the current understanding of copyright law regarding AI-generated code. While the legal landscape is still evolving, the prevailing view is that code generated solely by AI, without significant human input, is not subject to copyright protection in most jurisdictions. This is because copyright law typically requires human authorship.",
+          "sources": [
+            "https://www.copyright.gov/ai/",
+            "https://www.wipo.int/wipo_magazine/en/2020/01/article_0003.html"
+          ]
+        },
+        {
+          "item": "Prawo autorskie chroni konkretne wyrażenie idei, a nie same idee.",
+          "is_accurate": true,
+          "explanation": "This statement is accurate. Copyright law protects the expression of an idea, not the idea itself. In the context of AI-generated code, the user provides a prompt (an idea), and the AI generates the code (the expression). The user's lack of direct control over the generated code weakens the claim of authorship.",
+          "sources": [
+            "https://www.law.cornell.edu/wex/copyright",
+            "https://www.govinfo.gov/content/pkg/COMPS-1278/pdf/COMPS-1278.pdf"
+          ]
+        },
+        {
+          "item": "Jeśli człowiek dokona znaczących modyfikacji w kodzie wygenerowanym przez AI, to te zmiany mogą podlegać ochronie praw autorskich.",
+          "is_accurate": true,
+          "explanation": "This statement is accurate. If a human significantly modifies AI-generated code, the modifications themselves can be protected by copyright. However, the copyright protection extends only to the modifications, not the underlying AI-generated code.",
+          "sources": [
+            "https://www.copyright.gov/ai/",
+            "https://www.eff.org/deeplinks/2023/03/copyright-law-does-not-protect-ai-generated-works"
+          ]
+        },
+        {
+          "item": "W Chinach istnieje orzecznictwo, które dopuszcza możliwość ochrony praw autorskich dla dzieł generowanych przez AI, jeśli można wykazać, że w procesie tworzenia istniał \"wkład intelektualny\" człowieka, np. w postaci doboru danych wejściowych i konfiguracji algorytmu.",
+          "is_accurate": true,
+          "explanation": "This statement is accurate. China has shown a willingness to grant copyright protection to AI-generated works if there is sufficient human \"intellectual input,\" such as in the selection of input data and algorithm configuration. However, this is assessed on a case-by-case basis and is not a general rule.",
+          "sources": [
+            "https://www.lexology.com/library/detail.aspx?g=ca45e131-9991-4199-9394-495899c75490",
+            "https://news.bloomberglaw.com/ip-law/china-court-affirms-copyright-for-ai-generated-image"
+          ]
+        },
+        {
+          "item": "U.S. Copyright Office podkreśla, że AI-assisted prace mogą być chronione prawami autorskimi, jeśli wykażą znaczną ludzką kreatywność.",
+          "is_accurate": true,
+          "explanation": "This statement accurately reflects the U.S. Copyright Office's stance. AI-assisted works can be copyrighted if they demonstrate significant human creativity. Simply prompting an AI to generate content is not enough; there must be substantial human modification or arrangement of the AI-generated elements.",
+          "sources": [
+            "https://www.copyright.gov/ai/",
+            "https://www.federalregister.gov/documents/2023/03/16/2023-05304/copyright-registration-for-works-containing-material-generated-by-artificial-intelligence"
+          ]
+        },
+        {
+          "item": "Istotnym problemem jest wykorzystywanie materiałów chronionych prawem autorskim do trenowania modeli AI.",
+          "is_accurate": true,
+          "explanation": "This statement is accurate. The use of copyrighted materials to train AI models is a contentious issue. Many AI models are trained on vast datasets scraped from the internet, which often include copyrighted content. Whether this use constitutes fair use is currently being debated in courts.",
+          "sources": [
+            "https://www.reuters.com/legal/legalindustry/artists-sue-ai-image-generators-copyright-infringement-2023-01-17/",
+            "https://www.theverge.com/2023/9/1/23855326/ai-copyright-lawsuit-sarah-andersen-comics-deviantart-stability-ai-midjourney-novelai"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "updatedAt": "2025-03-31T20:16:12.760Z",
+  "hash": "a5080a77",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "code review is a process of checking code by another person to catch errors",
+          "is_accurate": true,
+          "explanation": "The sidenote mentions \"code review\" as a process of checking code by another person to catch errors. This aligns with the standard definition of code review in software development.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Code_review"
+          ]
+        },
+        {
+          "item": "AI is even better at catching errors than making them.",
+          "is_accurate": false,
+          "explanation": "The text claims that AI can make mistakes but is even better at catching them. While AI's ability to catch errors is improving, the claim that it's 'even better' is subjective and depends on the specific AI models and the types of errors. It's difficult to definitively prove or disprove this claim without specific context.",
+          "sources": []
+        },
+        {
+          "item": "Source of the image is https://www.qodo.ai/products/qodo-merge/",
+          "is_accurate": true,
+          "explanation": "The figure's source is listed as https://www.qodo.ai/products/qodo-merge/. The website exists and offers AI-powered code review tools, which aligns with the context of the chapter.",
+          "sources": [
+            "https://www.qodo.ai/products/qodo-merge/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

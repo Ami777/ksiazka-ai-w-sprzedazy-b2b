@@ -1,0 +1,24 @@
+{
+  "updatedAt": "2025-03-31T21:12:24.143Z",
+  "hash": "7f22f837",
+  "data": {
+    "overallTopic": "Rozdział zawiera checklistę bezpieczeństwa, którą należy sprawdzić przed uruchomieniem aplikacji.",
+    "valueProposition": "Dzięki tej checkliste unikniesz problemów związanych z bezpieczeństwem aplikacji jeszcze przed jej uruchomieniem. Możesz śledzić postępy w książce lub w interaktywnej wersji online.",
+    "contentOverview": "Rozdział zawiera checklistę bezpieczeństwa, która pomoże uniknąć problemów przed uruchomieniem aplikacji. Można zaznaczać elementy w książce lub skorzystać z interaktywnej wersji online. Lista obejmuje politykę komunikacji, sprawdzanie i czyszczenie danych od użytkowników, stosowanie odpowiednich hashów, monitorowanie błędów, ograniczanie wycieków danych, logowanie i monitoring, ukrywanie poufnych danych, nagłówki bezpieczeństwa, limity, bezpieczeństwo paczek, bezpieczeństwo aplikacji AI oraz symulacje ataków.",
+    "keyPoints": [
+      "Stwórz politykę komunikacji dotyczącą phishingu.",
+      "Zawsze sprawdzaj i czyść dane od użytkowników.",
+      "Stosuj odpowiednie hashe i silne uwierzytelnienie.",
+      "Uważaj na informacje ujawniane przez błędy.",
+      "Ogranicz wycieki danych nadmiarowych.",
+      "Włącz profesjonalne logowanie i monitoring.",
+      "Ukrywaj dane poufne, takie jak klucze.",
+      "Zadbaj o nagłówki bezpieczeństwa.",
+      "Ustawiaj limity, aby zapobiec atakom.",
+      "Regularnie sprawdzaj podatności paczek.",
+      "Zabezpiecz aplikację AI przed atakami typu prompt injection.",
+      "Przeprowadź symulacje ataków za pomocą narzędzi takich jak ZAP.",
+      "Wykonaj symulacje brute force/DoS/DDoS."
+    ]
+  }
+}

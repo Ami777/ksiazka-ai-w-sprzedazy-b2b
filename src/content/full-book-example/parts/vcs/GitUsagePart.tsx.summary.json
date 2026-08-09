@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2025-03-31T21:12:42.272Z",
+  "hash": "959a5fd4",
+  "data": {
+    "overallTopic": "Rozdział dotyczy narzędzi AI wspierających Gita oraz wprowadza w podstawy korzystania z GitHuba i Gita.",
+    "valueProposition": "Dowiesz się, jakie narzędzia AI integrują się z Gitem i jak zacząć korzystać z Gita i GitHub w VSCode. Pozwoli Ci to efektywnie zarządzać kodem i uniknąć potencjalnych problemów w projektach.",
+    "contentOverview": "Rozdział omawia narzędzia AI wspierające Gita oraz przedstawia materiały edukacyjne dotyczące korzystania z GitHuba i Gita, szczególnie w kontekście VSCode. Zawiera listę narzędzi AI integrujących się z Gitem oraz linki do filmów instruktażowych i tutoriali, które pomogą w opanowaniu podstaw VCS.",
+    "keyPoints": [
+      "Istnieją narzędzia AI do generowania kodu, które integrują się z Gitem.",
+      "VSCode jest popularnym edytorem kodu wśród użytkowników narzędzi AI.",
+      "Dostępne są materiały wideo i tutoriale dotyczące korzystania z Gita i GitHub w VSCode.",
+      "Znajomość Gita i GitHub może być bardzo przydatna w zarządzaniu projektami i unikaniu błędów.",
+      "Dostępne są dodatkowe materiały edukacyjne dotyczące podstaw Gita i GitHub."
+    ]
+  }
+}

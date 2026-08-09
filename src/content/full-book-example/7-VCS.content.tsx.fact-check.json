@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2025-03-31T20:09:49.536Z",
+  "hash": "e31c02b0",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "System kontroli wersji (VCS) to narzędzie, które pomaga w zarządzaniu zmianami w plikach w czasie. Śledzi modyfikacje w kodzie, dokumentach i innych zasobach cyfrowych, umożliwiając powrót do poprzednich wersji, porównywanie zmian i efektywną współpracę. VCS rejestruje historię zmian, umożliwiając zrozumienie, kto wprowadził konkretne modyfikacje, kiedy zostały one wprowadzone i dlaczego. Działa jak wszechstronna maszyna czasu dla projektów, zachowując każdą wersję i ułatwiając zorganizowany rozwój.",
+          "is_accurate": true,
+          "explanation": "The statement accurately describes the core function of a Version Control System (VCS). VCS tracks changes to files over time, allowing users to revert to previous versions, compare changes, and collaborate effectively. This is a widely accepted definition of VCS.",
+          "sources": [
+            "https://www.atlassian.com/git/tutorials/what-is-version-control",
+            "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+          ]
+        },
+        {
+          "item": "Podstawowa funkcjonalność VCS polega na tworzeniu \"migawek\" plików i katalogów na różnych etapach rozwoju. Każda migawka reprezentuje konkretną wersję projektu, a VCS przechowuje metadane dotyczące tych wersji, takie jak autor, znacznik czasu i wiadomość. Ta historyczna ewidencja jest kluczowa dla debugowania, audytu i zrozumienia ewolucji projektu. Zapewniając scentralizowane repozytorium dla wszystkich zmian, VCS umożliwia wielu programistom jednoczesną pracę nad tym samym kodem źródłowym, bez wzajemnego nadpisywania swojej pracy.",
+          "is_accurate": true,
+          "explanation": "The description of how VCS works, by creating snapshots of files and directories, storing metadata like author, timestamp, and message, is accurate. This is a standard feature of VCS.",
+          "sources": [
+            "https://www.perforce.com/blog/vcs/how-version-control-works",
+            "https://www.ibm.com/docs/en/ELM/6.0.6?topic=concepts-version-control"
+          ]
+        },
+        {
+          "item": "Korzystanie z VCS oferuje kilka korzyści. Po pierwsze, zapewnia zabezpieczenie, umożliwiając użytkownikom powrót do poprzednich wersji, jeśli coś pójdzie nie tak. Po drugie, ułatwia eksperymentowanie, pozwalając na tworzenie tzw. gałęzi w celu eksploracji nowych funkcji lub poprawek błędów, bez wpływu na główną bazę kodu. Wreszcie poprawia przejrzystość i odpowiedzialność, śledząc każdą zmianę wprowadzoną w projekcie, wraz z autorem i powodem zmiany. To przydaje się, gdy Twój startup rośnie, a nad kodem zaczyna pracować więcej osób. Na kolejnych stronach znajdziesz listę najważniejszych zalet.",
+          "is_accurate": true,
+          "explanation": "The listed benefits of using VCS are accurate. It allows reverting to previous versions, facilitates experimentation through branching, and improves transparency and accountability by tracking changes.",
+          "sources": [
+            "https://www.visualstudio.com/en-us/docs/tfvc/what-is-tfvc",
+            "https://www.atlassian.com/git/tutorials/why-git"
+          ]
+        },
+        {
+          "item": "18 Mar 2025",
+          "is_accurate": false,
+          "explanation": "The tweet's date is in the future. Today is November 23, 2023, and the tweet is dated March 18, 2025. Therefore, the date is inaccurate.",
+          "sources": []
+        },
+        {
+          "item": "Aktualnym standardem branży jest technologia o nazwie Git. Zdecydowana większość firm, które przechowuje swój kod, korzysta właśnie z niego. Dlatego, chociaż warto wiedzieć, że Git to VCS, to coraz częściej spotkasz się po prostu z nazwą \"Git\" jako synonimem przechowywania kodu.",
+          "is_accurate": true,
+          "explanation": "The statement accurately reflects the current industry standard. Git is the most widely used VCS.",
+          "sources": [
+            "https://insights.stackoverflow.com/survey/2018/#version-control",
+            "https://www.git-tower.com/learn/git/ebook/en/command-line/appendix/version-control-systems"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

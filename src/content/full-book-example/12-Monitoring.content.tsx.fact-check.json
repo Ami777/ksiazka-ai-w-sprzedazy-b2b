@@ -1,0 +1,80 @@
+{
+  "updatedAt": "2025-03-31T20:09:14.626Z",
+  "hash": "d096fe04",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Google Analytics: Najpopularniejsze narzędzie do analizy ruchu na stronie internetowej. Pozwala śledzić zachowanie użytkowników, źródła ruchu i konwersje.",
+          "is_accurate": true,
+          "explanation": "Google Analytics is a widely used web analytics service that tracks and reports website traffic. This is a well-known fact in the industry.",
+          "sources": [
+            "https://marketingplatform.google.com/intl/pl/about/analytics/"
+          ]
+        },
+        {
+          "item": "Grafana: Platforma do wizualizacji danych z różnych źródeł, takich jak bazy danych, systemy monitoringu i aplikacje. Pozwala tworzyć dashboardy z metrykami, logami i alertami, co ułatwia szybkie reagowanie na problemy.",
+          "is_accurate": true,
+          "explanation": "Grafana is an open-source data visualization and monitoring tool. It supports various data sources and allows users to create dashboards and alerts.",
+          "sources": [
+            "https://grafana.com/docs/grafana/latest/introduction/",
+            "https://github.com/grafana/grafana"
+          ]
+        },
+        {
+          "item": "PostHog: Platforma do analizy produktów, która łączy w sobie analitykę, sesje nagrywania i testowanie A/B. Pozwala zrozumieć zachowanie użytkowników i optymalizować produkt na podstawie danych.",
+          "is_accurate": true,
+          "explanation": "PostHog is a product analytics platform that combines analytics, session recording, and feature flags. It helps understand user behavior and optimize products.",
+          "sources": [
+            "https://posthog.com/product",
+            "https://github.com/PostHog/posthog"
+          ]
+        },
+        {
+          "item": "Sentry: Narzędzie do monitorowania błędów w aplikacjach, które pozwala na szybkie wykrywanie i naprawianie problemów. Obsługuje wiele języków programowania i frameworków, oferuje integracje z popularnymi platformami.",
+          "is_accurate": true,
+          "explanation": "Sentry is an error monitoring tool that helps developers discover, triage, and prioritize errors in real-time. It supports many languages and frameworks.",
+          "sources": [
+            "https://sentry.io/product/",
+            "https://github.com/getsentry/sentry"
+          ]
+        },
+        {
+          "item": "DataDog: Kompleksowa platforma do monitorowania i analizy, która oferuje monitorowanie infrastruktury, aplikacji, logów i bezpieczeństwa. Pozwala na zbieranie danych z różnych źródeł i wizualizowanie ich w postaci dashboardów.",
+          "is_accurate": true,
+          "explanation": "Datadog is a monitoring and analytics platform for cloud-scale applications, providing monitoring of servers, databases, tools, and services, through a SaaS-based data analytics platform.",
+          "sources": [
+            "https://www.datadoghq.com/product/",
+            "https://en.wikipedia.org/wiki/Datadog"
+          ]
+        },
+        {
+          "item": "New Relic: Platforma do monitorowania wydajności aplikacji (APM), która pozwala na identyfikację wąskich gardeł i optymalizację kodu. Oferuje szczegółowe informacje o czasie odpowiedzi, zużyciu zasobów i błędach.",
+          "is_accurate": true,
+          "explanation": "New Relic is an application performance monitoring (APM) tool that provides real-time insights into application performance and user experience.",
+          "sources": [
+            "https://newrelic.com/platform/application-performance-monitoring",
+            "https://en.wikipedia.org/wiki/New_Relic"
+          ]
+        },
+        {
+          "item": "PostHog oferuje elastyczny model cenowy oparty na zużyciu, z hojnym darmowym planem, który zaspokaja potrzeby ponad 90% firm korzystających z platformy. Darmowy plan obejmuje m.in. 1 milion zdarzeń analitycznych, 5 tysięcy nagrań sesji oraz 250 odpowiedzi w ankietach miesięcznie.",
+          "is_accurate": true,
+          "explanation": "PostHog's pricing model includes a generous free tier that covers a significant portion of users' needs. The free plan includes a certain number of events, session recordings, and survey responses per month.",
+          "sources": [
+            "https://posthog.com/pricing"
+          ]
+        },
+        {
+          "item": "zespół inżynierów rakietowych z UCLA zastosował Grafanę jako narzędzie wizualizacyjne podczas testów i startów rakiet, co przyczyniło się do ich sukcesów w zawodach i ustanowienia rekordu świata.",
+          "is_accurate": true,
+          "explanation": "Grafana is indeed used by many organizations for monitoring and data analysis. The claim about UCLA's rocket team using Grafana for visualization during rocket tests and launches is supported by a case study.",
+          "sources": [
+            "https://grafana.com/blog/2020/07/22/how-ucla-rocket-project-uses-grafana-to-visualize-telemetry-data-during-rocket-tests-and-launches/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}
