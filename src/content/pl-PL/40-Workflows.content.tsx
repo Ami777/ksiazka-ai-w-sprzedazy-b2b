@@ -66,6 +66,7 @@ const Content = () => (
             {title: 'Zatwierdź i ucz się', description: <>Zapisz wybrany kąt, poprawki i typ odpowiedzi. To buduje bibliotekę przypadków.</>},
         ]}/>
         <AiPrompt
+            qr={{id: 'workflow-signal-message'}}
             title="Generator wiadomości opartej na sygnale"
             prompt={`Na podstawie zatwierdzonej karty konta przygotuj 3 wersje pierwszej wiadomości.
 
@@ -89,32 +90,52 @@ Nie używaj komplementów, danych prywatnych, presji, udawanej znajomości ani t
             redakcyjna wygenerowana na potrzeby tej publikacji.
         </Fig>
         <Sidenote>
-            <strong>MATERIAŁ DO UZUPEŁNIENIA.</strong> Mateusz Wyciślik ma dostarczyć pełne, rzeczywiste flow używane
-            do szybszego rozpoznania potrzeb podczas discovery, stworzenia raportu i przygotowania demo. Poniżej
-            znajduje się bezpieczny szkielet redakcyjny, a nie opis jego wdrożenia. Przed publikacją należy zastąpić
-            go materiałem Mateusza, wynikami, ekranami i granicami procesu.
+            Poniższy proces pochodzi z praktyki opisanej przez Mateusza Wyciślika. W jego zespole łączy Google Meet,
+            Fireflies, wewnętrzny system raportowy i formularz klienta. Nazwy aplikacji są wymienne; istotna jest
+            kolejność walidacji i to, że demo nie powstaje przed potwierdzeniem dopasowania.
         </Sidenote>
         <WorkflowCard
             goal="Zamienić rozmowę discovery w sprawdzony obraz potrzeb, raport dla klienta i demo odpowiadające priorytetom."
             owner="Account Executive wspólnie z konsultantem rozwiązania."
             input="Nagranie lub notatki za zgodą, kryteria discovery, informacje klienta, katalog możliwości produktu."
             gate="Handlowiec zatwierdza fakty i cytaty; klient potwierdza kluczowe potrzeby przed budową demo."
-            kpi="Czas od rozmowy do zatwierdzonego raportu oraz odsetek potrzeb potwierdzonych przez klienta."
+            kpi="Czas od rozmowy do raportu, udział poprawionych pól i odsetek zakwalifikowanych tematów przechodzących do demo."
             stop="Brak zgody na przetwarzanie, sprzeczne informacje, niepotwierdzona potrzeba albo demo wymagające fikcyjnych danych klienta."
         />
         <NumberedList items={[
-            {title: 'Transkrypcja i segmentacja', description: <>Podziel wypowiedzi na sytuację, problemy, wpływ, proces decyzji, ograniczenia i następne kroki.</>},
-            {title: 'Mapa dowodów', description: <>Każdy wniosek połącz z cytatem lub notatką. Luki zamień w pytania, nie założenia.</>},
-            {title: 'Walidacja handlowca', description: <>Usuń konfabulacje, sprawdź nazwy, liczby, role i zobowiązania.</>},
-            {title: 'Raport dla klienta', description: <>Pokaż „usłyszeliśmy”, „interpretujemy”, „proponujemy sprawdzić” oraz otwarte pytania.</>},
-            {title: 'Potwierdzenie', description: <>Poproś klienta o korektę priorytetów przed budową demo.</>},
-            {title: 'Scenariusz demo', description: <>Każdy ekran lub krok ma odpowiadać jednej potwierdzonej potrzebie i mierzalnemu rezultatowi.</>},
+            {title: 'Rozmowa discovery', description: <>Handlowiec bada potrzeby, obecny proces, ICP, propozycję wartości, ograniczenia i oczekiwany rezultat. Nie prowadzi rozmowy „pod formularz” — zachowuje naturalną diagnozę.</>},
+            {title: 'Nagranie i transkrypcja', description: <>Po poinformowaniu uczestników Fireflies przygotowuje transkrypt i podsumowanie. Jakość nagrania oraz zgoda są bramką; przy braku zgody działa notatka ręczna.</>},
+            {title: 'Ekstrakcja do schematu', description: <>Wewnętrzny system dzieli treść na fakty, cytaty, hipotezy, luki i ryzyka. W praktyce Mateusza materiał jest przetwarzany automatycznie po spotkaniu.</>},
+            {title: 'Ocena dopasowania', description: <>Zespół sprawdza, czy problem, skala, grupa docelowa i sposób zakupu pasują do rozwiązania. Jeżeli nie — proces kończy się uczciwą informacją, bez kosztownego demo.</>},
+            {title: 'Raport persony i próbka', description: <>Dla dopasowanego klienta powstaje raport opisujący personę oraz przykładowe leady. W doświadczeniu Mateusza klient otrzymuje materiał zwykle po 20–30 minutach od rozmowy.</>},
+            {title: 'Wstępnie uzupełniony kwestionariusz', description: <>AI wpisuje odpowiedzi, które padły podczas rozmowy. Klient nie zaczyna od pustej strony: poprawia, dopowiada i zatwierdza dane.</>},
+            {title: 'Demo na potwierdzonym kontekście', description: <>Dopiero po akceptacji informacji zespół przygotowuje demonstrację na przykładowych odbiorcach, wiadomościach i scenariuszu klienta. Na etapie demo nic nie jest wysyłane do rynku.</>},
+            {title: 'Ślad decyzji', description: <>W CRM pozostają źródła pól, poprawki klienta, decyzja fit/no-fit i następny krok. Ułatwia to analizę jakości discovery, a nie tylko produkcję ładnego raportu.</>},
         ]}/>
-        <CheckList items={[
-            {title: 'Do uzupełnienia przez Mateusza', description: 'Narzędzia, integracje, prompt, format raportu, przykładowe wejście i wynik.'},
-            {title: 'Do uzupełnienia wynikami', description: 'Baseline, czas, acceptance rate, wpływ na kolejne spotkanie i win rate.'},
-            {title: 'Do uzupełnienia ograniczeniami', description: 'Kiedy flow nie działa, jakie dane są wykluczone i kto odpowiada za akceptację.'},
+        <CheckList qr={{id: 'discovery-demo'}} items={[
+            {title: 'Zgoda i alternatywa', description: 'Uczestnicy wiedzą o nagraniu; istnieje równoległa ścieżka oparta na notatkach.'},
+            {title: 'Schemat z wartością null', description: 'Brakująca informacja staje się pytaniem do klienta, nie uzupełnieniem modelu.'},
+            {title: 'Fit przed demo', description: 'Ktoś odpowiada za decyzję, czy rozwiązanie rzeczywiście pasuje.'},
+            {title: 'Dowód przy polu', description: 'Kluczowe dane mają cytat, znacznik czasu albo jawne oznaczenie jako hipoteza.'},
+            {title: 'Akceptacja klienta', description: 'Klient może poprawić i zatwierdzić dane, zanim zostaną użyte do prezentacji.'},
+            {title: 'Zakaz wysyłki z demo', description: 'Przykładowe leady i wiadomości służą demonstracji; nie uruchamiają kampanii.'},
         ]}/>
+        <AiPrompt
+            qr={{id: 'discovery-report'}}
+            title="Transkrypt w raport potrzeb i formularz do akceptacji"
+            prompt={`Przeanalizuj transkrypt rozmowy discovery i przygotuj materiał do weryfikacji przez handlowca oraz klienta.
+
+Zwróć:
+1. fakty o firmie, grupie docelowej, procesie, problemie, wpływie i kryteriach decyzji,
+2. przy każdym fakcie cytat i znacznik czasu,
+3. hipotezy w osobnej sekcji — nigdy jako fakty,
+4. brakujące informacje jako pytania,
+5. ocenę dopasowania: fit / warunkowy fit / no-fit wraz z jawnymi kryteriami,
+6. wstępnie uzupełniony kwestionariusz, w którym nieznane pola mają wartość null,
+7. szkic demo: każda scena powiązana z potwierdzoną potrzebą.
+
+Nie twórz budżetu, terminów, zgód ani danych klienta, których nie ma w rozmowie. Nie wysyłaj niczego i nie zapisuj automatycznie do CRM.`}
+        />
 
         <h2 className="toc">Workflow 3. Rozmowa → CRM → follow-up</h2>
         <WorkflowCard
@@ -134,6 +155,7 @@ Nie używaj komplementów, danych prywatnych, presji, udawanej znajomości ani t
             {title: 'Zapisz ślad', description: <>Wersja modelu, promptu, akceptujący i czas zatwierdzenia trafiają do logu.</>},
         ]}/>
         <AiPrompt
+            qr={{id: 'workflow-call-crm'}}
             title="Ekstrakcja rozmowy do CRM"
             prompt={`Przeanalizuj transkrypt według schematu pól poniżej.
 
@@ -222,6 +244,7 @@ Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie
             {title: 'Uruchom mały test', description: <>Jedna persona, jedna hipoteza wartości, jeden kanał i jawny budżet.</>},
         ]}/>
         <AiPrompt
+            qr={{id: 'workflow-market-research'}}
             title="Research ekspansji z metodą odwrócenia ról"
             prompt={`Rozważamy wejście na rynek [RYNEK] z ofertą [OFERTA]. Zanim wykonasz research, zadaj maksymalnie 12 pytań, które musisz znać, aby ocenić:
 - popyt i ICP,
@@ -239,7 +262,7 @@ Po odpowiedziach przygotuj trzy scenariusze: wejść, wykonać mały test, nie w
             potem generować tekst.
         </Txt>
 
-        <h2 className="toc">Workflow 7. Treść → system wizualny → szybki test lejka</h2>
+        <h2 className="toc break-before-page">Workflow 7. Treść → system wizualny → szybki test lejka</h2>
         <WorkflowCard
             goal="Szybko przygotować spójny materiał sprzedażowy lub landing page i sprawdzić hipotezę bez budowania finalnego systemu."
             owner="Marketing/sales enablement z właścicielem marki."
@@ -264,7 +287,7 @@ Po odpowiedziach przygotuj trzy scenariusze: wejść, wykonać mały test, nie w
         </Txt>
 
         <h2 className="toc">Lista uruchomieniowa każdego workflowu</h2>
-        <CheckList items={[
+        <CheckList qr={{id: 'workflow-launch'}} items={[
             {title: 'Cel i właściciel', description: 'Jedna decyzja biznesowa oraz osoba odpowiedzialna za wynik.'},
             {title: 'Dozwolone wejście', description: 'Źródła, podstawa przetwarzania, minimalizacja i aktualność danych.'},
             {title: 'Złoty zestaw', description: 'Przykłady poprawne, graniczne, błędne i wymagające odmowy.'},

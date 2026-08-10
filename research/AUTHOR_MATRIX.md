@@ -1,6 +1,6 @@
 # Mapa autorów i materiałów
 
-Stan na 9 sierpnia 2026 r.
+Stan na 10 sierpnia 2026 r.
 
 | Osoba | Artykuł / wkład | Metryczka | Decyzja redakcyjna |
 | --- | --- | --- | --- |
@@ -11,10 +11,10 @@ Stan na 9 sierpnia 2026 r.
 | Piotr Cieluchowski | Systematyzacja stylu i produkcji materiałów wizualnych | Brak | Uwzględnić w workflowie treści sprzedażowych i profil z adnotacją `metryczka do uzupełnienia`. |
 | Szymon Mierzwa | Automatyzacja seterów i audyt rozmów | Jest | Użyć jako opisane doświadczenie autora, nie dowód porównawczy; uwzględnić w autorach. |
 | Tomasz Guzik | Szybka walidacja lejków i automatyzacje marketingowo-sprzedażowe | Jest | Wyciąć prywatny telefon, webhooki i kod formularza; uwzględnić w autorach. |
-| Mateusz Wyciślik | Zapowiedziane flow discovery → raport → demo | Brak materiału | Utworzyć wyraźny placeholder w workflowie i sekcji autorów; nie dopowiadać brakującego case study. |
+| Mateusz Wyciślik | Transkrypcja: 12 zastosowań AI, flow discovery → raport → kwestionariusz → demo oraz GigaSell.AI | Profil z transkrypcji, brak zdjęcia | Zastąpić placeholder pełnym workflowem, rozdzielić narzędzia po książce i uwzględnić w autorach. |
 | Maciej Biegajewski | Brak | Jest | Pominąć zgodnie z instrukcją. |
-| Anna Prończuk-Omiotek | Brak | Jest | Pominąć zgodnie z instrukcją. |
-| Patryk Omiotek | Brak | Jest | Pominąć zgodnie z instrukcją. |
+| Anna Prończuk-Omiotek | Dwa artykuły: trzy case studies oraz adopcja AI | Jest, wraz ze zdjęciem | Rozdzielić między Strategie, Narzędzia, KPI, Workflowy, Case study i autorów. |
+| Patryk Omiotek | Współautor trzech case studies techniczno-sprzedażowych | Jest, wraz ze zdjęciem | Uwzględnić agentowy research, monitoring rynku, RAG i profil autora. |
 
 ## Zasada atrybucji
 

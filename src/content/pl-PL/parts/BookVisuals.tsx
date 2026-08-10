@@ -95,3 +95,31 @@ export const RiskMatrix = () => (
         <SourceCaption>Macierz autonomii: poziom automatyzacji zależy od wykrywalności i skutku błędu, nie od atrakcyjności demonstracji.</SourceCaption>
     </figure>
 )
+
+export const AutonomousAcquisitionFlow = () => {
+    const steps = [
+        ['1', 'Cel i ICP', 'Jawna konwersja, wykluczenia i priorytety'],
+        ['2', 'Odkrycie', 'Konta, sygnały i publiczne źródła'],
+        ['3', 'Wiedza', 'Oferta, dowody, reguły i ograniczenia'],
+        ['4', 'Kontakt', 'Dozwolony kanał, trafna hipoteza i timing'],
+        ['5', 'Dialog', 'Klasyfikacja intencji, odpowiedź i pytania'],
+        ['6', 'Pamięć', 'Stan relacji, kontekst i zaplanowany powrót'],
+        ['7', 'Konwersja', 'Umówienie rozmowy, kwalifikacja albo CRM'],
+        ['8', 'Nadzór', 'Logi, KPI, wyjątki, audyt i kill switch'],
+    ];
+
+    return (
+        <figure className="my-8 break-inside-avoid-page">
+            <div className="grid grid-cols-4 gap-2">
+                {steps.map(([number, title, description]) => (
+                    <div key={number} className="rounded-lg border border-slate-200 bg-slate-50 p-3 min-h-36">
+                        <div className="text-2xl font-bold text-teal-700">{number}</div>
+                        <h3 className="text-base mt-1 mb-2">{title}</h3>
+                        <p className="text-xs mb-0 text-left">{description}</p>
+                    </div>
+                ))}
+            </div>
+            <SourceCaption>Model referencyjny tej publikacji: automatyzacja od celu do konwersji działa w pętli objętej nadzorem, a nie jako liniowa „maszyna do maili”.</SourceCaption>
+        </figure>
+    )
+}

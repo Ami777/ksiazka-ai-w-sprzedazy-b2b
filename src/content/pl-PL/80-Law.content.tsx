@@ -17,7 +17,7 @@ const Content = () => (
     >
         <h2 className="toc">Stan prawny trzeba datować</h2>
         <Txt className="justify">
-            Ten rozdział odzwierciedla stan zweryfikowany 9 sierpnia 2026 r. AI Act jest wdrażany etapami, Komisja
+            Ten rozdział odzwierciedla stan zweryfikowany 10 sierpnia 2026 r. AI Act jest wdrażany etapami, Komisja
             opublikowała nowe wytyczne dotyczące transparentności, a harmonogram systemów wysokiego ryzyka został
             zmieniony. Zawsze sprawdź aktualny tekst aktu, przepisy krajowe i konkretny kontekst. <HL>„AI w sprzedaży”
             nie jest jedną kategorią prawną</HL>: inne obowiązki dotyczą draftu notatki, inne chatbota, a jeszcze inne
@@ -98,6 +98,20 @@ const Content = () => (
             krótka ocena ryzyka pomaga wykazać rozliczalność.
         </Txt>
 
+        <h2 className="toc">Nagranie i transkrypcja rozmowy</h2>
+        <Txt className="justify">
+            Narzędzia conversation intelligence przetwarzają nie tylko „notatkę”, lecz głos, treść wypowiedzi,
+            nazwiska, stanowiska, informacje o firmie, a czasem dane szczególnych kategorii ujawnione mimochodem.
+            Przed spotkaniem ustal cel, podstawę prawną, sposób poinformowania, zakres dostępu, retencję, podprocesorów
+            i transfer danych. Zapewnij realną alternatywę dla osoby, która nie chce nagrania — na przykład notatkę
+            handlowca bez rejestracji audio.
+        </Txt>
+        <Sidenote>
+            Automatyczna analiza proporcji mówienia, pytań lub realizacji agendy może wspierać coaching. Nie wyciągaj z
+            tonu głosu wniosków o szczerości, stresie czy emocjach pracownika. Poza słabą wiarygodnością takiego
+            wnioskowania AI Act szczególnie ogranicza systemy rozpoznawania emocji w miejscu pracy.
+        </Sidenote>
+
         <h2 className="toc">Cold outreach: RODO to nie jedyny filtr</h2>
         <Txt className="justify">
             Od 10 listopada 2024 r. polskie Prawo komunikacji elektronicznej porządkuje reguły marketingu w art. 398.
@@ -113,9 +127,8 @@ const Content = () => (
         </Sidenote>
         <center>
             <AutoQr
-                id="ai-b2b-sales-pke"
+                id="pke"
                 url="https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240001221/O/D20241221.pdf"
-                noShortening
                 className="w-1/5"
                 refInfo="Prawo komunikacji elektronicznej — tekst ustawy"
             />
@@ -159,9 +172,8 @@ const Content = () => (
         </Txt>
         <center>
             <AutoQr
-                id="ai-b2b-sales-ai-act"
+                id="ai-act"
                 url="https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=pl"
-                noShortening
                 className="w-1/5"
                 refInfo="AI Act — tekst rozporządzenia w EUR-Lex"
             />
@@ -177,7 +189,7 @@ const Content = () => (
         </Txt>
 
         <h2 className="toc">Checklist umowy z dostawcą</h2>
-        <CheckList items={[
+        <CheckList qr={{id: 'law-vendor-contract'}} items={[
             {title: 'Role i cele', description: 'Kto jest administratorem/procesorem i czy dostawca używa danych do własnych celów?'},
             {title: 'Trening i retencja', description: 'Czy treści uczą model, jak długo istnieją i jak wymusić usunięcie?'},
             {title: 'Lokalizacja i transfer', description: 'Gdzie są dane, jakie mechanizmy transferu i podprocesorzy?'},
@@ -188,7 +200,7 @@ const Content = () => (
             {title: 'Wyjście', description: 'Eksport, usunięcie, potwierdzenie i ciągłość procesu po zakończeniu.'},
         ]}/>
         <h2 className="toc">Minimalny pakiet governance</h2>
-        <CheckList items={[
+        <CheckList qr={{id: 'law-governance'}} items={[
             {title: 'Rejestr systemów i use case’ów', description: 'Właściciel, cel, dane, dostawca, użytkownicy i poziom autonomii.'},
             {title: 'Klasyfikacja ryzyka', description: 'Wpływ błędu, wykrywalność, odwracalność i osoby dotknięte.'},
             {title: 'Polityka danych', description: 'Co wolno wklejać, anonimizować, przechowywać i udostępniać.'},

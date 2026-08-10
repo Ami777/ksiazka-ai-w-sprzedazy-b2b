@@ -1,6 +1,6 @@
 # Rejestr źródeł
 
-Zweryfikowano 9 sierpnia 2026 r. Pełne adresy pozostają tutaj; w publikacji używane są krótkie podpisy.
+Zweryfikowano 10 sierpnia 2026 r. Pełne adresy pozostają tutaj; w publikacji używane są krótkie podpisy.
 
 | ID | Źródło | Zakres użycia | Ograniczenie |
 | --- | --- | --- | --- |
@@ -20,7 +20,15 @@ Zweryfikowano 9 sierpnia 2026 r. Pełne adresy pozostają tutaj; w publikacji u�
 | S14 | [ILO–NASK, Generative AI and Jobs 2025](https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows) | Transformacja zadań częstsza niż pełna automatyzacja stanowisk. | Ekspozycja zawodów nie jest prognozą redukcji zatrudnienia. |
 | S15 | [Prawo komunikacji elektronicznej, Dz.U. 2024 poz. 1221](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20240001221/O/D20241221.pdf) | Art. 398–400: używanie kanałów komunikacji elektronicznej do informacji handlowej i marketingu bezpośredniego. | Ocena konkretnej kampanii wymaga analizy odbiorcy, kanału, zgody i innych przepisów. |
 | S16 | [PARP, chatboty w obsłudze klienta](https://www.parp.gov.pl/component/content/article/89116%3Achatboty-w-obsludze-klienta-szanse-ryzyka-i-granice-odpowiedzialnosci-prawnej) | Praktyczna interpretacja PKE w marketingu B2B i transparentność chatbota. | Materiał edukacyjny PARP, nie źródło prawa ani indywidualna opinia prawna. |
+| S17 | [InsideSales, Lead Response Study 2021](https://www.insidesales.com/response-time-matters/) | Ponad 55 mln aktywności, 5,7 mln leadów inbound i 400+ firm; 8× wyższa konwersja w pierwszych 5 minutach niż później, do 24 godzin. | Dane dostawcy sales-tech; dotyczą inboundu i nie są benchmarkiem cold outboundu. |
+| S18 | [Harvard Business Review, The Short Life of Online Sales Leads](https://hbr.org/2011/03/the-short-life-of-online-sales-leads) | Historyczny dowód znaczenia szybkiej reakcji na zapytanie online. | Materiał z 2011 r.; nie używamy prezentacyjnych uproszczeń „60× po 24 h” bez pełnego kontekstu badania. |
+| S19 | [Salesforce, State of Sales, 5th Edition](https://www.salesforce.com/resources/research-reports/state-of-sales/) | Deklarowane 28% tygodnia sprzedawcy przeznaczane na faktyczną sprzedaż. | Raport z 2023 r. producenta CRM; pozostały czas nie jest automatycznie możliwy do wyeliminowania. |
+| S20 | [McKinsey, Unlocking profitable B2B growth through gen AI](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/unlocking-profitable-b2b-growth-through-gen-ai) | Case anonimowej firmy przemysłowej: 40% wyższa konwersja i 30% szybsza realizacja leadów po spięciu danych, priorytetyzacji i AI. | Case study doradcze bez nazwy firmy; nie jest uniwersalnym benchmarkiem. |
+| A08 | Anna Prończuk-Omiotek i Patryk Omiotek, „AI w sprzedaży – dlaczego większość firm automatyzuje nie to, co trzeba?” | Decyzyjna warstwa AI, agentowy research rynku, monitoring konkurencji i RAG ofertowy; metryczki i fotografie. | Case studies autorów bez pełnej metodologii; liczby są deklarowanymi rezultatami. |
+| A09 | Anna Prończuk-Omiotek, „Dlaczego szkolenie z AI Twojej firmie nie zadziała?” | Adopcja, segmentacja użytkowników i czterotygodniowy model live-first. | Model wdrożeniowy z praktyki autorki, nie eksperyment porównawczy. |
+| A10 | Mateusz Wyciślik, transkrypcja „12 narzędzi i ciekawych zastosowań AI…” | Mapa zastosowań narzędzi, pełny workflow discovery → raport → kwestionariusz → demo oraz opis systemu end-to-end. | Transkrypcja wypowiedzi autora; deklarowane czasy i wyniki nie są benchmarkami rynkowymi. |
+| A11 | GigaSell.AI, prezentacja firmowa | Materiał własny wydawcy do rozdziału o pełnej automatyzacji pozyskiwania klientów. | Materiał marketingowy, nie niezależny audyt. Nie użyto nieaktualnego slajdu prawnego ani twierdzeń bez metodologii jako dowodu. |
 
 ## Materiały autorów
 
-Ekstrakty robocze znajdują się w `research/source-extracts`. Są materiałem redakcyjnym, a nie niezależnie zweryfikowanym źródłem statystycznym. Liczby z doświadczeń autorów będą opisane jako ich deklarowane rezultaty i nie posłużą do uogólnień rynkowych.
+Ekstrakty pierwszej partii znajdują się w `research/source-extracts`, a robocze ekstrakty materiałów v2 w `tmp/source-v2/extracts`. Są materiałem redakcyjnym, a nie niezależnie zweryfikowanym źródłem statystycznym. Liczby z doświadczeń autorów są opisane jako ich deklarowane rezultaty i nie służą do uogólnień rynkowych.

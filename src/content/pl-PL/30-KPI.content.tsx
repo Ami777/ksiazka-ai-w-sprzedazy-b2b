@@ -83,6 +83,9 @@ const Content = () => (
                 {metric: 'Automation completion rate', formula: 'Przebiegi zakończone bez naprawy / wszystkie przebiegi', why: 'Wykrywa kruchość integracji'},
                 {metric: 'Escalation rate', formula: 'Przypadki przekazane człowiekowi / wszystkie przypadki', why: 'Pomaga projektować zakres autonomii'},
                 {metric: 'Duplicate/error rate', formula: 'Duplikaty lub błędne akcje / wszystkie akcje', why: 'Chroni CRM i kanały komunikacji'},
+                {metric: 'Decision latency', formula: 'Od pojawienia się sygnału do zatwierdzonej decyzji lub działania', why: 'Mierzy wartość szybszej reakcji, nie samą generację'},
+                {metric: 'Time to insight', formula: 'Od rozpoczęcia researchu do wniosku z dowodami', why: 'Pokazuje, czy AI skraca analizę bez obniżenia jakości'},
+                {metric: 'Alert precision', formula: 'Użyteczne alerty / wszystkie alerty sprawdzone', why: 'Chroni zespół przed zmęczeniem fałszywymi alarmami'},
             ]}
         />
         <h2 className="toc">KPI sprzedażowe: buduj lejek przyczynowy</h2>
@@ -103,9 +106,16 @@ const Content = () => (
                 {stage: 'Discovery', leading: 'pokrycie kryteriów i jakość next steps', lagging: 'meeting → qualified opportunity'},
                 {stage: 'Pipeline', leading: 'czas do decyzji go/no-go, kompletność ról', lagging: 'win rate i długość cyklu'},
                 {stage: 'Follow-up', leading: 'czas wysyłki, zgodność ustaleń', lagging: 'wykonane next steps i powroty'},
+                {stage: 'Inbound', leading: 'czas do pierwszej użytecznej reakcji, poprawny routing', lagging: 'kontakt, kwalifikacja i konwersja kohorty'},
                 {stage: 'Coaching', leading: 'pokrycie audytem, konkretność feedbacku', lagging: 'zmiana zachowania i konwersji kohorty'},
             ]}
         />
+        <Sidenote>
+            W analizie InsideSales z 2021 r. obejmującej ponad 55 mln aktywności, 5,7 mln leadów inbound i ponad 400
+            firm współczynnik konwersji był osiem razy wyższy dla pierwszej próby w ciągu pięciu minut niż dla prób
+            podejmowanych później, do 24 godzin. To mocny argument za mierzeniem speed-to-lead, ale nie uniwersalna
+            obietnica: dane dotyczą leadów przychodzących i pochodzą od dostawcy technologii sprzedażowej.
+        </Sidenote>
         <h2 className="toc">Positive reply zamiast surowego response rate</h2>
         <Txt className="justify">
             Odpowiedź „proszę mnie usunąć” zwiększa response rate. Dlatego zdefiniuj pozytywną odpowiedź przed
@@ -144,7 +154,7 @@ const Content = () => (
         ]}/>
         <EvidenceLadder/>
         <h2 className="toc">Minimalny dashboard AI w sprzedaży</h2>
-        <CheckList items={[
+        <CheckList qr={{id: 'kpi-dashboard'}} items={[
             {title: 'Wolumen z mianownikiem', description: 'Liczba przypadków wejściowych, zakończonych, ocenionych i wysłanych.'},
             {title: 'Jakość na próbce', description: 'Acceptance, groundedness, błędy krytyczne i zgodność z regułami.'},
             {title: 'Czas jako rozkład', description: 'Mediana oraz p90, a nie tylko średnia.'},

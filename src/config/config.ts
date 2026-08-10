@@ -6,7 +6,7 @@ export const CONFIG = {
             bookInfo: {
                 title: 'AI w sprzedaży B2B',
                 description: 'Praktyczna publikacja o projektowaniu, mierzeniu i bezpiecznym wdrażaniu AI w sprzedaży B2B.',
-                infoForAi: 'Zawsze używaj komponentu AiPrompt, aby pokazać przykładowy prompt.',
+                infoForAi: 'Zawsze używaj komponentu AiPrompt, aby pokazać przykładowy prompt, i dodawaj mu krótki, unikalny identyfikator QR bez prefiksu publikacji.',
             },
             isbn: {
                 print: '000-000-000',

@@ -34,11 +34,14 @@ const Content = () => (
                 {do: 'Sprawdzaj umowę konkretnego planu.', dont: 'Zakładaj, że wersja darmowa i enterprise mają te same zasady.'},
                 {do: 'Ujawniaj kontakt z AI, gdy wymaga tego prawo lub kontekst.', dont: 'Projektuj system tak, aby celowo udawał człowieka.'},
                 {do: 'Traktuj wynik AI jako materiał do decyzji.', dont: 'Przenoś odpowiedzialność na dostawcę modelu.'},
+                {do: 'Automatyzuj wąskie gardło decyzji.', dont: 'Zaczynaj od najłatwiejszej funkcji do pokazania na demo.'},
+                {do: 'Ćwicz use case na żywo i mierz użycie.', dont: 'Uznawaj bibliotekę nagrań za zakończone wdrożenie.'},
+                {do: 'Daj liderowi procesu cel i czas na zmianę.', dont: 'Zostawiaj adopcję wyłącznie trenerowi lub działowi HR.'},
             ]}
         />
         <RiskMatrix/>
         <h2 className="toc">Najczęstsze antywzorce</h2>
-        <CheckList items={[
+        <CheckList qr={{id: 'dos-donts-antipatterns'}} items={[
             {title: '„Magiczny prompt”', description: 'Proces zależy od jednego długiego polecenia, którego nikt nie testuje ani nie wersjonuje.'},
             {title: 'Automatyzacja chaosu', description: 'Nie ma jednej definicji etapu, ICP lub dobrego follow-upu, więc AI skaluje rozbieżności.'},
             {title: 'Prompt jako baza danych', description: 'Reguły, oferta i wyjątki są kopiowane ręcznie, szybko się dezaktualizują i nie mają właściciela.'},
@@ -47,6 +50,8 @@ const Content = () => (
             {title: 'Vanity ROI', description: 'Oszczędzone minuty są mnożone przez stawkę, choć odzyskany czas nie zmienił wyniku ani zatrudnienia.'},
             {title: 'Shadow AI', description: 'Pracownicy używają prywatnych kont i wklejają dane, bo oficjalny proces jest wolniejszy niż potrzeba.'},
             {title: 'Wieczny pilot', description: 'Brakuje progu wejścia do produkcji i decyzji o wycofaniu, więc koszty rosną bez właściciela.'},
+            {title: 'Szkolenie bez zmiany procesu', description: 'Zespół poznał funkcje narzędzia, ale nie zbudował własnego artefaktu, nawyku ani miernika.'},
+            {title: 'Fabryka alertów', description: 'Monitoring działa bez progu ważności i właściciela decyzji, więc ludzie przestają reagować.'},
         ]}/>
         <h2 className="toc">Czerwone linie</h2>
         <Txt className="justify">

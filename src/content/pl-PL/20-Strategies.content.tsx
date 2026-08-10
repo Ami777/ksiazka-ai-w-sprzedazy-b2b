@@ -37,6 +37,27 @@ const Content = () => (
                 {symptom: 'Wiele pilotaży bez ROI', constraint: 'Brak właściciela i kryteriów stop/go', test: 'Jednostronicowa karta eksperymentu'},
             ]}
         />
+        <h2 className="toc">Automatyzuj decyzję, nie tylko czynność</h2>
+        <Txt className="justify">
+            Anna Prończuk-Omiotek i Patryk Omiotek zwracają uwagę na częsty paradoks: organizacja automatyzuje to, co
+            łatwo pokazać — notatkę, mail albo slajd — choć największy koszt powstaje przez zbyt późną lub nietrafną
+            decyzję. Wartość może leżeć w szybszym rozpoznaniu właściwego konta, odchylenia cenowego, luki w discovery
+            albo momentu, w którym trzeba przerwać pracę nad słabą szansą.
+        </Txt>
+        <Table
+            columns={[
+                {header: 'Warstwa', accessor: 'layer'},
+                {header: 'Pytanie projektowe', accessor: 'question'},
+                {header: 'Przykład wyniku', accessor: 'result'},
+            ]}
+            data={[
+                {layer: 'Obserwacja', question: 'Co zmieniło się w rynku, koncie lub rozmowie?', result: 'Nowy dostawca płatności, ruch ceny, nieobecny interesariusz'},
+                {layer: 'Interpretacja', question: 'Co może to znaczyć i z jaką pewnością?', result: 'Hipoteza szansy albo ryzyka z dowodami'},
+                {layer: 'Decyzja', question: 'Co robimy teraz, później albo wcale?', result: 'Priorytet konta, alert, pytanie, stop/no-go'},
+                {layer: 'Działanie', question: 'Jaki krok jest dozwolony i odwracalny?', result: 'Draft, zadanie w CRM, eskalacja do właściciela'},
+                {layer: 'Uczenie', question: 'Czy decyzja okazała się trafna?', result: 'Etykieta wyniku i korekta reguły'},
+            ]}
+        />
         <h2 className="toc">Od ICP do hipotezy wartości</h2>
         <Txt className="justify">
             Ideal Customer Profile nie powinien być listą branż i wielkości firmy. Użyteczny ICP łączy sytuację,
@@ -51,6 +72,7 @@ const Content = () => (
             {title: 'Dopasowanie', description: <>Czy nasza przewaga ma znaczenie właśnie w tej sytuacji?</>},
         ]}/>
         <AiPrompt
+            qr={{id: 'strategy-account-research'}}
             title="Research konta bez udawania pewności"
             prompt={`Przygotuj hipotezę rozmowy z firmą [FIRMA] dla rozwiązania [ROZWIĄZANIE].
 
@@ -122,6 +144,24 @@ Zasady:
             zasady, a następnie generuj serię w kontrolowanym kontekście.
         </Txt>
         <WorkflowLoop/>
+        <h2 className="toc">Adopcja jest częścią architektury</h2>
+        <Txt className="justify">
+            Dostęp do licencji nie oznacza zmiany sposobu pracy. Anna Prończuk-Omiotek opisuje trzy grupy, które
+            szybko pojawiają się po uruchomieniu AI: superużytkowników, okazjonalnych użytkowników i osoby wykluczone
+            przez brak pewności lub kontekstu. Jeśli projekt opiera się tylko na nagraniach i bibliotece materiałów,
+            różnica między nimi zwykle się utrwala.
+        </Txt>
+        <NumberedList items={[
+            {title: 'Wyrównaj minimum', description: <>Krótko przećwicz bezpieczeństwo danych, weryfikację wyniku i jeden wspólny przypadek.</>},
+            {title: 'Zbieraj bóle, nie życzenia narzędziowe', description: <>Pytaj „gdzie tracisz czas lub jakość?”, nie „jakiego agenta chcesz?”.</>},
+            {title: 'Pracuj na żywo', description: <>W czterotygodniowym cyklu zespół co tydzień buduje i testuje własny element workflowu.</>},
+            {title: 'Włącz lidera działu', description: <>Lider ustala cel, udostępnia dane i usuwa przeszkody; szkolenie nie jest wydarzeniem HR obok procesu.</>},
+            {title: 'Zakończ demonstracją wyniku', description: <>Każdy zespół pokazuje działający przypadek, baseline, błędy i decyzję stop/go.</>},
+        ]}/>
+        <Sidenote>
+            Proporcja „90% pracy na żywo, 10% materiałów” pochodzi z praktyki wdrożeniowej autorki, nie z badania
+            porównawczego. Jej sens jest operacyjny: uczestnik ma zbudować nawyk i artefakt, a nie tylko obejrzeć kurs.
+        </Sidenote>
         <h2 className="toc">Strategia autonomii</h2>
         <Txt className="justify">
             Zaczynaj od trybu draftu. Następnie pozwól AI proponować klasyfikacje i pola CRM. Automatyczne wykonanie

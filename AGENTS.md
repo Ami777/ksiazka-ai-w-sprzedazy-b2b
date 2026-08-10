@@ -35,10 +35,12 @@ uzupełniający.
 - Tytuł roboczy to `AI w sprzedaży B2B`, a ISBN dla obu mediów to `000-000-000`.
 - Nie twórz ani nie modyfikuj okładki, grzbietu i tylnej okładki.
 - Nową treść umieszczaj w `src/content/pl-PL`. Nie przenoś rozdziałów przykładowej książki.
-- Wszystkie nowe identyfikatory QR zaczynaj od `ai-b2b-sales-`.
+- Prefiks publikacji dla skróconych linków pochodzi wyłącznie z `VITE_SHORT_LINK_PREFIX`; nie powtarzaj go w identyfikatorach komponentów.
+- Każdy `AiPrompt` i `CheckList` musi mieć włączony automatyczny QR przez jawne, krótkie i unikalne `qr={{id: 'tools-compare'}}`; komponent sam dodaje typ i język. Linki URL w `AutoQr` skracaj domyślnie i nie używaj `noShortening`, chyba że użytkownik wyraźnie tego zażąda.
+- Gdy generator QR zgłasza, że identyfikator już istnieje z inną treścią, najpierw wyszukaj ten lokalny `qr.id` w całej aktywnej treści publikacji. Jeżeli występuje dokładnie raz, a różnica wynika ze świadomej zmiany promptu lub checklisty, kliknij `Force overwrite` i ponownie zweryfikuj QR. Nie nadpisuj, gdy ID jest zduplikowane albo pochodzenie zmiany jest niejasne.
 - Źródła pełne zapisuj w `research/SOURCE_REGISTER.md`; w publikacji używaj krótkiej nazwy raportu lub instytucji.
 - Nie publikuj prywatnych e-maili, telefonów, tokenów, podpisanych adresów plików, webhooków ani treści umów z materiałów źródłowych.
 - Wkłady autorów traktuj jako materiał do syntezy, nie jako automatycznie samodzielne rozdziały.
 - Twierdzenia liczbowe opisuj wraz z rokiem, próbą i charakterem dowodu. Nie przedstawiaj korelacji ankietowej jako związku przyczynowego.
-- Mateusz Wyciślik pozostaje jawnym placeholderem do czasu dostarczenia flow discovery → raport → demo i metryczki.
+- Materiał Mateusza Wyciślika został dostarczony; jego flow discovery → raport → kwestionariusz → demo oraz przykłady narzędzi należy utrzymywać w aktualnej treści. Nadal brakuje fotografii autora.
 - Do uruchamiania i QA stosuj skill `book-generator-workflow`.

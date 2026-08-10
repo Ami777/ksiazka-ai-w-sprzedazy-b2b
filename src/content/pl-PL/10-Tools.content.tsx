@@ -47,6 +47,37 @@ const Content = () => (
             {title: 'Automatyzacja i agenci', description: <>Make, Zapier, n8n oraz automatyzacje natywne łączą skrzynkę, CRM i modele. Zaczynaj od workflowu deterministycznego, a decyzje probabilistyczne dodawaj w miejscach, gdzie istnieje bramka i ślad audytowy.</>},
             {title: 'Tworzenie materiałów', description: <>Canva, Gamma, generatory obrazu i aplikacje budowane z AI pomagają tworzyć prezentacje, karuzele i demo. System marki powinien przechowywać paletę, typografię, zasady obrazów i zatwierdzone wzorce, nie tylko jeden „magiczny prompt”.</>},
         ]}/>
+        <h2 className="toc">Dwanaście zastosowań z warsztatu handlowca</h2>
+        <Txt className="justify">
+            Mateusz Wyciślik pokazuje, że ten sam zestaw narzędzi można ułożyć wokół bardzo różnych momentów pracy.
+            Poniższa mapa nie jest rankingiem produktów. To lista zadań, dla których można najpierw wykonać mały test,
+            a dopiero potem wybrać aplikację i integrację.
+        </Txt>
+        <Table
+            columns={[
+                {header: 'Zastosowanie', accessor: 'use'},
+                {header: 'Przykłady narzędzi', accessor: 'tools'},
+                {header: 'Bramka jakości', accessor: 'gate'},
+            ]}
+            data={[
+                {use: '1. Deep research rynku i konta', tools: 'ChatGPT, Gemini, Perplexity', gate: 'Otwórz źródła; oddziel fakty od syntezy.'},
+                {use: '2. Enrichment kont i kontaktów', tools: 'Wyszukiwarki, strony firm, Sales Intelligence', gate: 'Sprawdź pochodzenie, aktualność i legalny cel.'},
+                {use: '3. Transkrypcja i analiza rozmowy', tools: 'Fireflies, Fathom, funkcje spotkań', gate: 'Poinformuj uczestników; oceń jakość transkryptu.'},
+                {use: '4. Spersonalizowana oferta', tools: 'Asystent z szablonami, cenami i transkryptem', gate: 'Zatwierdź liczby, zakres i zobowiązania.'},
+                {use: '5. Podsumowanie historii w CRM', tools: 'HubSpot i inne CRM z AI', gate: 'Pokaż źródło rekomendacji i nie nadpisuj bez kontroli.'},
+                {use: '6. Analiza długiego wątku e-mail', tools: 'Gmail z Gemini i podobne copilots', gate: 'Potwierdź dokumenty, terminy i odbiorców.'},
+                {use: '7. Coach sprzedażowy', tools: 'Agent z rubryką i transkryptami', gate: 'Kalibruj z managerem; oceniaj zachowania, nie emocje.'},
+                {use: '8. Dyktowanie zamiast pisania', tools: 'Wispr Flow, Superwhisper', gate: 'Przejrzyj nazwy, liczby i dane poufne przed wysłaniem.'},
+                {use: '9. Prezentacje', tools: 'Gamma i narzędzia prezentacyjne z AI', gate: 'Sprawdź fakty, markę, układ i prawa do materiałów.'},
+                {use: '10. Redystrybucja treści', tools: 'Opus Clip i edytory z AI', gate: 'Każdy format musi zachować sens oryginału.'},
+                {use: '11. Infografiki', tools: 'Gemini i modele multimodalne', gate: 'Zweryfikuj tekst, liczby, logo oraz czytelność.'},
+                {use: '12. Proces od kontaktu do konwersji', tools: 'Platforma agentowa, np. GigaSell.AI', gate: 'Zdefiniuj cel, uprawnienia, kanały, logi i hand-off.'},
+            ]}
+        />
+        <Sidenote>
+            Narzędzia natywne w CRM lub poczcie mają wygodny dostęp do historii, lecz ten sam dostęp zwiększa ryzyko.
+            Uprawnienia powinny odpowiadać konkretnemu zadaniu, a nie całemu kontu użytkownika „na wszelki wypadek”.
+        </Sidenote>
         <h2 className="toc">Model, aplikacja i workflow to nie to samo</h2>
         <Txt className="justify">
             Model generuje lub klasyfikuje. Aplikacja dodaje interfejs, uprawnienia i integracje. Workflow określa
@@ -76,6 +107,7 @@ const Content = () => (
             ]}
         />
         <AiPrompt
+            qr={{id: 'tools-compare'}}
             title="Prompt do porównania narzędzi"
             prompt={`Jesteś analitykiem Revenue Operations. Porównaj poniższe narzędzia wyłącznie dla zadania: [ZADANIE].
 
@@ -95,6 +127,12 @@ Warunki konieczne: [REGION, DPA, SSO, LOGI, API, BUDŻET].
             Katarzyna Gorzędowska opisuje automatyzację odpowiedzi na wiadomości najemców. Technicznie można połączyć
             skrzynkę, Make i model w kilka godzin. O jakości decyduje jednak baza najczęstszych pytań, zatwierdzonych
             odpowiedzi i standardów eskalacji. To ona zamienia ogólny model w asystenta konkretnej firmy.
+        </Txt>
+        <Txt className="justify">
+            Anna Prończuk-Omiotek i Patryk Omiotek opisują dodatkowo asystenta RAG dla zespołu B2B: przeszukuje
+            zatwierdzone szablony, cenniki, FAQ i wygrane oferty, aby po spotkaniu przygotować follow-up oraz draft
+            propozycji. RAG nie oznacza automatycznie bezpieczeństwa. Ochrona zależy od architektury, umów, kontroli
+            dostępu, retencji i tego, czy odpowiedź rzeczywiście wskazuje użyte fragmenty wiedzy.
         </Txt>
         <Tips title="Minimalny pakiet wiedzy" tips={[
             'Oferta, zakres i wyłączenia opisane językiem klienta.',

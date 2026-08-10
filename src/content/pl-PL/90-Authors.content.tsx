@@ -1,31 +1,43 @@
 import {ReactNode} from "react";
 import {Chapter} from "@/book-elements/layout/Chapter/Chapter.tsx";
 import {Txt} from "@/book-elements/elements/Text/Txt.tsx";
-import {Img} from "@/book-elements/elements/Img/Img.tsx";
 import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
 import {HL} from "@/book-elements/elements/Highlight/HL.tsx";
 import {Table} from "@/book-elements/elements/Table/Table.tsx";
+import {PB} from "@/book-elements/elements/PB/PB.tsx";
 
-const AuthorProfile = ({name, image, children, missing}: {
+const AuthorProfile = ({name, image, children, missing, breakBefore}: {
     name: string,
     image?: string,
     children: ReactNode,
     missing?: string,
+    breakBefore?: boolean,
 }) => (
-    <section className="my-8 p-5 rounded-xl border border-gray-200 bg-white-by-medium break-inside-avoid-page">
-        <div className="flex gap-6 items-start">
-            {image ? (
-                <Img src={image} className="w-32 h-32 object-cover rounded-full shrink-0 mb-0"/>
-            ) : (
-                <div className="w-32 h-32 rounded-full bg-slate-200 flex items-center justify-center text-4xl shrink-0">?</div>
-            )}
-            <div>
-                <h2 className="mt-0 mb-3 text-2xl">{name}</h2>
-                <div className="text-sm">{children}</div>
-                {missing && <p className="text-xs mt-3 p-2 bg-amber-100 border-l-4 border-amber-500"><strong>Do uzupełnienia:</strong> {missing}</p>}
+    <>
+        {breakBefore && <PB/>}
+        <section
+            className="my-8 p-5 rounded-xl border border-gray-200 bg-white-by-medium break-inside-avoid-page inline-block w-full"
+            style={{breakInside: 'avoid', pageBreakInside: 'avoid'}}
+        >
+            <div className="flex gap-6 items-start">
+                {image ? (
+                    <div
+                        role="img"
+                        aria-label={`Fotografia: ${name}`}
+                        className="w-32 h-32 rounded-full shrink-0 bg-center bg-cover"
+                        style={{backgroundImage: `url(${image})`}}
+                    />
+                ) : (
+                    <div className="w-32 h-32 rounded-full bg-slate-200 flex items-center justify-center text-4xl shrink-0">?</div>
+                )}
+                <div>
+                    <h2 className="mt-0 mb-3 text-2xl">{name}</h2>
+                    <div className="text-sm">{children}</div>
+                    {missing && <p className="text-xs mt-3 p-2 bg-amber-100 border-l-4 border-amber-500"><strong>Do uzupełnienia:</strong> {missing}</p>}
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </>
 )
 
 const Content = () => (
@@ -56,7 +68,7 @@ const Content = () => (
             procesu rozmowa → transkrypcja → CRM → follow-up.
         </AuthorProfile>
 
-        <AuthorProfile name="Katarzyna Gorzędowska" image="/authors/katarzyna-gorzedowska.png">
+        <AuthorProfile name="Katarzyna Gorzędowska" image="/authors/katarzyna-gorzedowska.png" breakBefore>
             Przedsiębiorczyni i inwestorka na rynku nieruchomości. Wykorzystuje AI i social media do wsparcia
             sprzedaży, wynajmu i marketingu. Tworzy materiały i społeczność „AI + social media w nieruchomościach”. Do
             publikacji dostarczyła case study automatyzacji komunikacji z klientami i najemcami.
@@ -79,24 +91,41 @@ const Content = () => (
             automatyzacji pracy seterów oraz audytu rozmów handlowych względem firmowego standardu.
         </AuthorProfile>
 
-        <AuthorProfile name="Tomasz Guzik" image="/authors/tomasz-guzik.jpeg">
+        <AuthorProfile name="Tomasz Guzik" image="/authors/tomasz-guzik.jpeg" breakBefore>
             Przedsiębiorca, twórca internetowy i autor książki „The Funnelist”. Uczy oraz wdraża automatyzacje i AI w
             biznesie. Do publikacji wniósł praktykę szybkiego researchu, walidacji lejków, tworzenia materiałów i
             automatyzacji procesów marketingowo-sprzedażowych.
         </AuthorProfile>
 
-        <AuthorProfile name="Mateusz Wyciślik" missing="brak metryczki, fotografii i zapowiedzianego materiału o pełnym flow discovery → raport → demo.">
-            W finalnym wydaniu Mateusz przedstawi proces wykorzystywany do szybszego rozpoznawania potrzeb klienta na
-            rozmowach discovery, przygotowania raportu i zbudowania demo. Obecnie publikacja zawiera wyłącznie szkielet
-            tego workflowu, wyraźnie oznaczony jako materiał oczekujący na uzupełnienie.
+        <AuthorProfile name="Anna Prończuk-Omiotek" image="/authors/anna-pronczuk-omiotek.png">
+            Założycielka SalesYY i AnnaPRO, liderka zespołu konsultantów AI w sprzedaży, marketingu i HR. Od ponad
+            15 lat wspiera firmy w rozwoju kompetencji handlowych i wdrażaniu technologii; pracowała z ponad 450
+            organizacjami, między innymi Mercedes-Benz, Santander, GE, Medicover, Allegro, Otodom i T-Mobile. Jest
+            prelegentką konferencji krajowych i międzynarodowych; w 2024 r. zajęła pierwsze miejsce podczas
+            I love Marketing & Technology AI Day. Do publikacji wniosła perspektywę zarządzania zmianą oraz trzy
+            case studies AI jako warstwy poprawiającej decyzje sprzedażowe.
+        </AuthorProfile>
+
+        <AuthorProfile name="Patryk Omiotek" image="/authors/patryk-omiotek.jpg" breakBefore>
+            Założyciel Web Amigos, architekt oprogramowania z ponad 15-letnim doświadczeniem. Projektuje agentów AI
+            i dedykowane systemy cyfrowe łączące dane, procesy i automatyzację. Współpracował między innymi ze
+            startupami z Doliny Krzemowej oraz z Academy of Motion Picture Arts and Sciences, SiriusXM,
+            ProSiebenSat.1 i Disney. W publikacji współtworzy case studies dotyczące agentowego researchu,
+            monitoringu rynku i asystenta wiedzy opartego na RAG.
+        </AuthorProfile>
+
+        <AuthorProfile name="Mateusz Wyciślik" missing="brak fotografii autora; profil opracowano na podstawie dostarczonej transkrypcji.">
+            Praktyk wzrostu z ponad dziesięcioletnim doświadczeniem, współtwórca ICMO i GigaSell.AI oraz autor
+            metodyki Growplan. Od kilku lat prowadzi podcast „Growth Hacking po polsku” i newsletter Growth Letter.
+            Do publikacji wniósł mapę praktycznych zastosowań AI w generowaniu leadów i sprzedaży B2B, w tym pełny
+            proces rozmowa discovery → transkrypcja → raport persony → wstępnie uzupełniony kwestionariusz → demo.
         </AuthorProfile>
 
         <h2 className="toc">Kogo świadomie pominięto</h2>
         <Txt className="justify">
-            Maciej Biegajewski, Anna Prończuk-Omiotek i Patryk Omiotek dostarczyli metryczki, lecz w folderze źródłowym
-            nie było ich artykułów. Zgodnie z zasadą redakcyjną osoby bez wkładu źródłowego nie zostały dodane do sekcji
-            autorów. Jeżeli materiał zostanie dostarczony przed wydaniem, należy ponownie ocenić mapę treści i dopiero
-            wtedy dołączyć profil.
+            Maciej Biegajewski dostarczył metryczkę, lecz w folderze źródłowym nie było jego artykułu. Zgodnie z zasadą
+            redakcyjną osoba bez wkładu źródłowego nie została dodana do sekcji autorów. Jeżeli materiał zostanie
+            dostarczony przed wydaniem, należy ponownie ocenić mapę treści i dopiero wtedy dołączyć profil.
         </Txt>
 
         <h2 className="toc">Plan działania na 30 dni</h2>
@@ -119,7 +148,8 @@ const Content = () => (
             które najwięcej robi samo, lecz to, które najpewniej poprawia decyzje ludzi</HL>.
         </Txt>
         <Sidenote>
-            Przed wydaniem usuń tę notę po uzupełnieniu wszystkich brakujących metryczek i flow Mateusza Wyciślika.
+            Do finalnego wydania nadal brakuje metryczek Michała Trubacza i Piotra Cieluchowskiego oraz fotografii
+            Mateusza Wyciślika. Treść workflowu Mateusza została już uzupełniona na podstawie jego transkrypcji.
         </Sidenote>
     </Chapter>
 )

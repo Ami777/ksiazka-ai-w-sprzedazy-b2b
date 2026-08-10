@@ -32,6 +32,7 @@ const Content = () => (
             'Testuj prompt na przypadkach granicznych, nie tylko na najlepszym przykładzie.',
         ]}/>
         <AiPrompt
+            qr={{id: 'tips-self-checking-prompt'}}
             title="Prompt, który sam sprawdza swoje braki"
             prompt={`Wykonaj zadanie: [ZADANIE].
 
@@ -64,6 +65,16 @@ Po wyniku dodaj krótką listę faktów wymagających weryfikacji przez człowie
             'Klasyfikuj odpowiedzi co najmniej jako pozytywne, neutralne, negatywne, automatyczne i skargi.',
             'Wyłącz automat po skardze, błędnej tożsamości lub przekroczeniu progu bounce.',
             'Nie pozwalaj AI wymyślać referencji, klientów, integracji ani wyników.',
+        ]}/>
+        <h2 className="toc">Skróty warsztatowe Mateusza</h2>
+        <Tips title="Odzyskaj czas bez budowania wielkiego systemu" tips={[
+            'Dyktuj pierwszą wersję notatki lub maila w Wispr Flow albo Superwhisper, a potem sprawdź nazwy, liczby i adresatów.',
+            'Zapytaj copilota w poczcie o listę dokumentów, terminów i zobowiązań z długiego wątku; każde wskaż w oryginalnej wiadomości.',
+            'Przed spotkaniem poproś CRM o oś czasu konta oraz sprzeczne lub nieaktualne informacje, zamiast kolejnego ogólnego streszczenia.',
+            'Po rozmowie zmierz udział mówienia, ale traktuj go jako sygnał do odsłuchu, nie automatyczną ocenę jakości.',
+            'Z transkryptu przygotuj wariant prezentacji w Gamma, lecz zachowaj firmowy szablon i ręcznie zweryfikuj każdy slajd.',
+            'Jedno nagranie rozdziel na klipy, artykuł i newsletter dopiero po wskazaniu tezy, której nie wolno zniekształcić.',
+            'Infografikę generuj z dostarczonego źródła, nie z pamięci modelu; osobno sprawdź tekst, skalę i podpis.',
         ]}/>
         <h2 className="toc">Wdrożenie</h2>
         <Tips title="Od copilota do automatu" tips={[

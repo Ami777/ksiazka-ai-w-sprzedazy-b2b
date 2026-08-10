@@ -38,13 +38,18 @@ export const Tools = observer(() => {
     }
 
     const render = () => {
+        const root = document.querySelector('#root');
+        if (!root) {
+            return;
+        }
+
         if ((appStore.loadingProgress.total === 0 || appStore.loadingProgress.current !== appStore.loadingProgress.total) && !confirm('Still loading, dont wait?')) {
             return;
         }
 
-        const rootHtml = document.querySelector('#root')!.innerHTML;
+        const rootHtml = root.innerHTML;
 
-        document.querySelector('#root')!.outerHTML = rootHtml;
+        root.outerHTML = rootHtml;
 
         fixDanglingWords();
 

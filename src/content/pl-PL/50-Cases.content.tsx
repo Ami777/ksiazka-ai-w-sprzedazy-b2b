@@ -34,6 +34,8 @@ const Content = () => (
                 {number: '28%', meaning: 'Deklarowany wzrost response rate przy personalizacji — LinkedIn/Ipsos 2025', limit: 'Przyczynowości i powtarzalności w Twoim segmencie'},
                 {number: '1 tydzień', meaning: 'Deklarowane średnie skrócenie cyklu przy automatyzacji CRM — LinkedIn/Ipsos 2025', limit: 'Identycznego efektu dla każdego cyklu i CRM'},
                 {number: '85%', meaning: 'Użytkownicy agentów mówiący, że AI uwalnia ich do pracy o większej wartości — Salesforce 2026', limit: 'Rzeczywistej liczby odzyskanych godzin i wpływu na przychód'},
+                {number: '28%', meaning: 'Część tygodnia sprzedawcy przeznaczana na faktyczną sprzedaż — Salesforce, State of Sales 2023', limit: 'Że pozostałe 72% można lub należy automatyzować'},
+                {number: '8×', meaning: 'Wyższa konwersja przy reakcji na inbound w pierwszych 5 minutach — InsideSales 2021', limit: 'Efektu w cold outboundzie; raport dostawcy nie opisuje każdej branży'},
                 {number: '1 na 4', meaning: 'Stanowiska potencjalnie eksponowane na genAI — ILO–NASK 2025', limit: 'Że jedno na cztery stanowiska zniknie; raport wskazuje raczej transformację zadań'},
             ]}
         />
@@ -98,6 +100,56 @@ const Content = () => (
             Materiały zawierają deklarowane oszczędności kosztów i wzrosty watch time, leadów lub konwersji, ale nie
             opisują mianowników i metod pomiaru. Z tego powodu nie wykorzystujemy ich jako statystyk rynkowych.
             Metryczka Piotra Cieluchowskiego nie została dostarczona.
+        </Sidenote>
+
+        <h2 className="toc">Case 6. Agent bada ścieżkę zakupową rynku</h2>
+        <Txt className="justify">
+            Anna Prończuk-Omiotek i Patryk Omiotek opisują firmę fintech przygotowującą wejście do Polski. Zamiast
+            ręcznie przeglądać pojedyncze sklepy, agent przechodził publicznie dostępne ścieżki checkoutu, identyfikował
+            metody płatności i dostawców oraz porządkował informacje o firmach. Autorzy deklarują skrócenie czasu do
+            insightu z tygodni do godzin i możliwość zbadania szerszej próby przy niższym koszcie.
+        </Txt>
+        <Sidenote>
+            To opis dostarczony przez autorów bez nazwy klienta, liczebności próby i niezależnego audytu. Najbardziej
+            transferowalna jest konstrukcja: jawny schemat obserwacji, dowód z konkretnej strony, data i możliwość
+            ponownego uruchomienia. Automatyczne przechodzenie stron musi respektować regulaminy, zabezpieczenia i prawo.
+        </Sidenote>
+
+        <h2 className="toc">Case 7. Monitoring rynku zamiast kwartalnego zrzutu</h2>
+        <Txt className="justify">
+            W drugim case study firma oferująca dynamic pricing użyła AI do ciągłego monitorowania cen, ofert i zmian
+            konkurencji. Zespół nie czekał już na okresowy raport: dostawał alert, gdy pojawiała się odchyłka wymagająca
+            interpretacji. Autorzy nazywają to przejściem od sprzedaży reaktywnej do adaptacyjnej.
+        </Txt>
+        <Sidenote>
+            Ciągłość nie jest wartością sama w sobie. Bez mierzenia precision alertów system może jedynie przyspieszyć
+            chaos. Ustal próg zmiany, źródła, częstotliwość, właściciela decyzji oraz koszt false positive i false negative.
+        </Sidenote>
+
+        <h2 className="toc">Case 8. RAG skraca drogę od spotkania do oferty</h2>
+        <Txt className="justify">
+            W trzecim case study zespół B2B zbudował asystenta korzystającego z zatwierdzonych szablonów, cenników,
+            FAQ i przykładów wygranych ofert. Po spotkaniu system przygotowywał follow-up oraz draft propozycji.
+            Autorzy deklarują skrócenie czasu pracy z 45 do 10 minut i po trzech miesiącach obsługę o 35% większej
+            liczby zapytań bez zwiększania zespołu.
+        </Txt>
+        <Sidenote>
+            Wyniki pochodzą z materiału autorów; brakuje mianowników, rozkładu poprawek i kontroli zmian równoległych.
+            Przed skalowaniem zmierz acceptance rate, błędy cenowe, czas zatwierdzenia i to, czy większa przepustowość
+            przełożyła się na kwalifikowane szanse. Sama architektura RAG nie gwarantuje poufności danych.
+        </Sidenote>
+
+        <h2 className="toc">Case 9. Discovery bez pustego formularza</h2>
+        <Txt className="justify">
+            Mateusz Wyciślik opisuje flow, w którym transkrypt spotkania zasila raport persony, przykładową listę leadów
+            i kwestionariusz wstępnie uzupełniony odpowiedziami klienta. Zespół najpierw ocenia dopasowanie; jeśli jest
+            ono wystarczające, klient zwykle po 20–30 minutach dostaje materiał do korekty. Dopiero zatwierdzony kontekst
+            staje się podstawą demo. Dzięki temu klient nie przepisuje drugi raz tego, co już powiedział.
+        </Txt>
+        <Sidenote>
+            Czas 20–30 minut jest deklaracją autora dla jego procesu, nie benchmarkiem rynkowym. Pełny test powinien
+            porównać zgodność pól z rozmową, liczbę korekt klienta, czas zespołu, odsetek no-fit oraz wpływ na przejście
+            do kolejnego etapu.
         </Sidenote>
 
         <h2 className="toc">Jak napisać własne case study</h2>

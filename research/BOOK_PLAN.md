@@ -29,7 +29,8 @@ Ta publikacja pomaga liderowi i praktykowi sprzedaży B2B wybrać proces wart ws
 6. **Szybkie tipy** — krótkie interwencje do zastosowania w tym tygodniu.
 7. **Dos and don’t** — antywzorce i bramki decyzyjne.
 8. **Aspekty prawne, w tym AI Act i RODO** — role, dane osobowe, podstawa prawna, transparentność, AI literacy, umowy i DPIA.
-9. **Metryczka o autorach** — wyłącznie osoby z materiałem oraz wymagany placeholder Mateusza Wyciślika.
+9. **Pełna automatyzacja pozyskiwania klientów B2B** — neutralny model end-to-end z jawnym disclosure i GigaSell.AI jako przykładem oprogramowania wydawcy.
+10. **Metryczka o autorach** — wyłącznie osoby z dostarczonym wkładem; jawne wskazanie nadal brakujących metryczek lub fotografii.
 
 ## Elementy powtarzalne
 

@@ -18,7 +18,7 @@ const Content = observer(() => (
                 <h2 className="text-2xl">Nota wydawnicza</h2>
                 <Txt className="text-sm justify">
                     {conf().bookInfo.title}. Praca zbiorowa. ISBN: {conf().isbn[appStore.realMedia]}. Wydanie robocze,
-                    stan wiedzy i prawa zweryfikowany na 9 sierpnia 2026 r.
+                    stan wiedzy i prawa zweryfikowany na 10 sierpnia 2026 r.
                 </Txt>
                 <Txt className="text-sm justify">
                     Wszelkie nazwy produktów i znaki towarowe należą do ich właścicieli. Wskazane narzędzia są
