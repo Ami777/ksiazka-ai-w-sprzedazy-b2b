@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2026-08-19T17:16:29.456Z",
+  "hash": "9ca29031",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Spis treści",
+          "is_accurate": true,
+          "explanation": "This is a standard Polish UI label meaning 'Table of Contents'. It does not contain any verifiable factual claims, data, or events to fact-check.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

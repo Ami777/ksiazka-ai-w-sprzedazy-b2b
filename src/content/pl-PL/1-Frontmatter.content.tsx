@@ -32,7 +32,7 @@ const Content = observer(() => (
             </div>
             <div className="text-xs text-gray-500">
                 © 2026 Autorzy. Wszelkie prawa zastrzeżone. Nieautoryzowane rozpowszechnianie całości lub fragmentów
-                jest zabronione z wyjątkiem przypadków dozwolonego użytku przewidzianych prawem.
+                jest zabronione, z wyjątkiem przypadków dozwolonego użytku przewidzianych prawem.
             </div>
         </div>
     </>

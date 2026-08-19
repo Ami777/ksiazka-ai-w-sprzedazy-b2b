@@ -1,0 +1,38 @@
+{
+  "updatedAt": "2026-08-19T17:33:15.078Z",
+  "hash": "ecb2fdac",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Zalecenie, aby na pierwsze 30 dni wdrażania AI wybierać procesy niskiego ryzyka, w których człowiek może zatrzymać błąd (np. szkic wiadomości, karta firmy), unikając pełnej automatyzacji (np. masowej wysyłki, zmiany cen).",
+          "is_accurate": true,
+          "explanation": "The statement is a prescriptive business methodology rather than a verifiable historical or scientific fact. However, as a subjective best practice, it is highly accurate and aligns with global industry standards for AI adoption. Organizations like Gartner, McKinsey, and AI safety researchers strongly recommend starting generative AI implementations with 'Human-in-the-Loop' (HITL) approaches and low-risk use cases to mitigate the risks of hallucinations and automated errors before scaling to autonomous, high-stakes processes.",
+          "sources": [
+            "https://www.gartner.com/en/articles/what-it-takes-to-make-ai-safe-and-effective",
+            "https://hbr.org/2023/11/how-to-safely-scale-generative-ai-in-your-organization"
+          ]
+        },
+        {
+          "item": "Czterotygodniowy plan wdrożenia AI oraz lista wymagań początkowych (m.in. wyznaczenie właściciela, zebranie przypadków testowych, ustalenie punktu odniesienia i granicy bezpieczeństwa).",
+          "is_accurate": true,
+          "explanation": "This is a subjective, proprietary project management framework proposed by the author. It cannot be objectively fact-checked as 'true' or 'false' in a factual sense. Nevertheless, the methodology is sound and reflects standard agile and pilot-testing principles used in software engineering and AI deployment. Establishing baselines (punkt odniesienia), defining safety boundaries (granica bezpieczeństwa), and iterative testing are widely recognized as essential steps for responsible AI integration.",
+          "sources": [
+            "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier",
+            "https://mitsloan.mit.edu/ideas-made-to-matter/how-to-build-a-successful-ai-pilot-program"
+          ]
+        },
+        {
+          "item": "Stwierdzenie: 'Dobre wdrożenie nie polega na tym, aby system zrobił jak najwięcej samodzielnie. Ma pomóc ludziom podejmować lepsze decyzje i zostawić im możliwość zatrzymania błędu.'",
+          "is_accurate": true,
+          "explanation": "This is a subjective opinion and philosophical stance on AI implementation, making it impossible to verify as a hard fact. However, it accurately reflects the widely accepted paradigm of 'Augmented Intelligence' (Intelligence Augmentation), which emphasizes that AI should be designed to enhance human decision-making rather than replace it entirely. Responsible AI guidelines globally stress the importance of human oversight and the ability to intercept errors.",
+          "sources": [
+            "https://www.ibm.com/topics/augmented-intelligence",
+            "https://www.weforum.org/agenda/2024/01/ai-human-in-the-loop-decision-making/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

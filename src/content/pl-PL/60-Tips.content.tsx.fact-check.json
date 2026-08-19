@@ -1,0 +1,34 @@
+{
+  "updatedAt": "2026-08-19T17:30:26.477Z",
+  "hash": "8d0d90e0",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Wispr Flow i Superwhisper to narzędzia służące do dyktowania tekstu (np. notatek lub e-maili).",
+          "is_accurate": true,
+          "explanation": "Zarówno Wispr Flow, jak i Superwhisper to rzeczywiste aplikacje oparte na sztucznej inteligencji, które służą do zamiany mowy na tekst (voice-to-text) i dyktowania na komputerach (np. Mac). Są one powszechnie używane do szybkiego tworzenia notatek, e-maili i innych tekstów za pomocą głosu.",
+          "sources": [
+            "https://www.flowvoice.ai/",
+            "https://superwhisper.com/"
+          ]
+        },
+        {
+          "item": "Gamma to narzędzie, w którym można przygotować prezentację na podstawie tekstu (np. transkryptu).",
+          "is_accurate": true,
+          "explanation": "Gamma (Gamma App) to popularne narzędzie oparte na sztucznej inteligencji, które służy do automatycznego generowania prezentacji, dokumentów i stron internetowych na podstawie dostarczonego tekstu, promptów lub notatek.",
+          "sources": [
+            "https://gamma.app/"
+          ]
+        },
+        {
+          "item": "Większość tekstu w pliku (wskazówki, prompty AI, procedury wdrożeniowe, pytania kontrolne)",
+          "is_accurate": true,
+          "explanation": "Pozostała część tekstu to zbiór subiektywnych dobrych praktyk, instrukcji (promptów) dla modeli AI oraz metodologii biznesowych (np. 4-tygodniowy plan wdrożenia). Ze względu na ich instruktażowy i doradczy charakter, nie stanowią one obiektywnych faktów naukowych, historycznych ani statystycznych podlegających ścisłej weryfikacji, jednak są spójne z powszechnie uznawanymi standardami pracy z generatywną sztuczną inteligencją.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "updatedAt": "2026-08-19T17:16:18.478Z",
+  "hash": "3ae97358",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "ChatGPT, Claude, Gemini czy Microsoft Copilot pomagają analizować tekst, obrazy, arkusze i rozmowy.",
+          "is_accurate": true,
+          "explanation": "Zarówno ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google), jak i Microsoft Copilot to zaawansowane, multimodalne modele językowe (LLM). Posiadają one udokumentowane funkcje analizy tekstu, rozpoznawania obrazów (np. GPT-4V, Claude 3 Vision), pracy z arkuszami kalkulacyjnymi (np. Advanced Data Analysis w ChatGPT, integracja Copilota z programem Excel) oraz analizy konwersacji głosowych i tekstowych.",
+          "sources": [
+            "https://openai.com/chatgpt",
+            "https://www.anthropic.com/claude",
+            "https://deepmind.google/technologies/gemini/",
+            "https://copilot.microsoft.com/"
+          ]
+        },
+        {
+          "item": "Tryby takie jak Deep Research oraz Perplexity skracają zbieranie materiału z wielu stron.",
+          "is_accurate": true,
+          "explanation": "Perplexity to wyszukiwarka oparta na sztucznej inteligencji, która syntetyzuje informacje z wielu źródeł internetowych w czasie rzeczywistym. 'Deep Research' to funkcja wprowadzona m.in. przez OpenAI oraz Google (w Gemini), która pozwala modelowi na autonomiczne, wieloetapowe przeszukiwanie internetu w celu zebrania i podsumowania obszernych materiałów z wielu stron.",
+          "sources": [
+            "https://www.perplexity.ai/",
+            "https://openai.com/index/introducing-deep-research/"
+          ]
+        },
+        {
+          "item": "Sales Navigator, Apollo, Clay i podobne usługi zbierają sygnały o firmach oraz osobach.",
+          "is_accurate": true,
+          "explanation": "LinkedIn Sales Navigator, Apollo.io oraz Clay.com to powszechnie znane platformy B2B typu 'sales intelligence' oraz 'data enrichment'. Służą one do agregowania danych kontaktowych, informacji o zatrudnieniu, wielkości firm oraz tzw. sygnałów zakupowych (intent data) z różnych źródeł w celu wsparcia procesów sprzedażowych.",
+          "sources": [
+            "https://business.linkedin.com/sales-solutions/sales-navigator",
+            "https://www.apollo.io/",
+            "https://www.clay.com/"
+          ]
+        },
+        {
+          "item": "Salesforce, HubSpot, Dynamics i systemy branżowe podsumowują historię, sugerują następne działanie i uzupełniają rekordy (przy użyciu AI).",
+          "is_accurate": true,
+          "explanation": "Wiodące systemy CRM wdrożyły natywne funkcje sztucznej inteligencji. Salesforce oferuje 'Einstein AI', HubSpot posiada 'Breeze AI' (wcześniej Content Assistant/ChatSpot), a Microsoft Dynamics 365 wykorzystuje 'Copilot'. Narzędzia te automatycznie podsumowują interakcje z klientami, sugerują kolejne kroki (Next Best Action) i pomagają w uzupełnianiu brakujących danych w rekordach CRM.",
+          "sources": [
+            "https://www.salesforce.com/artificial-intelligence/",
+            "https://www.hubspot.com/products/artificial-intelligence",
+            "https://dynamics.microsoft.com/en-us/ai/copilot/"
+          ]
+        },
+        {
+          "item": "Gong, Clari, Fathom, Fireflies i funkcje spotkań zamieniają rozmowę w zapis, notatkę i wskazówki dla menedżera.",
+          "is_accurate": true,
+          "explanation": "Wymienione narzędzia należą do kategorii 'Conversation Intelligence' oraz asystentów spotkań AI. Gong.io i Clari (poprzez Clari Copilot) analizują rozmowy sprzedażowe, dostarczając transkrypcje i wskazówki coachingowe dla menedżerów. Fathom i Fireflies.ai to popularne boty dołączające do spotkań wideo, które automatycznie generują transkrypcje, podsumowania i notatki.",
+          "sources": [
+            "https://www.gong.io/",
+            "https://www.clari.com/products/copilot/",
+            "https://fathom.video/",
+            "https://fireflies.ai/"
+          ]
+        },
+        {
+          "item": "Make, Zapier, n8n oraz funkcje wbudowane w inne programy przekazują dane między skrzynką, CRM i modelem AI.",
+          "is_accurate": true,
+          "explanation": "Zapier, Make (dawniej Integromat) oraz n8n to wiodące platformy iPaaS (Integration Platform as a Service) służące do automatyzacji przepływów pracy (workflow automation). Pozwalają one na łączenie interfejsów API różnych aplikacji, w tym skrzynek pocztowych, systemów CRM oraz modeli AI (np. OpenAI API), umożliwiając bezkodowe przekazywanie danych między nimi.",
+          "sources": [
+            "https://zapier.com/",
+            "https://www.make.com/",
+            "https://n8n.io/"
+          ]
+        },
+        {
+          "item": "Canva, Gamma, generatory obrazu i aplikacje z AI pomagają tworzyć prezentacje, grafiki i demonstracje.",
+          "is_accurate": true,
+          "explanation": "Canva zintegrowała pakiet 'Magic Studio', który wykorzystuje AI do generowania obrazów i tworzenia projektów graficznych. Gamma (gamma.app) to popularne narzędzie oparte na sztucznej inteligencji, które automatycznie generuje całe prezentacje, dokumenty i strony internetowe na podstawie krótkich opisów tekstowych.",
+          "sources": [
+            "https://www.canva.com/magic-studio/",
+            "https://gamma.app/"
+          ]
+        },
+        {
+          "item": "Wispr Flow, Superwhisper to narzędzia do dyktowania zamiast pisania.",
+          "is_accurate": true,
+          "explanation": "Wispr Flow oraz Superwhisper to rzeczywiste aplikacje desktopowe (głównie na system macOS) wykorzystujące zaawansowane modele rozpoznawania mowy (często oparte na technologii Whisper od OpenAI) do precyzyjnego dyktowania tekstu we wszystkich aplikacjach systemowych, zastępując tradycyjne pisanie na klawiaturze.",
+          "sources": [
+            "https://www.flow.wispr.ai/",
+            "https://superwhisper.com/"
+          ]
+        },
+        {
+          "item": "Opus Clip to narzędzie do redystrybucji treści.",
+          "is_accurate": true,
+          "explanation": "Opus Clip (opus.pro) to popularne narzędzie oparte na generatywnej sztucznej inteligencji, które służy do redystrybucji (repurposing) treści wideo. Automatycznie analizuje długie materiały wideo i wycina z nich najbardziej angażujące, krótkie klipy (Shorts, Reels, TikToks) z dodanymi napisami.",
+          "sources": [
+            "https://www.opus.pro/"
+          ]
+        },
+        {
+          "item": "GigaSell.AI to platforma z agentami AI do obsługi procesu od kontaktu do oczekiwanego wyniku.",
+          "is_accurate": false,
+          "explanation": "Nie udało się zweryfikować istnienia powszechnie znanej, globalnej platformy o nazwie 'GigaSell.AI' w głównych bazach narzędzi technologicznych i startupów. Może to być bardzo niszowe, lokalne rozwiązanie, nowo powstały startup lub fikcyjna nazwa użyta przez autora w celach demonstracyjnych. Choć kategoria 'platform z agentami AI' istnieje, samo narzędzie o tej nazwie nie jest szeroko udokumentowane.",
+          "sources": [
+            "Brak wiarygodnych źródeł potwierdzających istnienie i popularność platformy GigaSell.AI na rynku globalnym."
+          ]
+        },
+        {
+          "item": "RAG pochodzi od angielskiego „retrieval-augmented generation”.",
+          "is_accurate": true,
+          "explanation": "RAG to powszechnie używany w inżynierii sztucznej inteligencji akronim oznaczający 'Retrieval-Augmented Generation'. Jest to technika optymalizacji modeli językowych, która polega na wyszukiwaniu informacji w zewnętrznej bazie wiedzy (retrieval) i dołączaniu ich do promptu przed wygenerowaniem odpowiedzi przez model (generation), co znacząco redukuje halucynacje.",
+          "sources": [
+            "https://research.ibm.com/blog/retrieval-augmented-generation-RAG",
+            "https://aws.amazon.com/what-is/retrieval-augmented-generation/"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

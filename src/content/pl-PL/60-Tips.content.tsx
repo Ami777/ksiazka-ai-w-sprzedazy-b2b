@@ -138,7 +138,7 @@ Nie twórz ogólnego streszczenia. Przy każdej ważnej informacji wskaż orygin
         <Tips title="Od copilota do automatu" tips={[
             'Tydzień 1: człowiek ręcznie używa AI i opisuje poprawki.',
             'Tydzień 2: system automatycznie pobiera wejście, ale nie wykonuje akcji.',
-            'Tydzień 3: niskiego ryzyka wyniki trafiają do kolejki zatwierdzenia.',
+            'Tydzień 3: wyniki niskiego ryzyka trafiają do kolejki do zatwierdzenia.',
             'Tydzień 4: automatyzuj tylko grupy przypadków, które przekroczyły próg jakości i mają bezpieczną ścieżkę zastępczą.',
             'Przeglądaj losową próbkę także wtedy, gdy raport nie pokazuje problemów.',
             'Zachowuj możliwość szybkiego powrotu do ostatniej dobrej wersji.',
@@ -169,7 +169,7 @@ Przy każdym tygodniu podaj właściciela, miernik jakości, warunek przejścia 
             ]}
             data={[
                 {question: 'Czy wynik da się obiektywnie ocenić?', action: 'Zbuduj rubrykę i przykłady.'},
-                {question: 'Czy błąd jest wykrywalny przed skutkiem?', action: 'Zostaw zatwierdzenie człowieka.'},
+                {question: 'Czy błąd jest wykrywalny przed skutkiem?', action: 'Zostaw zatwierdzenie przez człowieka.'},
                 {question: 'Czy akcja jest odwracalna?', action: 'Dodaj kolejkę, opóźnienie lub tryb szkicu.'},
                 {question: 'Czy mamy prawo użyć danych i kanału?', action: 'Zatrzymaj proces i przeprowadź analizę prawną.'},
                 {question: 'Czy znamy wynik dotychczasowej pracy i granicę bezpieczeństwa?', action: 'Najpierw zmierz proces wykonywany ręcznie.'},

@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2026-08-19T17:14:37.579Z",
+  "hash": "8924c34",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Stan wiedzy i prawa zweryfikowany na 10 sierpnia 2026 r.",
+          "is_accurate": false,
+          "explanation": "The date provided (August 10, 2026) is in the future. It is impossible to verify the state of knowledge and law for a date that has not yet occurred. This is likely a placeholder or a typo.",
+          "sources": []
+        },
+        {
+          "item": "© 2026 Autorzy.",
+          "is_accurate": false,
+          "explanation": "The copyright year is listed as 2026, which is in the future. This is likely a placeholder for a future publication.",
+          "sources": []
+        },
+        {
+          "item": "AI w sprzedaży B2B. Od pojedynczego polecenia dla AI do bezpiecznego procesu, który da się zmierzyć",
+          "is_accurate": true,
+          "explanation": "This is the title and subtitle of the publication. It is a subjective statement of the book's theme and purpose, not a verifiable factual claim.",
+          "sources": []
+        },
+        {
+          "item": "Nazwy produktów i znaki towarowe należą do ich właścicieli. Ta publikacja służy celom edukacyjnym. Nie jest poradą prawną...",
+          "is_accurate": true,
+          "explanation": "These are standard legal and educational disclaimers rather than empirical factual claims. They accurately reflect standard publishing liability protections.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

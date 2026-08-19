@@ -1,0 +1,26 @@
+{
+  "updatedAt": "2026-08-19T17:34:09.982Z",
+  "hash": "4bf93930",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Badanie internetowe: 1250 specjalistów sprzedaży B2B ze średnich i dużych firm w sześciu państwach. Źródło: LinkedIn i Ipsos, „ROI of AI”, 2025. Wyniki: 88% używa AI co najmniej raz w tygodniu, 56% używa AI codziennie.",
+          "is_accurate": false,
+          "explanation": "Nie znaleziono publicznie dostępnego raportu o nazwie „ROI of AI” wydanego przez LinkedIn i Ipsos w 2025 roku, który zawierałby dokładnie te statystyki (88% używa AI co najmniej raz w tygodniu, 56% codziennie na próbie 1250 specjalistów B2B). LinkedIn opublikował raport „State of Sales Report” (często we współpracy z Ipsos), a także raporty dotyczące AI (np. „Work Trend Index” we współpracy z Microsoftem), jednak dane z najnowszych dostępnych raportów (2023/2024) wskazują inne liczby (np. raport State of Sales 2024 podaje, że około 50-60% sprzedawców używa narzędzi AI, a inne badania wskazują na rosnącą adopcję, ale nie pasują dokładnie do podanych tu liczb i tytułu z 2025 roku). Ponieważ rok 2025 dopiero się rozpoczął (lub jest to data z przyszłości w kontekście pisania książki), dane te mogą pochodzić z nieopublikowanego jeszcze badania, materiałów wewnętrznych, lub zostały wygenerowane jako przykład (placeholder) na potrzeby makiety/książki. Bez dostępu do tego konkretnego, opublikowanego raportu z 2025 roku, roszczenie to należy uznać za niezweryfikowane/nieścisłe w oparciu o aktualnie dostępne publiczne źródła.",
+          "sources": [
+            "https://www.linkedin.com/business/sales/state-of-sales",
+            "https://www.microsoft.com/en-us/worklab/work-trend-index"
+          ]
+        },
+        {
+          "item": "Praktyczna pętla wdrożenia (Cel, Kontekst, Wykonanie, Bramka, Pomiar), Cykl próby (Problem, Przypuszczenie, Mała próba, Ocena, Decyzja), Macierz ryzyka (Niski/Wysoki wpływ błędu vs Łatwo/Trudno wykryć) oraz inne opisy procesów (np. AutonomousAcquisitionFlow).",
+          "is_accurate": true,
+          "explanation": "Te fragmenty tekstu nie zawierają weryfikowalnych twierdzeń faktycznych, danych historycznych ani statystyk. Są to autorskie ramy metodologiczne (frameworki), modele koncepcyjne, instrukcje i dobre praktyki dotyczące wdrażania sztucznej inteligencji w procesach sprzedaży. Jako takie, mają charakter subiektywny i instruktażowy, a nie obiektywnie mierzalny, w związku z czym nie podlegają tradycyjnemu sprawdzaniu faktów (fact-checkingowi). Z punktu widzenia logiki biznesowej i zarządzania projektami IT są one jednak spójne z powszechnie uznawanymi praktykami (np. cykl PDCA, zarządzanie ryzykiem).",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

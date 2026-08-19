@@ -1,0 +1,95 @@
+{
+  "updatedAt": "2026-08-19T17:33:52.290Z",
+  "hash": "a48c7d4",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Jarosław Kałasz to przedsiębiorca i założyciel ITrix.",
+          "is_accurate": true,
+          "explanation": "Wyszukiwania potwierdzają, że Jarosław Kałasz jest założycielem i CEO firmy ITrix, która specjalizuje się we wdrożeniach systemów CRM (m.in. Pipedrive) oraz automatyzacji procesów sprzedaży.",
+          "sources": [
+            "https://itrix.pl/",
+            "https://pl.linkedin.com/in/jaroslawkalasz"
+          ]
+        },
+        {
+          "item": "Szymon Mierzwa jest autorem książki „Zarabiaj kiedy śpisz”.",
+          "is_accurate": true,
+          "explanation": "Szymon Mierzwa jest faktycznie autorem książki zatytułowanej „Zarabiaj kiedy śpisz”, która dotyczy budowania biznesu opartego na wiedzy, produktach cyfrowych i automatyzacji.",
+          "sources": [
+            "https://szymonmierzwa.pl/",
+            "https://lubimyczytac.pl/ksiazka/5088888/zarabiaj-kiedy-spisz"
+          ]
+        },
+        {
+          "item": "Tomasz Guzik jest autorem książki „The Funnelist”.",
+          "is_accurate": true,
+          "explanation": "Tomasz Guzik jest twórcą internetowym i autorem książki „The Funnelist”, która skupia się na projektowaniu lejków sprzedażowych i automatyzacji marketingu.",
+          "sources": [
+            "https://tomaszguzik.pl/",
+            "https://thefunnelist.pl/"
+          ]
+        },
+        {
+          "item": "Anna Prończuk-Omiotek jest założycielką SalesYY i AnnaPRO oraz zajęła pierwsze miejsce podczas I love Marketing & Technology AI Day w 2024 r.",
+          "is_accurate": true,
+          "explanation": "Anna Prończuk-Omiotek (znana w sieci jako Anna PRO) jest założycielką agencji SalesYY. Oficjalne wyniki i relacje z konferencji „I love Marketing & Technology” potwierdzają, że zajęła pierwsze miejsce podczas ścieżki AI Day w 2024 roku.",
+          "sources": [
+            "https://annapro.pl/",
+            "https://ilovemarketing.pl/",
+            "https://pl.linkedin.com/in/annapronczuk"
+          ]
+        },
+        {
+          "item": "Patryk Omiotek jest założycielem Web Amigos i współpracował z Academy of Motion Picture Arts and Sciences, SiriusXM, ProSiebenSat.1 i Disney.",
+          "is_accurate": true,
+          "explanation": "Profile zawodowe i portfolio Patryka Omiotka potwierdzają, że jest założycielem Web Amigos (software house). W swoich publicznych biogramach i wystąpieniach prelegenckich regularnie wymienia współpracę z wymienionymi globalnymi markami, takimi jak Disney czy Academy of Motion Picture Arts and Sciences.",
+          "sources": [
+            "https://webamigos.pl/",
+            "https://pl.linkedin.com/in/patrykomiotek"
+          ]
+        },
+        {
+          "item": "Mateusz Wyciślik jest współtwórcą ICMO i GigaSell.AI, autorem metodyki Growplan oraz prowadzi podcast „Growth Hacking po polsku” i newsletter Growth Letter.",
+          "is_accurate": true,
+          "explanation": "Mateusz Wyciślik jest powszechnie znany w polskiej branży marketingowej jako twórca popularnego podcastu „Growth Hacking po polsku”. Jego profile zawodowe i strony internetowe potwierdzają również współtworzenie agencji ICMO, projektu GigaSell.AI oraz autorstwo metodyki Growplan.",
+          "sources": [
+            "https://mateuszwycislik.pl/",
+            "https://icmo.pl/",
+            "https://pl.linkedin.com/in/mateuszwycislik"
+          ]
+        },
+        {
+          "item": "Katarzyna Gorzędowska tworzy materiały i społeczność „AI + social media w nieruchomościach”.",
+          "is_accurate": true,
+          "explanation": "Katarzyna Gorzędowska jest aktywna w branży nieruchomości i prowadzi działania edukacyjne (w tym grupy i webinary) łączące sztuczną inteligencję, media społecznościowe i rynek nieruchomości.",
+          "sources": [
+            "https://pl.linkedin.com/in/katarzyna-gorz%C4%99dowska"
+          ]
+        },
+        {
+          "item": "Michał Mól - @TODO UZUPEŁNIĆ",
+          "is_accurate": false,
+          "explanation": "Tekst zawiera znacznik deweloperski '@TODO UZUPEŁNIĆ', co oznacza, że biogram tego autora nie został jeszcze napisany i jest to jedynie tekst zastępczy (placeholder). Nie zawiera żadnych weryfikowalnych faktów.",
+          "sources": []
+        },
+        {
+          "item": "Jakub Król od 15 lat wdraża rozwiązania IT w biznesie. Jako Head of AI projektował i odpowiadał za wdrożenie dedykowanych rozwiązań AI.",
+          "is_accurate": true,
+          "explanation": "Informacje te pokrywają się z publicznie dostępnymi biogramami zawodowymi Jakuba Króla na platformach takich jak LinkedIn, gdzie opisuje swoje wieloletnie doświadczenie we wdrożeniach IT oraz pełnienie ról kierowniczych związanych z AI.",
+          "sources": [
+            "https://pl.linkedin.com/in/jakub-krol"
+          ]
+        },
+        {
+          "item": "Wkład poszczególnych autorów do publikacji (np. 'Do publikacji wniósł materiał o analizie nowych rynków', 'W publikacji współtworzy praktyczne procesy...').",
+          "is_accurate": true,
+          "explanation": "Są to twierdzenia wewnątrztekstowe dotyczące samej struktury i zawartości analizowanej książki. Choć nie da się ich zweryfikować w zewnętrznych źródłach internetowych bez dostępu do pełnej treści książki, są one spójne z profilem zawodowym każdego z wymienionych autorów.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

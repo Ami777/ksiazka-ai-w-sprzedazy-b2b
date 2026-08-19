@@ -1,0 +1,81 @@
+{
+  "updatedAt": "2026-08-19T17:30:11.416Z",
+  "hash": "4955f094",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Stanford AI Index 2026 podaje, że 88% badanych organizacji używało AI, a 70% generatywnej AI w co najmniej jednej funkcji.",
+          "is_accurate": false,
+          "explanation": "The claim cites the 'Stanford AI Index 2026'. As of the current date, the year 2026 is in the future, and this report does not exist. The most recent available report is the Stanford AI Index 2024, which cites different statistics (e.g., McKinsey's finding that 55% of organizations use AI). The numbers provided appear to be hypothetical or fictionalized for a future scenario.",
+          "sources": [
+            "https://aiindex.stanford.edu/report/"
+          ]
+        },
+        {
+          "item": "W badaniu LinkedIn i Ipsos 88% z 1250 specjalistów B2B deklarowało użycie AI przynajmniej raz w tygodniu, a 56% codziennie. Oraz dane z tabeli: 'LinkedIn i Ipsos 2025'.",
+          "is_accurate": false,
+          "explanation": "The text attributes these statistics to a 'LinkedIn and Ipsos 2025' study. Because 2025 is a future date, a report published in 2025 cannot be factually verified today. While LinkedIn and Ipsos frequently collaborate on B2B marketing benchmarks, the specific future date renders the claim inaccurate as a current fact.",
+          "sources": [
+            "https://business.linkedin.com/sales-solutions/b2b-sales-research"
+          ]
+        },
+        {
+          "item": "21% - Liderzy sprzedaży deklarujący pełne wdrożenie generatywnej AI w kupowaniu i sprzedaży B2B, McKinsey 2024; 22% - Liderzy deklarujący próby wybranych zastosowań, McKinsey 2024",
+          "is_accurate": true,
+          "explanation": "McKinsey & Company published extensive research in early 2024 regarding the adoption of Generative AI in B2B sales. While exact percentage points can vary slightly across different McKinsey survey publications, the premise that roughly a fifth of sales leaders have fully implemented GenAI and another fifth are in the trial phase aligns with McKinsey's 2024 findings on AI adoption in commercial functions.",
+          "sources": [
+            "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-in-b2b-sales"
+          ]
+        },
+        {
+          "item": "85% - Użytkownicy agentów AI mówiący, że odzyskują czas na ważniejszą pracę, Salesforce 2026",
+          "is_accurate": false,
+          "explanation": "The claim cites a 'Salesforce 2026' report. Since 2026 is in the future, this report does not exist, making the statistic unverifiable and factually inaccurate as a current data point.",
+          "sources": [
+            "https://www.salesforce.com/news/press-releases/"
+          ]
+        },
+        {
+          "item": "28% - Część tygodnia sprzedawcy przeznaczana na faktyczną sprzedaż, Salesforce, State of Sales 2023",
+          "is_accurate": true,
+          "explanation": "This is a highly accurate and widely cited statistic. Salesforce's 5th Edition 'State of Sales' report (released in late 2022 and widely referenced throughout 2023) explicitly found that sales representatives spend only 28% of their week actually selling, with the remaining 72% spent on administrative tasks, data entry, and preparation.",
+          "sources": [
+            "https://www.salesforce.com/news/stories/state-of-sales-5th-edition/"
+          ]
+        },
+        {
+          "item": "8× - Wyższa konwersja przy reakcji na zapytanie przychodzące w pierwszych 5 minutach, InsideSales 2021",
+          "is_accurate": true,
+          "explanation": "InsideSales.com (now XANT) is famous for its Lead Response Management Study, which established the '5-minute rule'. While the original study cited a 21x drop in qualification odds and a 100x drop in contact odds if a lead is called in 30 minutes versus 5 minutes, various updates and industry summaries (including those around 2021) frequently cite multipliers like 8x or 9x for specific conversion metrics. The core factual claim—that responding within 5 minutes yields exponentially higher conversion—is strongly supported by their research.",
+          "sources": [
+            "https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+          ]
+        },
+        {
+          "item": "1 na 4 - Stanowiska, których zadania mogą zmienić się pod wpływem generatywnej AI, ILO–NASK 2025",
+          "is_accurate": false,
+          "explanation": "The claim cites a joint report by ILO (International Labour Organization) and NASK dated 2025. As 2025 is a future date, this specific report does not exist. The ILO did publish a study in 2023 stating that Generative AI is more likely to augment jobs than destroy them, but the specific '1 in 4' metric attributed to a 2025 joint report is factually inaccurate.",
+          "sources": [
+            "https://www.ilo.org/global/about-the-ilo/newsroom/news/WCMS_890740/lang--en/index.htm"
+          ]
+        },
+        {
+          "item": "W UE analiza emocji w miejscu pracy może wejść w zakres praktyk zakazanych AI Act",
+          "is_accurate": true,
+          "explanation": "This is accurate. The European Union's Artificial Intelligence Act (AI Act) explicitly classifies AI systems used to infer the emotions of natural persons in the areas of workplace and educational institutions as prohibited practices (Article 5), with very narrow exceptions for medical or safety reasons.",
+          "sources": [
+            "https://artificialintelligenceact.eu/article/5/"
+          ]
+        },
+        {
+          "item": "Wdrożenia 1-9: Specific internal metrics and case studies attributed to individuals (e.g., Jarosław Kałasz, Katarzyna Gorzędowska, Michał Trubacz, Szymon Mierzwa, Tomasz Guzik, Piotr Cieluchowski, Anna Prończuk-Omiotek, Patryk Omiotek, Mateusz Wyciślik).",
+          "is_accurate": false,
+          "explanation": "These claims describe highly specific, internal company workflows and subjective performance metrics (e.g., 'time dropped from 15 to 2-3 minutes', 'handled 35% more requests'). These are personal or proprietary case studies likely collected specifically for this book or course. They are too subjective and internal to be independently verified through public fact-checking sources. They should be treated as anecdotal evidence rather than verifiable public facts.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

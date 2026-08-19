@@ -58,7 +58,7 @@ const Content = () => (
         <AuthorProfile name="Jarosław Kałasz" image="/authors/jaroslaw-kalasz.png">
             Przedsiębiorca i założyciel ITrix. Pomaga firmom porządkować sprzedaż przez automatyzację procesów,
             wdrożenia CRM i cyfryzację operacji. W publikacji współtworzy praktyczne procesy wyszukiwania klientów oraz
-            procesu rozmowa → zapis → CRM → wiadomość podsumowująca.
+            proces rozmowa → zapis → CRM → wiadomość podsumowująca.
         </AuthorProfile>
 
         <AuthorProfile name="Katarzyna Gorzędowska" image="/authors/katarzyna-gorzedowska.png" breakBefore>
@@ -115,7 +115,7 @@ const Content = () => (
             Praktyk wzrostu z ponad dziesięcioletnim doświadczeniem, współtwórca ICMO i GigaSell.AI oraz autor
             metodyki Growplan. Od kilku lat prowadzi podcast „Growth Hacking po polsku” i newsletter Growth Letter.
             Do publikacji wniósł mapę praktycznych zastosowań AI w pozyskiwaniu kontaktów i sprzedaży B2B, w tym pełny
-            proces rozmowa rozpoznająca potrzeby → zapis → raport o odbiorcy → wstępnie uzupełniony kwestionariusz → pokaz rozwiązania.
+            proces: rozmowa rozpoznająca potrzeby → zapis → raport o odbiorcy → wstępnie uzupełniony kwestionariusz → pokaz rozwiązania.
         </AuthorProfile>
     </Chapter>
 )

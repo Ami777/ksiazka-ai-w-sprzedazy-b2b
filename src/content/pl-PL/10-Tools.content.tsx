@@ -52,7 +52,7 @@ const Content = () => (
             {title: 'Bazy firm i uzupełnianie danych', description: <>Sales Navigator, Apollo, Clay i podobne usługi zbierają sygnały o firmach oraz osobach. Pomagają uzupełnić brakujące stanowisko czy wielkość firmy, lecz dane mogą być stare, sklejone z kilku osób albo zebrane w celu, który nie pasuje do Twojego użycia. Ustal pochodzenie, datę i legalny cel każdego ważnego pola.</>, pb: true},
             {title: 'CRM z funkcjami AI', description: <>Salesforce, HubSpot, Dynamics i systemy branżowe podsumowują historię, sugerują następne działanie i uzupełniają rekordy. Znają kontekst procesu, bo pracują blisko danych sprzedażowych. To również ryzyko. Błędny numer, nieaktualny etap albo pomylona osoba mogą zostać automatycznie zapisane jako oficjalna wersja informacji i potem wpłynąć na raporty oraz kolejne działania.</>},
             {title: 'Analiza rozmów', description: <>Gong, Clari, Fathom, Fireflies i funkcje spotkań zamieniają rozmowę w zapis, notatkę i wskazówki dla menedżera. Słabe nagranie, branżowe nazwy i kilku mówiących naraz obniżają jakość zapisu. Przed nagrywaniem ustal sposób poinformowania uczestników, podstawę prawną, czas przechowywania oraz osoby z dostępem.</>},
-            {title: 'Automatyzacja i agenci AI', description: <>Make, Zapier, n8n oraz funkcje wbudowane w inne programy przekazują dane między skrzynką, CRM i modelem AI. Najpierw uruchom prostą, stałą kolejność kroków. Dopiero później pozwól AI wybierać dalsze działanie, i tylko tam, gdzie człowiek może zobaczyć podstawę decyzji, zatrzymać proces oraz naprawić błąd.</>, pb: true},
+            {title: 'Automatyzacja i agenci AI', description: <>Make, Zapier, n8n oraz funkcje wbudowane w inne programy przekazują dane między skrzynką, systemem CRM i modelem AI. Najpierw uruchom prostą, stałą kolejność kroków. Dopiero później pozwól AI wybierać dalsze działanie i tylko tam, gdzie człowiek może zobaczyć podstawę decyzji, zatrzymać proces oraz naprawić błąd.</>, pb: true},
             {title: 'Tworzenie materiałów', description: <>Canva, Gamma, generatory obrazu i aplikacje z AI pomagają tworzyć prezentacje, grafiki i demonstracje. Bez aktualnych danych mogą jednak powtórzyć starą cenę, nieistniejącą funkcję albo niespójną obietnicę. Zasady marki powinny obejmować paletę, typografię, sposób użycia obrazów, zatwierdzone przykłady i listę zakazanych sformułowań, a nie tylko jedno długie polecenie.</>},
         ]}/>
         <h2 className="toc">Dwanaście zastosowań z warsztatu handlowca</h2>
@@ -83,7 +83,7 @@ const Content = () => (
             ]}
         />
         <Sidenote>
-            Narzędzia natywne w CRM lub poczcie mają wygodny dostęp do historii, lecz ten sam dostęp zwiększa ryzyko.
+            Narzędzia natywne w CRM-ie lub poczcie mają wygodny dostęp do historii, lecz ten sam dostęp zwiększa ryzyko.
             Uprawnienia powinny odpowiadać konkretnemu zadaniu, a nie całemu kontu użytkownika „na wszelki wypadek”.
         </Sidenote>
         <PB/>
@@ -96,7 +96,7 @@ const Content = () => (
         </Txt>
         <Sidenote>
             Nie wybieraj modelu na podstawie jednego efektownego polecenia. Zbuduj zestaw 20–50 reprezentatywnych
-            przypadków: łatwych, granicznych, brakujących danych i celowo mylących. Porównaj jakość, koszt, czas,
+            przypadków: łatwych, granicznych, z brakującymi danymi i celowo mylących. Porównaj jakość, koszt, czas,
             stabilność oraz zachowanie po odmowie.
         </Sidenote>
         <h2 className="toc">Karta wyboru narzędzia</h2>

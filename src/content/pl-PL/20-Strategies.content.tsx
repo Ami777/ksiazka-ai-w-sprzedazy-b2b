@@ -54,7 +54,7 @@ const Content = () => (
                 {header: 'Przykład wyniku', accessor: 'result'},
             ]}
             data={[
-                {layer: 'Obserwacja', question: 'Co zmieniło się w rynku, koncie lub rozmowie?', result: 'Nowy dostawca płatności, ruch ceny, nieobecny interesariusz'},
+                {layer: 'Obserwacja', question: 'Co zmieniło się na rynku, koncie lub w rozmowie?', result: 'Nowy dostawca płatności, ruch ceny, nieobecny interesariusz'},
                 {layer: 'Interpretacja', question: 'Co może to znaczyć i z jaką pewnością?', result: 'Hipoteza szansy albo ryzyka z dowodami'},
                 {layer: 'Decyzja', question: 'Co robimy teraz, później albo wcale?', result: 'Priorytet firmy, alarm, pytanie, decyzja o dalszej pracy albo zakończeniu'},
                 {layer: 'Działanie', question: 'Jaki krok jest dozwolony i odwracalny?', result: 'Szkic, zadanie w CRM, eskalacja do właściciela'},
@@ -81,7 +81,7 @@ const Content = () => (
             prompt={`Przygotuj hipotezę rozmowy z firmą [FIRMA] dla rozwiązania [ROZWIĄZANIE].
 
 Zasady:
-- użyj wyłącznie źródeł opublikowanych w ostatnich 18 miesiącach, chyba że starsze jest nadal obowiązującym dokumentem;
+- użyj wyłącznie źródeł opublikowanych w ostatnich 18 miesiącach, chyba że starsze źródło jest nadal obowiązującym dokumentem;
 - oddziel FAKTY, WNIOSKI i PYTANIA;
 - przy każdym fakcie podaj link i datę;
 - nie zgaduj przychodów, technologii, problemów ani danych osobowych;
@@ -184,7 +184,7 @@ Na końcu zaproponuj decyzję: rozwijać szansę / uzupełnić dane / zakończy�
         <h2 className="toc">Strategia autonomii</h2>
         <Txt className="justify">
             Zaczynaj od trybu szkicu. Następnie pozwól AI proponować klasyfikacje i pola CRM. Automatyczne wykonanie
-            włącz dopiero tam, gdzie błędy są tanie, wykrywalne i odwracalne. Wysoką autonomię rezerwuj dla procesu z
+            włącz dopiero tam, gdzie błędy są tanie, wykrywalne i odwracalne. Wysoką autonomię rezerwuj dla procesu ze
             stałym nadzorem, limitami, oznaczaniem wersji i procedurą zatrzymania. <HL>Kontrola człowieka ma sens tylko wtedy,
             gdy człowiek ma czas, kompetencję i informację potrzebną do realnego zakwestionowania wyniku</HL>.
         </Txt>

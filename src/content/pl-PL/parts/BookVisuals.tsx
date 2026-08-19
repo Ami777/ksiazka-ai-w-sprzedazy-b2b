@@ -87,7 +87,7 @@ export const ExperimentCycle = () => {
 export const ProcessOverview = () => {
     const steps = [
         ['1', 'Sytuacja', 'Co dziś zabiera czas albo obniża jakość?'],
-        ['2', 'Dane wejściowe', 'Jakich informacji potrzebuje człowiek i AI?'],
+        ['2', 'Dane wejściowe', 'Jakich informacji potrzebują człowiek i AI?'],
         ['3', 'Praca', 'Które kroki wykonuje człowiek, a które system?'],
         ['4', 'Kontrola', 'Kto sprawdza wynik i kiedy zatrzymuje proces?'],
         ['5', 'Wynik', 'Po czym poznamy, że nowy sposób działa lepiej?'],
@@ -114,7 +114,7 @@ export const ProcessOverview = () => {
 export const ImplementationPath = () => {
     const stages = [
         ['Przed zmianą', 'Jak zespół pracował i gdzie tracił czas lub jakość?'],
-        ['Zmiana', 'Co dokładnie przejęła AI, automat i człowiek?'],
+        ['Zmiana', 'Jak podzielono pracę między AI, automat i człowieka?'],
         ['Kontrola', 'Jak sprawdzano błędy, źródła i wyjątki?'],
         ['Wynik', 'Co zmierzono, w jakim czasie i na jakiej grupie?'],
         ['Wniosek', 'Co można przenieść do innej firmy, a czego nie?'],

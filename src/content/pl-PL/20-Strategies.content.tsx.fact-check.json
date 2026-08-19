@@ -1,0 +1,35 @@
+{
+  "updatedAt": "2026-08-19T17:17:07.231Z",
+  "hash": "5065cd38",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "ICP to skrót od angielskiego „Ideal Customer Profile”, czyli profilu idealnego klienta.",
+          "is_accurate": true,
+          "explanation": "The acronym ICP is universally recognized in B2B sales and marketing as standing for 'Ideal Customer Profile'. It refers to a categorical description of a company or organization that would benefit the most from a product or service, and is a standard industry term.",
+          "sources": [
+            "https://www.gartner.com/en/information-technology/glossary/ideal-customer-profile-icp",
+            "https://business.linkedin.com/marketing-solutions/b2b-marketing-strategy/ideal-customer-profile"
+          ]
+        },
+        {
+          "item": "Zakup B2B jest decyzją grupową. LinkedIn w materiale z 2024 r. wskazywał średnio ponad 11 osób w procesie, podczas gdy sprzedawca był połączony zwykle z jedną lub dwiema.",
+          "is_accurate": true,
+          "explanation": "This claim aligns with recent B2B sales research. LinkedIn's State of Sales reports and Deep Sales research (2023-2024) emphasize the 'multithreading gap', noting that B2B buying committees have grown significantly (often cited between 9 to 11+ stakeholders depending on the deal size), yet sales professionals typically only manage to connect with 1 or 2 of these individuals. Other major research firms like Forrester also corroborate this, citing average buying groups of 11-17 people for complex B2B purchases.",
+          "sources": [
+            "https://business.linkedin.com/sales-solutions/b2b-sales-strategy/multithreading",
+            "https://www.forrester.com/blogs/the-new-b2b-buying-process/"
+          ]
+        },
+        {
+          "item": "Business strategies, AI implementation frameworks, and sales methodologies (e.g., 'Strategia zaczyna się od ograniczenia', 'Automatyzuj decyzję, nie tylko czynność', qualification criteria, personalization levels).",
+          "is_accurate": true,
+          "explanation": "The vast majority of the provided text consists of prescriptive business strategies, best practices for B2B sales, and AI implementation frameworks. Statements such as 'Strategy starts with a constraint' (which echoes Goldratt's Theory of Constraints) or the proposed qualification criteria are subjective methodologies, professional opinions, and design principles rather than objectively verifiable empirical facts. While they align with established business theories and represent sound professional advice, they are inherently subjective and cannot be strictly fact-checked for absolute empirical truth. The author explicitly acknowledges this nature in the text (e.g., 'To zasada projektowa, nie stała naukowa').",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

@@ -20,7 +20,7 @@ const Content = () => (
         <Sidenote>
             <strong>Ważne:</strong> GigaSell.AI jest oprogramowaniem wydawcy książki, dlatego nie traktuj tego rozdziału
             jak niezależnej recenzji produktu. To konkretny przykład architektury pełnego procesu; jego możliwości i
-            zabezpieczenia zawsze zweryfikuj w aktualnej dokumentacji, umowie i małej próbie.
+            zabezpieczenia zawsze zweryfikuj w aktualnej dokumentacji i umowie oraz podczas małej próby.
         </Sidenote>
 
         <h2 className="toc">„Pełna” nie znaczy „bez człowieka”</h2>
@@ -41,13 +41,13 @@ const Content = () => (
         <Txt className="justify">
             Osobny generator tekstu może skrócić pisanie, lecz nie naprawi złej listy, braku wiedzy, opóźnionej reakcji
             ani zgubionej wiadomości po spotkaniu. W badaniu InsideSales z 2021 r. na ponad 55 mln aktywności i 5,7 mln
-            zapytań przychodzących konwersja była osiem razy wyższa przy pierwszej próbie kontaktu w ciągu pięciu minut niż później,
-            do 24 godzin. Tej liczby nie należy przenosić na zimny kontakt. Przy zapytaniach przychodzących pokazuje ona, że
+            zapytań przychodzących konwersja była osiem razy wyższa przy pierwszej próbie kontaktu w ciągu pięciu minut niż przy
+            próbach podejmowanych od piątej minuty do 24 godzin od zapytania. Tej liczby nie należy przenosić na zimny kontakt. Przy zapytaniach przychodzących pokazuje ona, że
             liczą się zarówno jakość, jak i czas reakcji.
         </Txt>
         <Txt className="justify">
             Z kolei McKinsey opisał w 2025 r. anonimową firmę przemysłową, która po połączeniu ponad dziesięciu źródeł,
-            priorytetyzacji szans i generowania propozycji wartości uzyskała 40% wyższą konwersję oraz 30% szybszą
+            priorytetyzacji szans i wygenerowaniu propozycji wartości uzyskała 40% wyższą konwersję oraz 30% szybszą
             obsługę potencjalnych klientów. To studium przypadku firmy doradczej, nie uniwersalny punkt odniesienia. Wynik pojawił
             się po połączeniu danych, decyzji i działania, a nie po dodaniu samego interfejsu czatu.
         </Txt>
@@ -81,10 +81,10 @@ const Content = () => (
             data={[
                 {system: 'Wyszukiwanie i porządkowanie publicznych sygnałów', human: 'Zatwierdzenie źródeł, profilu klienta i wykluczeń', condition: 'Pochodzenie i data przy każdym fakcie'},
                 {system: 'Proponowanie segmentu i kąta rozmowy', human: 'Odpowiedzialność za strategię i obietnicę', condition: 'Hipoteza jest widoczna jako hipoteza'},
-                {system: 'Tworzenie oraz planowanie komunikacji', human: 'Decyzję o legalności kanału i uruchomieniu', condition: 'Zgody, limity, rezygnacje z kontaktu i audyt'},
+                {system: 'Tworzenie oraz planowanie komunikacji', human: 'Decyzja o legalności kanału i uruchomieniu', condition: 'Zgody, limity, rezygnacje z kontaktu i audyt'},
                 {system: 'Odpowiedzi na typowe pytania z bazy wiedzy', human: 'Wyjątki, negocjacje i zobowiązania', condition: 'Cytowane źródło i próg eskalacji'},
-                {system: 'Klasyfikację intencji i następny krok', human: 'Rozstrzygnięcie niejednoznacznego dopasowania', condition: 'Dowód, poziom pewności i możliwość zmiany decyzji'},
-                {system: 'Logowanie oraz aktualizację zatwierdzonych pól', human: 'Właścicielstwo relacji i jakości CRM', condition: 'Zmiana widoczna przed nadpisaniem'},
+                {system: 'Klasyfikacja intencji i następny krok', human: 'Rozstrzygnięcie niejednoznacznego dopasowania', condition: 'Dowód, poziom pewności i możliwość zmiany decyzji'},
+                {system: 'Logowanie oraz aktualizacja zatwierdzonych pól', human: 'Właścicielstwo relacji i jakości CRM', condition: 'Zmiana widoczna przed nadpisaniem'},
             ]}
         />
 
@@ -146,7 +146,7 @@ const Content = () => (
             Pełnej automatyzacji nie oceniaj pytaniem „ile osób zastąpi?”. Sprawdź, czy system szybciej rozpoznaje
             właściwy moment, prowadzi spójny dialog, zatrzymuje się przy niepewności i przekazuje handlowcowi lepiej
             przygotowaną relację. Jeśli nie potrafisz tego pokazać na porównywalnej grupie, masz efektowny pokaz, ale
-            jeszcze nie działający system pozyskiwania klientów.
+            jeszcze niedziałający system pozyskiwania klientów.
         </Txt>
     </Chapter>
 )

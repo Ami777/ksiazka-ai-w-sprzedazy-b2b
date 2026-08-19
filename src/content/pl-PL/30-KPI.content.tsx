@@ -36,7 +36,7 @@ const Content = () => (
                 {layer: 'Przebieg pracy', question: 'Czy praca jest szybsza i stabilna?', metrics: 'typowy czas, czas trudnych przypadków, błędy, ponowienia, przekazania człowiekowi'},
                 {layer: 'Sprzedaż', question: 'Czy rośnie liczba wartościowych rozmów i decyzji?', metrics: 'pozytywne odpowiedzi, zakwalifikowane szanse, wygrane, długość cyklu'},
                 {layer: 'Koszt', question: 'Czy korzyść przewyższa pełny koszt?', metrics: 'koszt zatwierdzonego wyniku, koszt utraconej szansy, czas zwrotu'},
-                {layer: 'Ryzyko', question: 'Czy nie płacimy reputacją albo naruszeniem prawa?', metrics: 'skargi, rezygnacje, incydenty, wysyłki bez uprawnienia'},
+                {layer: 'Ryzyko', question: 'Czy nie płacimy reputacją albo naruszeniem prawa?', metrics: 'skargi, rezygnacje, incydenty, wysyłki bez uprawnień'},
             ]}
         />
 
@@ -64,7 +64,7 @@ const Content = () => (
             ]}
             data={[
                 {kind: 'Źle', definition: '„AI poprawi odpowiedzi i oszczędzi czas.”', reason: 'Nie wiadomo, co jest odpowiedzią, jaki czas mierzymy ani z czym porównujemy.'},
-                {kind: 'Dobrze', definition: '„W sierpniu w grupie 200 podobnych firm porównamy nowy i dotychczasowy sposób. Zmierzymy pozytywne odpowiedzi, czas kontroli szkicu i skargi.”', reason: 'Są grupa, okres, porównanie, wynik jakościowy i granica bezpieczeństwa.'},
+                {kind: 'Dobrze', definition: '„W sierpniu w grupie 200 podobnych firm porównamy nowy i dotychczasowy sposób. Zmierzymy pozytywne odpowiedzi, czas kontroli szkicu i skargi.”', reason: 'Wskazano grupę, okres, porównanie, wynik jakościowy i granicę bezpieczeństwa.'},
             ]}
         />
 

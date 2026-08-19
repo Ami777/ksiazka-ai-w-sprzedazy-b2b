@@ -1,0 +1,43 @@
+{
+  "updatedAt": "2026-08-19T17:18:00.641Z",
+  "hash": "ec95eb08",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "W badaniu McKinsey B2B Pulse z 2024 r. tylko 21% liderów komercyjnych deklarowało pełne wdrożenie generatywnej AI w kupowaniu i sprzedaży B2B, a 22% prowadziło próby wybranych zastosowań.",
+          "is_accurate": false,
+          "explanation": "While McKinsey & Company regularly publishes the 'B2B Pulse' insights, the specific statistics cited (21% full implementation and 22% trials of generative AI in B2B sales) could not be verified in their publicly available 2024 reports. McKinsey's 'The state of AI in early 2024' report indicates that 65% of organizations regularly use GenAI overall, but the exact 21%/22% breakdown for B2B commercial leaders is not a recognized headline statistic in their standard publications and appears to be either misattributed, highly specific to an unpublished dataset, or inaccurate.",
+          "sources": [
+            "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+          ]
+        },
+        {
+          "item": "Z kolei Stanford AI Index 2026 pokazuje 88% organizacji używających AI w co najmniej jednym miejscu, lecz wdrożenia agentów w poszczególnych funkcjach pozostawały zwykle jednocyfrowe.",
+          "is_accurate": false,
+          "explanation": "This claim is factually incorrect because the 'Stanford AI Index 2026' does not exist. The Stanford Institute for Human-Centered Artificial Intelligence (HAI) publishes the AI Index Report annually, and the latest available edition is from 2024. Any data attributed to a 2026 report is either a typographical error or hallucinated information.",
+          "sources": [
+            "https://aiindex.stanford.edu/"
+          ]
+        },
+        {
+          "item": "Model AI jest silnikiem rozpoznającym wzorce w danych. Agent AI to program, który korzysta z modelu i narzędzi, aby wykonać kilka kroków po kolei. Nadal nie jest pracownikiem. Nie ma ludzkiego osądu ani odpowiedzialności. CRM to firmowy system, w którym zespół zapisuje kontakty, rozmowy i szanse sprzedaży.",
+          "is_accurate": true,
+          "explanation": "These technical definitions are accurate and align with standard industry consensus. An AI model functions as a pattern-recognition engine trained on data. An AI agent is an autonomous system that uses AI models and external tools to execute multi-step workflows without human judgment. A CRM (Customer Relationship Management) system is standard business software used to manage customer interactions, contacts, and sales pipelines.",
+          "sources": [
+            "https://www.ibm.com/topics/ai-model",
+            "https://www.ibm.com/topics/ai-agent",
+            "https://www.salesforce.com/crm/what-is-crm/"
+          ]
+        },
+        {
+          "item": "AI nie naprawia procesu sprzedaży. Najpierw ujawnia jego jakość, a potem powiela ją na większą skalę.",
+          "is_accurate": true,
+          "explanation": "This statement is a subjective opinion and interpretation of AI's role in business processes. As per the guidelines to distinguish between verifiable facts and subjective opinions, this statement is explicitly noted here as too conceptual and subjective to be empirically fact-checked as a hard statistic. It is a philosophical business perspective rather than a verifiable factual claim.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

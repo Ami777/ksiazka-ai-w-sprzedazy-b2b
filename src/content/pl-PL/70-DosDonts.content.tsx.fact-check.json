@@ -1,0 +1,42 @@
+{
+  "updatedAt": "2026-08-19T17:31:03.864Z",
+  "hash": "d1ce6554",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Ujawniaj kontakt z AI, gdy wymaga tego prawo lub kontekst.",
+          "is_accurate": true,
+          "explanation": "The statement correctly implies that there are legal frameworks requiring the disclosure of AI interactions. The European Union's AI Act (Article 50) mandates transparency obligations for AI systems intended to interact with natural persons. Similarly, laws like California's BOT Act (SB-1001) require bots to disclose their artificial identity.",
+          "sources": [
+            "https://artificialintelligenceact.eu/article/50/",
+            "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180SB1001"
+          ]
+        },
+        {
+          "item": "Nie rób: Zakładaj, że wersja darmowa i firmowa mają te same zasady.",
+          "is_accurate": true,
+          "explanation": "The text advises against assuming that free and enterprise versions of AI tools share the same terms of service. This is accurate. For instance, OpenAI's privacy policy explicitly states that user content from free tiers may be used to train their models, whereas data processed through their Enterprise plans or API is excluded from model training by default.",
+          "sources": [
+            "https://openai.com/enterprise-privacy/"
+          ]
+        },
+        {
+          "item": "Nie używaj rozpoznawania emocji do oceny handlowców.",
+          "is_accurate": true,
+          "explanation": "While presented as a business guideline, this aligns with strict legal frameworks. The European Union's AI Act explicitly prohibits the use of AI systems for emotion recognition in the workplace, classifying them as an unacceptable risk.",
+          "sources": [
+            "https://artificialintelligenceact.eu/article/5/"
+          ]
+        },
+        {
+          "item": "Zasady biznesowe, antywzorce i wytyczne (np. 'Zacznij od problemu', 'Odmowa jest funkcją jakości').",
+          "is_accurate": true,
+          "explanation": "The vast majority of the text consists of subjective business guidelines, methodological best practices, and anti-patterns for AI implementation. As per the instructions, these statements are too subjective and methodological to be strictly fact-checked for objective truth, though they align with general industry consensus on responsible AI governance.",
+          "sources": []
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

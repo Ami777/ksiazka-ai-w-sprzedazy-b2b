@@ -1,0 +1,99 @@
+{
+  "updatedAt": "2026-08-19T17:32:01.940Z",
+  "hash": "6dec236c",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Ten rozdział odzwierciedla stan zweryfikowany 10 sierpnia 2026 r. (...) AI Omnibus, który wszedł w życie 27 lipca 2026 r., zmienił część obowiązków i harmonogram systemów wysokiego ryzyka.",
+          "is_accurate": false,
+          "explanation": "The text references a future date (August 10, 2026) and a non-existent legal act called 'AI Omnibus' entering into force on July 27, 2026. As of current knowledge, there is no 'AI Omnibus' directive or regulation that amends the EU AI Act. The EU AI Act (Regulation 2024/1689) entered into force on August 1, 2024. This appears to be a fictional or speculative future scenario created by the author.",
+          "sources": [
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+          ]
+        },
+        {
+          "item": "Prawnie uzasadniony interes z art. 6 ust. 1 lit. f nie jest hasłem. Wymaga testu celu, niezbędności i równowagi.",
+          "is_accurate": true,
+          "explanation": "Article 6(1)(f) of the GDPR allows processing if it is necessary for the purposes of the legitimate interests pursued by the controller or by a third party. Relying on this basis requires a three-part test: the purpose test (identifying a legitimate interest), the necessity test (processing is necessary to achieve it), and the balancing test (the individual's interests and rights do not override the legitimate interest).",
+          "sources": [
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679"
+          ]
+        },
+        {
+          "item": "EDPB w Opinii 28/2024 podkreśla, że anonimowość modelu ocenia się indywidualnie. Model jest anonimowy tylko wtedy, gdy identyfikacja osób z danych treningowych i wydobycie ich danych przez zapytania są bardzo mało prawdopodobne.",
+          "is_accurate": false,
+          "explanation": "There is no widely recognized 'Opinion 28/2024' by the European Data Protection Board (EDPB) specifically addressing the anonymity of AI models in this manner. The EDPB did release a report from the ChatGPT Taskforce in May 2024 discussing data processing, but it is not numbered 'Opinion 28/2024'. The specific citation appears to be fabricated or incorrect.",
+          "sources": [
+            "https://edpb.europa.eu/our-work-tools/consistency-findings/opinions_en"
+          ]
+        },
+        {
+          "item": "Punktowa ocena firmy nie zawsze uruchamia art. 22 RODO. Jednak gdy wynik odnosi się do osoby i stanowi podstawę decyzji wyłącznie automatycznej wywołującej skutki prawne lub podobnie istotne, potrzebna jest odrębna analiza ograniczeń, wyjątków i zabezpieczeń.",
+          "is_accurate": true,
+          "explanation": "Article 22 of the GDPR applies to decisions based solely on automated processing, including profiling, which produces legal effects concerning the data subject or similarly significantly affects them. Evaluating a legal entity does not trigger GDPR, but if the evaluation relates to a natural person and meets the criteria of Article 22, specific restrictions and safeguards apply.",
+          "sources": [
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679"
+          ]
+        },
+        {
+          "item": "Ocena skutków dla ochrony danych (DPIA) jest wymagana, gdy rodzaj przetwarzania prawdopodobnie powoduje wysokie ryzyko dla praw i wolności.",
+          "is_accurate": true,
+          "explanation": "This is a direct reflection of Article 35(1) of the GDPR, which states that where a type of processing is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall, prior to the processing, carry out an assessment of the impact of the envisaged processing operations on the protection of personal data (DPIA).",
+          "sources": [
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679"
+          ]
+        },
+        {
+          "item": "AI Act: Data stosowania - 2 lutego 2025: Zaczęły obowiązywać zakazane praktyki i wymóg wspierania kompetencji personelu w zakresie AI.",
+          "is_accurate": true,
+          "explanation": "The EU AI Act (Regulation 2024/1689) entered into force on August 1, 2024. According to Article 113, the prohibitions on AI practices (Title II) and the obligations regarding AI literacy (Article 4) apply 6 months after entry into force, which corresponds exactly to February 2, 2025.",
+          "sources": [
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+          ]
+        },
+        {
+          "item": "AI Act: Data stosowania - 2 sierpnia 2025: Zasady zarządzania i obowiązki dostawców modeli ogólnego przeznaczenia.",
+          "is_accurate": true,
+          "explanation": "According to Article 113 of the AI Act, the rules for general-purpose AI models (Title VIII, Chapter 1 and 2) apply 12 months after the entry into force of the Regulation, which is August 2, 2025.",
+          "sources": [
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+          ]
+        },
+        {
+          "item": "AI Act: Data stosowania - 2 grudnia 2027: Systemy wysokiego ryzyka z obszarów wskazanych w załączniku III.",
+          "is_accurate": false,
+          "explanation": "According to Article 113 of the AI Act, the rules for high-risk AI systems listed in Annex III apply 24 months after entry into force. Since the Act entered into force on August 1, 2024, this date is August 2, 2026, not December 2, 2027.",
+          "sources": [
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+          ]
+        },
+        {
+          "item": "AI Act: Data stosowania - 2 sierpnia 2028: Systemy wysokiego ryzyka wbudowane w produkty regulowane wskazane w załączniku I.",
+          "is_accurate": false,
+          "explanation": "According to Article 113 of the AI Act, the rules for high-risk AI systems that are intended to be used as safety components of products covered by the Union harmonization legislation listed in Annex I apply 36 months after entry into force. This date is August 2, 2027, not August 2, 2028.",
+          "sources": [
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+          ]
+        },
+        {
+          "item": "AI Act zakazuje między innymi określonych manipulacyjnych lub zwodniczych technik powodujących znaczącą szkodę. Dla zarządzania sprzedażą szczególnie istotny jest zakaz używania systemów rozpoznawania emocji w miejscu pracy, z wąskimi wyjątkami medycznymi i bezpieczeństwa.",
+          "is_accurate": true,
+          "explanation": "Article 5 of the AI Act explicitly prohibits AI systems that deploy subliminal, manipulative, or deceptive techniques causing significant harm. Article 5(1)(f) specifically prohibits AI systems used to infer emotions of natural persons in the areas of workplace and education institutions, except for medical or safety reasons.",
+          "sources": [
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+          ]
+        },
+        {
+          "item": "AutoQr url='https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=pl' refInfo='AI Act — tekst rozporządzenia w EUR-Lex'",
+          "is_accurate": true,
+          "explanation": "The provided URL correctly points to the official text of the EU AI Act (Regulation (EU) 2024/1689) on the EUR-Lex portal in Polish.",
+          "sources": [
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=pl"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "updatedAt": "2026-08-19T17:32:48.671Z",
+  "hash": "34092a34",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "Salesforce w raporcie z 2023 r. szacował, że sprzedawcy przeznaczali na faktyczną sprzedaż 28% tygodnia. (Salesforce in a 2023 report estimated that salespeople spent 28% of their week on actual selling.)",
+          "is_accurate": true,
+          "explanation": "This claim is accurate. In the 5th edition of the \"State of Sales\" report published by Salesforce (released in late 2022 and widely cited throughout 2023), the data showed that sales professionals spend only 28% of their time actually selling, with the rest of their time consumed by administrative tasks, deal management, and data entry. This was a drop from 34% in their 2018 report.",
+          "sources": [
+            "https://www.salesforce.com/news/stories/state-of-sales-report-2022/",
+            "https://www.salesforce.com/resources/research-reports/state-of-sales/"
+          ]
+        },
+        {
+          "item": "W badaniu InsideSales z 2021 r. na ponad 55 mln aktywności i 5,7 mln zapytań przychodzących konwersja była osiem razy wyższa przy pierwszej próbie kontaktu w ciągu pięciu minut niż później, do 24 godzin. (In a 2021 InsideSales study on over 55 million activities and 5.7 million inbound inquiries, conversion was eight times higher when contacted within 5 minutes compared to up to 24 hours.)",
+          "is_accurate": false,
+          "explanation": "This specific claim cannot be verified and contains inaccurate attributions. InsideSales.com (which rebranded to XANT in 2019 and was subsequently acquired in 2021) is famous for its original 'Lead Response Management Study' (published in collaboration with Dr. James Oldroyd around 2007/2011). That famous study analyzed 1.25 million leads and found a 21x drop in qualification odds if contacted after 30 minutes versus 5 minutes. There is no public record of a 2021 InsideSales study analyzing exactly '55 million activities and 5.7 million inbound inquiries' with an '8 times higher' conversion metric. The core premise (speed to lead is critical) is an industry standard, but the specific statistics and year cited here appear to be conflated or fabricated.",
+          "sources": [
+            "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+            "https://www.leadresponsemanagement.org/lrm_study"
+          ]
+        },
+        {
+          "item": "McKinsey opisał w 2025 r. anonimową firmę przemysłową, która po połączeniu ponad dziesięciu źródeł, priorytetyzacji szans i generowania propozycji wartości uzyskała 40% wyższą konwersję oraz 30% szybszą obsługę potencjalnych klientów. (McKinsey described in 2025 an anonymous industrial company that achieved 40% higher conversion and 30% faster handling using AI.)",
+          "is_accurate": false,
+          "explanation": "This claim could not be verified and appears to be inaccurate or a fictionalized placeholder. While McKinsey & Company frequently publishes reports on the impact of Generative AI in B2B sales (such as their 2023 and 2024 reports noting significant productivity and revenue uplifts), there is no publicly available 2025 McKinsey case study matching these exact metrics (40% higher conversion, 30% faster handling, combining over 10 sources for an industrial company).",
+          "sources": [
+            "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-powered-marketing-and-sales-reach-new-heights-with-generative-ai"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}

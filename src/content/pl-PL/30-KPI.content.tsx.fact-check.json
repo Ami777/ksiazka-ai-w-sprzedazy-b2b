@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-08-19T17:28:29.322Z",
+  "hash": "39ef7c5c",
+  "data": {
+    "obj": {
+      "factCheckResults": [
+        {
+          "item": "KPI to skrót od angielskiego „Key Performance Indicator”.",
+          "is_accurate": true,
+          "explanation": "KPI is indeed an acronym for Key Performance Indicator, which translates to kluczowy wskaźnik efektywności (lub miernik wyniku) in Polish. It is a widely used business metric.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Performance_indicator"
+          ]
+        },
+        {
+          "item": "Analiza InsideSales z 2021 r. objęła ponad 55 mln aktywności, 5,7 mln zapytań przychodzących i ponad 400 firm. Współczynnik konwersji był osiem razy wyższy, gdy pierwszą próbę kontaktu podjęto w ciągu pięciu minut, niż gdy zrobiono to później, do 24 godzin.",
+          "is_accurate": false,
+          "explanation": "The famous Lead Response Management Study by InsideSales.com (in partnership with Dr. James Oldroyd) which established the '5-minute rule' was originally published in 2007 and updated in 2011, not 2021. The original study analyzed 3 years of data, including 15,000 unique leads and 100,000 call attempts. Later updates and whitepapers by InsideSales (which rebranded to XANT in 2019) did analyze larger datasets (e.g., their State of Sales reports or updated Lead Response reports), but the specific claim that conversion/contact rates are significantly higher (often cited as 8x, 10x, or 21x depending on the exact metric like qualification vs. contact) within the first 5 minutes originates from the older foundational studies, not a 2021 analysis. Furthermore, InsideSales rebranded to XANT in 2019, making a 2021 publication under the name 'InsideSales' unlikely.",
+          "sources": [
+            "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+            "https://www.leadresponsemanagement.org/lrm_study"
+          ]
+        }
+      ]
+    },
+    "grounding": null
+  }
+}
