@@ -81,7 +81,7 @@ const Content = () => (
             prompt={`Przygotuj hipotezę rozmowy z firmą [FIRMA] dla rozwiązania [ROZWIĄZANIE].
 
 Zasady:
-- użyj wyłącznie źródeł opublikowanych w ostatnich 18 miesiącach, chyba że starsze źródło jest nadal obowiązującym dokumentem;
+- użyj wyłącznie źródeł opublikowanych w ostatnich 18 miesiącach, chyba że starsze jest nadal obowiązującym dokumentem;
 - oddziel FAKTY, WNIOSKI i PYTANIA;
 - przy każdym fakcie podaj link i datę;
 - nie zgaduj przychodów, technologii, problemów ani danych osobowych;
