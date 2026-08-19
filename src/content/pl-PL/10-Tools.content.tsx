@@ -12,7 +12,7 @@ const Content = () => (
     <Chapter
         intro={{
             title: 'Narzędzia',
-            subtitle: 'Buduj stack wokół zadań i danych, nie wokół logo dostawcy.',
+            subtitle: 'Wybieraj narzędzia wokół zadań i danych, nie wokół logo dostawcy.',
         }}
         colorSchema={{accent: '#0f4c5c', textOnAccent: '#ffffff', lightBg: '#dff3f5'}}
     >
@@ -30,23 +30,30 @@ const Content = () => (
                 {header: 'Pytanie kontrolne', accessor: 'gate'},
             ]}
             data={[
-                {layer: 'Dane', job: 'Pozyskanie i wzbogacenie informacji', examples: 'CRM, Sales Intelligence, enrichment, formularze', gate: 'Czy mamy prawo i cel, aby te dane przetwarzać?'},
+                {layer: 'Dane', job: 'Pozyskanie i uzupełnienie informacji', examples: 'CRM, bazy firm i kontaktów, formularze', gate: 'Czy mamy prawo i cel, aby te dane przetwarzać?'},
                 {layer: 'Pamięć', job: 'Udostępnienie wiedzy firmowej', examples: 'Baza wiedzy, wyszukiwanie semantyczne, dokumenty', gate: 'Czy źródła mają właściciela, wersję i datę?'},
-                {layer: 'Rozumowanie', job: 'Analiza, synteza i generowanie', examples: 'LLM, multimodalny asystent, klasyfikator', gate: 'Czy zadanie ma testowalną definicję jakości?'},
+                {layer: 'Analiza', job: 'Analiza, łączenie informacji i tworzenie treści', examples: 'Model językowy, asystent analizujący tekst i obraz, klasyfikator', gate: 'Czy zadanie ma sprawdzalną definicję jakości?'},
                 {layer: 'Sterowanie procesem', job: 'Przekazywanie danych i uruchamianie kroków', examples: 'Make, Zapier, n8n, procesy CRM', gate: 'Co się stanie po błędzie lub duplikacie?'},
-                {layer: 'Kanał', job: 'Kontakt i praca handlowca', examples: 'E-mail, telefon, LinkedIn, wideokonferencja', gate: 'Czy mamy zgodę, właściwy kanał i transparentność?'},
-                {layer: 'Pomiar', job: 'Ocena jakości i wyniku', examples: 'CRM, BI, eksperymenty, audyt rozmów', gate: 'Czy widzimy mianownik, koszt i punkt odniesienia?'},
+                {layer: 'Kanał', job: 'Kontakt i praca handlowca', examples: 'E-mail, telefon, LinkedIn, wideokonferencja', gate: 'Czy mamy zgodę, właściwy kanał i przejrzyste zasady kontaktu?'},
+                {layer: 'Pomiar', job: 'Ocena jakości i wyniku', examples: 'CRM, raporty zarządcze, próby porównawcze, audyt rozmów', gate: 'Czy widzimy liczbę wszystkich przypadków, koszt i punkt odniesienia?'},
             ]}
         />
         <h2 className="toc">Siedem rodzin narzędzi</h2>
+        <Txt className="justify">
+            Każda z poniższych grup może przyspieszyć pracę, ale żadna nie poprawi sama danych wejściowych. Jeżeli w
+            CRM są stare kontakty, proces sprzedaży opisuje nieaktualny sposób działania, a wiedza o ofercie leży w
+            kilku sprzecznych plikach, AI szybciej przetworzy właśnie ten bałagan. Może też nadać błędnej odpowiedzi
+            przekonujący ton. Przed zakupem narzędzia ustal więc, skąd bierze ono informacje, kto je aktualizuje i jak
+            pracownik rozpozna niepewny wynik.
+        </Txt>
         <NumberedList items={[
-            {title: 'Asystenci ogólnego przeznaczenia', description: <>ChatGPT, Claude, Gemini czy Microsoft Copilot pomagają analizować tekst, obrazy, arkusze i rozmowy. Są dobrym laboratorium promptów. Wersja konsumencka i firmowa mogą mieć inne zasady retencji, treningu oraz administracji — sprawdzaj konkretny plan, nie tylko markę.</>},
-            {title: 'Research z wyszukiwaniem i cytowaniami', description: <>Deep Research, Perplexity i podobne tryby skracają zebranie materiału. Ich odpowiedź jest mapą tropów, nie dowodem. Otwórz źródło, sprawdź datę, próbę i to, czy cytat wspiera zdanie.</>},
-            {title: 'Sales intelligence i enrichment', description: <>Sales Navigator, Apollo, Clay i inne usługi porządkują sygnały o kontach i osobach. Największym ryzykiem jest traktowanie „dostępne publicznie” jako synonimu „wolno dowolnie użyć”. Ustal pochodzenie, aktualność i dopuszczalny cel danych.</>},
-            {title: 'CRM z funkcjami AI', description: <>Salesforce, HubSpot, Dynamics i systemy branżowe potrafią podsumowywać, sugerować kolejne działania i uzupełniać rekordy. Przewagą jest kontekst procesu; wadą może być automatyczne utrwalenie błędu w systemie referencyjnym.</>},
-            {title: 'Conversation intelligence', description: <>Gong, Clari, Fathom, Fireflies i funkcje spotkań zamieniają rozmowę w transkrypt, notatkę i sygnały jakości. Przed nagrywaniem ustal informowanie uczestników, podstawę prawną, retencję i dostęp.</>},
-            {title: 'Automatyzacja i agenci', description: <>Make, Zapier, n8n oraz automatyzacje natywne łączą skrzynkę, CRM i modele. Zaczynaj od procesu deterministycznego, a decyzje probabilistyczne dodawaj tam, gdzie istnieje bramka i ślad audytowy.</>},
-            {title: 'Tworzenie materiałów', description: <>Canva, Gamma, generatory obrazu i aplikacje budowane z AI pomagają tworzyć prezentacje, karuzele i demo. System marki powinien przechowywać paletę, typografię, zasady obrazów i zatwierdzone wzorce, nie tylko jeden „magiczny prompt”.</>},
+            {title: 'Asystenci ogólnego przeznaczenia', description: <>ChatGPT, Claude, Gemini czy Microsoft Copilot pomagają analizować tekst, obrazy, arkusze i rozmowy. To dobre miejsce do ręcznego sprawdzenia pomysłu przed budową automatyzacji. Wynik zależy od przekazanych materiałów. Jeżeli pracownik wklei stary cennik, asystent nie wie, że istnieje nowszy. Wersja prywatna i firmowa mogą też inaczej przechowywać dane, dlatego sprawdzaj konkretny plan.</>},
+            {title: 'Wyszukiwanie i analiza źródeł', description: <>Tryby takie jak Deep Research oraz Perplexity skracają zbieranie materiału z wielu stron. Ich odpowiedź jest listą tropów, a nie gotowym dowodem. Program może połączyć aktualny raport ze starą stroną albo źle odczytać tabelę. Otwórz najważniejsze źródła, sprawdź datę i upewnij się, że naprawdę potwierdzają wniosek.</>},
+            {title: 'Bazy firm i uzupełnianie danych', description: <>Sales Navigator, Apollo, Clay i podobne usługi zbierają sygnały o firmach oraz osobach. Pomagają uzupełnić brakujące stanowisko czy wielkość firmy, lecz dane mogą być stare, sklejone z kilku osób albo zebrane w celu, który nie pasuje do Twojego użycia. Ustal pochodzenie, datę i legalny cel każdego ważnego pola.</>, pb: true},
+            {title: 'CRM z funkcjami AI', description: <>Salesforce, HubSpot, Dynamics i systemy branżowe podsumowują historię, sugerują następne działanie i uzupełniają rekordy. Znają kontekst procesu, bo pracują blisko danych sprzedażowych. To również ryzyko. Błędny numer, nieaktualny etap albo pomylona osoba mogą zostać automatycznie zapisane jako oficjalna wersja informacji i potem wpłynąć na raporty oraz kolejne działania.</>},
+            {title: 'Analiza rozmów', description: <>Gong, Clari, Fathom, Fireflies i funkcje spotkań zamieniają rozmowę w zapis, notatkę i wskazówki dla menedżera. Słabe nagranie, branżowe nazwy i kilku mówiących naraz obniżają jakość zapisu. Przed nagrywaniem ustal sposób poinformowania uczestników, podstawę prawną, czas przechowywania oraz osoby z dostępem.</>},
+            {title: 'Automatyzacja i agenci AI', description: <>Make, Zapier, n8n oraz funkcje wbudowane w inne programy przekazują dane między skrzynką, CRM i modelem AI. Najpierw uruchom prostą, stałą kolejność kroków. Dopiero później pozwól AI wybierać dalsze działanie, i tylko tam, gdzie człowiek może zobaczyć podstawę decyzji, zatrzymać proces oraz naprawić błąd.</>, pb: true},
+            {title: 'Tworzenie materiałów', description: <>Canva, Gamma, generatory obrazu i aplikacje z AI pomagają tworzyć prezentacje, grafiki i demonstracje. Bez aktualnych danych mogą jednak powtórzyć starą cenę, nieistniejącą funkcję albo niespójną obietnicę. Zasady marki powinny obejmować paletę, typografię, sposób użycia obrazów, zatwierdzone przykłady i listę zakazanych sformułowań, a nie tylko jedno długie polecenie.</>},
         ]}/>
         <h2 className="toc">Dwanaście zastosowań z warsztatu handlowca</h2>
         <Txt className="justify">
@@ -61,18 +68,18 @@ const Content = () => (
                 {header: 'Bramka jakości', accessor: 'gate'},
             ]}
             data={[
-                {use: '1. Deep research rynku i konta', tools: 'ChatGPT, Gemini, Perplexity', gate: 'Otwórz źródła; oddziel fakty od syntezy.'},
-                {use: '2. Enrichment kont i kontaktów', tools: 'Wyszukiwarki, strony firm, Sales Intelligence', gate: 'Sprawdź pochodzenie, aktualność i legalny cel.'},
+                {use: '1. Pogłębiona analiza rynku i konta', tools: 'ChatGPT, Gemini, Perplexity', gate: 'Otwórz źródła; oddziel fakty od wniosków.'},
+                {use: '2. Uzupełnianie danych firm i kontaktów', tools: 'Wyszukiwarki, strony firm, bazy firm i kontaktów', gate: 'Sprawdź pochodzenie, aktualność i legalny cel.'},
                 {use: '3. Transkrypcja i analiza rozmowy', tools: 'Fireflies, Fathom, funkcje spotkań', gate: 'Poinformuj uczestników; oceń jakość transkryptu.'},
                 {use: '4. Spersonalizowana oferta', tools: 'Asystent z szablonami, cenami i transkryptem', gate: 'Zatwierdź liczby, zakres i zobowiązania.'},
-                {use: '5. Podsumowanie historii w CRM', tools: 'HubSpot i inne CRM z AI', gate: 'Pokaż źródło rekomendacji i nie nadpisuj bez kontroli.'},
-                {use: '6. Analiza długiego wątku e-mail', tools: 'Gmail z Gemini i podobne copilots', gate: 'Potwierdź dokumenty, terminy i odbiorców.'},
-                {use: '7. Coach sprzedażowy', tools: 'Agent z rubryką i transkryptami', gate: 'Kalibruj z managerem; oceniaj zachowania, nie emocje.'},
+                {use: '5. Podsumowanie historii w CRM', tools: 'HubSpot i inne systemy CRM z AI', gate: 'Pokaż źródło zalecenia i nie nadpisuj bez kontroli.'},
+                {use: '6. Analiza długiego wątku e-mail', tools: 'Gmail z Gemini i podobni asystenci', gate: 'Potwierdź dokumenty, terminy i odbiorców.'},
+                {use: '7. Wsparcie menedżera sprzedaży', tools: 'Agent AI z kryteriami i zapisami rozmów', gate: 'Porównaj ocenę z oceną menedżera; oceniaj zachowania, nie emocje.'},
                 {use: '8. Dyktowanie zamiast pisania', tools: 'Wispr Flow, Superwhisper', gate: 'Przejrzyj nazwy, liczby i dane poufne przed wysłaniem.'},
                 {use: '9. Prezentacje', tools: 'Gamma i narzędzia prezentacyjne z AI', gate: 'Sprawdź fakty, markę, układ i prawa do materiałów.'},
                 {use: '10. Redystrybucja treści', tools: 'Opus Clip i edytory z AI', gate: 'Każdy format musi zachować sens oryginału.'},
-                {use: '11. Infografiki', tools: 'Gemini i modele multimodalne', gate: 'Zweryfikuj tekst, liczby, logo oraz czytelność.'},
-                {use: '12. Proces od kontaktu do konwersji', tools: 'Platforma agentowa, np. GigaSell.AI', gate: 'Zdefiniuj cel, uprawnienia, kanały, logi i hand-off.'},
+                {use: '11. Infografiki', tools: 'Gemini i modele analizujące tekst oraz obraz', gate: 'Zweryfikuj tekst, liczby, logo oraz czytelność.'},
+                {use: '12. Proces od kontaktu do oczekiwanego wyniku', tools: 'Platforma z agentami AI, np. GigaSell.AI', gate: 'Zdefiniuj cel, uprawnienia, kanały, dziennik zdarzeń i przekazanie sprawy człowiekowi.'},
             ]}
         />
         <Sidenote>
@@ -88,7 +95,7 @@ const Content = () => (
             jasny format i przykłady.
         </Txt>
         <Sidenote>
-            Nie wybieraj modelu na podstawie jednego efektownego promptu. Zbuduj zestaw 20–50 reprezentatywnych
+            Nie wybieraj modelu na podstawie jednego efektownego polecenia. Zbuduj zestaw 20–50 reprezentatywnych
             przypadków: łatwych, granicznych, brakujących danych i celowo mylących. Porównaj jakość, koszt, czas,
             stabilność oraz zachowanie po odmowie.
         </Sidenote>
@@ -101,27 +108,27 @@ const Content = () => (
             ]}
             data={[
                 {criterion: 'Dopasowanie do zadania', check: 'Jakość na własnym zestawie testowym', evidence: 'Zaślepiona ocena wyników'},
-                {criterion: 'Dane i prywatność', check: 'Retencja, trening, region, DPA, podwykonawcy', evidence: 'Umowa i dokumentacja planu'},
+                {criterion: 'Dane i prywatność', check: 'Czas przechowywania, uczenie modelu, miejsce danych, umowa powierzenia i podwykonawcy', evidence: 'Umowa i dokumentacja planu'},
                 {criterion: 'Kontrola', check: 'Role, logi, wersjonowanie, możliwość zatrzymania', evidence: 'Test incydentu i eksport logów'},
-                {criterion: 'Integracja', check: 'CRM, skrzynka, kalendarz, API, limity', evidence: 'Pilot na kopii procesu'},
-                {criterion: 'Ekonomia', check: 'Koszt licencji, tokenów, wdrożenia, kontroli i błędów', evidence: 'TCO dla 3 i 12 miesięcy'},
-                {criterion: 'Wyjście', check: 'Eksport danych, usunięcie, przeniesienie promptów i wiedzy', evidence: 'Próba offboardingu'},
+                {criterion: 'Integracja', check: 'CRM, skrzynka, kalendarz, możliwość połączenia systemów i limity', evidence: 'Próba na kopii procesu'},
+                {criterion: 'Ekonomia', check: 'Koszt subskrypcji, użycia, wdrożenia, kontroli i błędów', evidence: 'Pełny koszt dla 3 i 12 miesięcy'},
+                {criterion: 'Wyjście', check: 'Eksport danych, usunięcie, przeniesienie poleceń i wiedzy', evidence: 'Próba odejścia od dostawcy'},
             ]}
         />
         <AiPrompt
             qr={{id: 'tools-compare'}}
-            title="Prompt do porównania narzędzi"
-            prompt={`Jesteś analitykiem Revenue Operations. Porównaj poniższe narzędzia wyłącznie dla zadania: [ZADANIE].
+            title="Polecenie do porównania narzędzi"
+            prompt={`Jesteś analitykiem operacji sprzedażowych. Porównaj poniższe narzędzia wyłącznie dla zadania: [ZADANIE].
 
 Kontekst procesu: [UŻYTKOWNICY, WOLUMEN, CRM, KANAŁY].
 Dane: [RODZAJE DANYCH, W TYM DANE OSOBOWE].
-Warunki konieczne: [REGION, DPA, SSO, LOGI, API, BUDŻET].
+Warunki konieczne: [MIEJSCE PRZECHOWYWANIA DANYCH, UMOWA POWIERZENIA, LOGOWANIE FIRMOWE, DZIENNIK ZDARZEŃ, MOŻLIWOŚĆ INTEGRACJI, BUDŻET].
 
 1. Najpierw wypisz informacje, których brakuje.
 2. Oddziel fakty z dokumentacji od wniosków.
-3. Dla każdej opcji oceń jakość, kontrolę, prywatność, integrację, TCO i ryzyko wyjścia w skali 1–5.
+3. Dla każdej opcji oceń jakość, kontrolę, prywatność, integrację, pełny koszt i ryzyko wyjścia w skali 1–5.
 4. Przy każdym fakcie podaj źródło i datę weryfikacji.
-5. Zaproponuj test pilotażowy i kryteria stop/go.
+5. Zaproponuj małą próbę oraz warunki jej rozwinięcia lub zatrzymania.
 6. Jeżeli nie możesz potwierdzić cechy, wpisz „niezweryfikowane”.`}
         />
         <h2 className="toc">Baza wiedzy: przewaga, która nie mieści się w modelu</h2>
@@ -133,9 +140,11 @@ Warunki konieczne: [REGION, DPA, SSO, LOGI, API, BUDŻET].
         </Txt>
         <Txt className="justify">
             W rozbudowanym wariancie asystent przeszukuje zatwierdzone szablony, cenniki, FAQ i wygrane oferty,
-            a po spotkaniu przygotowuje follow-up oraz szkic propozycji. Tak działa podejście RAG: model otrzymuje
-            potrzebne fragmenty firmowej wiedzy w chwili tworzenia odpowiedzi. Sam skrót „RAG” nie gwarantuje jednak
-            bezpieczeństwa. O tym decydują architektura, umowy, kontrola dostępu, retencja i możliwość sprawdzenia,
+            a po spotkaniu przygotowuje wiadomość podsumowującą oraz szkic propozycji. Tak działa podejście nazywane
+            RAG, od angielskiego „retrieval-augmented generation”. Po polsku można je opisać jako tworzenie odpowiedzi
+            na podstawie odnalezionych materiałów. Model otrzymuje potrzebne fragmenty firmowej wiedzy w chwili
+            tworzenia odpowiedzi. Sam skrót „RAG” nie gwarantuje jednak
+            bezpieczeństwa. O tym decydują architektura, umowy, kontrola dostępu, czas przechowywania i możliwość sprawdzenia,
             z których dokumentów powstała odpowiedź.
         </Txt>
         <PB/>
@@ -147,7 +156,7 @@ Warunki konieczne: [REGION, DPA, SSO, LOGI, API, BUDŻET].
             'Właściciel każdego dokumentu, data aktualizacji i termin przeglądu.',
             'Procedura „nie wiem”: pytanie uzupełniające, eskalacja albo bezpieczna odmowa.',
         ]}/>
-        <h2 className="toc">Minimalny stack wygrywa z kolekcją subskrypcji</h2>
+        <h2 className="toc">Minimalna liczba narzędzi wygrywa z kolekcją subskrypcji</h2>
         <Txt className="justify">
             Zacznij od asystenta, systemu referencyjnego i jednego miejsca, które uruchamia kolejne kroki. Dodaj
             narzędzie dopiero wtedy, gdy usuwa konkretne ograniczenie i ma właściciela. Każda nowa integracja zwiększa

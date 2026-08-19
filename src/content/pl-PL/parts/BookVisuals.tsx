@@ -24,7 +24,7 @@ export const AdoptionBars = () => {
                         </div>
                     </div>
                 ))}
-                <p className="text-xs mb-0">Badanie online: 1250 specjalistów sprzedaży B2B z segmentu mid-market i enterprise w sześciu państwach.</p>
+                <p className="text-xs mb-0">Badanie internetowe: 1250 specjalistów sprzedaży B2B ze średnich i dużych firm w sześciu państwach.</p>
             </div>
             <SourceCaption>Źródło: LinkedIn i Ipsos, „ROI of AI”, 2025. Dane deklaratywne; nie dowodzą, że samo użycie AI powoduje lepszy wynik.</SourceCaption>
         </figure>
@@ -52,6 +52,86 @@ export const WorkflowLoop = () => {
                 ))}
             </div>
             <SourceCaption>Praktyczna pętla wdrożenia: cel → kontekst → wykonanie → bramka → pomiar.</SourceCaption>
+        </figure>
+    )
+}
+
+export const ExperimentCycle = () => {
+    const steps = [
+        ['1', 'Problem', 'Wskaż jedną przeszkodę w pracy zespołu.'],
+        ['2', 'Przypuszczenie', 'Zapisz, co powinno się zmienić i dlaczego.'],
+        ['3', 'Mała próba', 'Sprawdź pomysł na ograniczonej grupie przypadków.'],
+        ['4', 'Ocena', 'Porównaj wynik z dotychczasowym sposobem pracy.'],
+        ['5', 'Decyzja', 'Rozwiń, popraw albo zakończ próbę.'],
+    ];
+
+    return (
+        <figure className="my-8 break-inside-avoid-page">
+            <div className="rounded-xl border border-fuchsia-200 bg-fuchsia-50 p-5">
+                <div className="grid grid-cols-5 gap-3">
+                    {steps.map(([number, title, description], index) => (
+                        <div key={number} className="relative rounded-lg bg-white p-3 shadow-sm">
+                            <div className="text-sm font-bold text-fuchsia-800">Krok {number}</div>
+                            <h3 className="mt-1 mb-2 text-base">{title}</h3>
+                            <p className="mb-0 text-left text-xs">{description}</p>
+                            {index < steps.length - 1 && <span className="absolute -right-3 top-1/2 text-fuchsia-700">→</span>}
+                        </div>
+                    ))}
+                </div>
+            </div>
+            <SourceCaption>Cykl próby: problem → przypuszczenie → mała próba → ocena → decyzja.</SourceCaption>
+        </figure>
+    )
+}
+
+export const ProcessOverview = () => {
+    const steps = [
+        ['1', 'Sytuacja', 'Co dziś zabiera czas albo obniża jakość?'],
+        ['2', 'Dane wejściowe', 'Jakich informacji potrzebuje człowiek i AI?'],
+        ['3', 'Praca', 'Które kroki wykonuje człowiek, a które system?'],
+        ['4', 'Kontrola', 'Kto sprawdza wynik i kiedy zatrzymuje proces?'],
+        ['5', 'Wynik', 'Po czym poznamy, że nowy sposób działa lepiej?'],
+    ];
+
+    return (
+        <figure className="my-8 break-inside-avoid-page">
+            <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-5">
+                <div className="grid grid-cols-5 gap-2">
+                    {steps.map(([number, title, description]) => (
+                        <div key={number} className="rounded-lg border border-emerald-200 bg-white p-3 min-h-36">
+                            <div className="text-2xl font-bold text-emerald-800">{number}</div>
+                            <h3 className="mt-1 mb-2 text-base">{title}</h3>
+                            <p className="mb-0 text-left text-xs">{description}</p>
+                        </div>
+                    ))}
+                </div>
+            </div>
+            <SourceCaption>Każdy proces w tym rozdziale opisuje tę samą drogę: od problemu do mierzalnego wyniku.</SourceCaption>
+        </figure>
+    )
+}
+
+export const ImplementationPath = () => {
+    const stages = [
+        ['Przed zmianą', 'Jak zespół pracował i gdzie tracił czas lub jakość?'],
+        ['Zmiana', 'Co dokładnie przejęła AI, automat i człowiek?'],
+        ['Kontrola', 'Jak sprawdzano błędy, źródła i wyjątki?'],
+        ['Wynik', 'Co zmierzono, w jakim czasie i na jakiej grupie?'],
+        ['Wniosek', 'Co można przenieść do innej firmy, a czego nie?'],
+    ];
+
+    return (
+        <figure className="my-8 break-inside-avoid-page">
+            <div className="space-y-2 rounded-xl border border-blue-200 bg-blue-50 p-5">
+                {stages.map(([title, description], index) => (
+                    <div key={title} className="grid grid-cols-[2rem_10rem_1fr] items-center gap-3 rounded-lg bg-white p-3">
+                        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-800 text-sm font-bold text-white">{index + 1}</span>
+                        <strong>{title}</strong>
+                        <span className="text-sm">{description}</span>
+                    </div>
+                ))}
+            </div>
+            <SourceCaption>Pięć pytań porządkujących opis wdrożenia i jego wynik.</SourceCaption>
         </figure>
     )
 }
@@ -89,7 +169,7 @@ export const RiskMatrix = () => (
             <div className="p-3 rounded bg-emerald-100">Automatyzuj po teście: formatowanie, notatki, tagowanie.</div>
             <div className="p-3 rounded bg-amber-100">Wymagaj zatwierdzenia: oferta, rekomendacja, kwalifikacja.</div>
             <strong className="p-3">Trudno wykryć</strong>
-            <div className="p-3 rounded bg-amber-100">Próbkuj i audytuj: personalizacja, wzbogacanie danych, scoring.</div>
+            <div className="p-3 rounded bg-amber-100">Sprawdzaj próbkę: personalizacja, wzbogacanie danych, ocena punktowa.</div>
             <div className="p-3 rounded bg-red-100">Nie automatyzuj bez mocnych kontroli: zobowiązania, dane wrażliwe, decyzje o prawach ludzi.</div>
         </div>
         <SourceCaption>Macierz autonomii: poziom automatyzacji zależy od wykrywalności i skutku błędu, nie od atrakcyjności demonstracji.</SourceCaption>
@@ -98,14 +178,14 @@ export const RiskMatrix = () => (
 
 export const AutonomousAcquisitionFlow = () => {
     const steps = [
-        ['1', 'Cel i ICP', 'Jawna konwersja, wykluczenia i priorytety'],
+        ['1', 'Cel i profil klienta', 'Jawny oczekiwany wynik, wykluczenia i priorytety'],
         ['2', 'Odkrycie', 'Konta, sygnały i publiczne źródła'],
         ['3', 'Wiedza', 'Oferta, dowody, reguły i ograniczenia'],
         ['4', 'Kontakt', 'Dozwolony kanał, trafna hipoteza i moment'],
         ['5', 'Dialog', 'Klasyfikacja intencji, odpowiedź i pytania'],
         ['6', 'Pamięć', 'Stan relacji, kontekst i zaplanowany powrót'],
         ['7', 'Konwersja', 'Umówienie rozmowy, kwalifikacja albo CRM'],
-        ['8', 'Nadzór', 'Logi, KPI, wyjątki, audyt i wyłącznik awaryjny'],
+        ['8', 'Nadzór', 'Dziennik zdarzeń, mierniki, wyjątki, audyt i wyłącznik awaryjny'],
     ];
 
     return (

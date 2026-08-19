@@ -44,8 +44,7 @@ export default function NumberedList({
                                 {/* Content */}
                                 <div className="min-w-0">
                                     <h3 className="text-xl font-bold mb-2 bold">{item.title}</h3>
-                                    {/* Wrapping description so it can break inside */}
-                                    <div className="break-inside-auto">
+                                    <div>
                                         <p className="text-base  text-justify mb-0">{item.description}</p>
                                     </div>
                                 </div>

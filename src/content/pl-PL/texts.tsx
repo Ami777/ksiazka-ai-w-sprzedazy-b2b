@@ -1,6 +1,6 @@
 const TEXTS = {
     chapter: 'Część {{chapterNumber}}:',
-    prompt: 'Prompt roboczy',
+    prompt: 'Polecenie robocze',
     response: 'Przykładowy rezultat',
 }
 

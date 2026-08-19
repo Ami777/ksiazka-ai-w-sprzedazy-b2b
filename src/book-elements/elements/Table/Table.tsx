@@ -14,14 +14,16 @@ export type TableData = {
 export function Table({
                           columns,
                           data,
+                          avoidBreak = false,
                       }: {
     columns: TableColumn[]
     data: TableData[]
+    avoidBreak?: boolean
 }) {
     const {accent, accentTextOverride} = useChapterColorSchema();
 
     return (
-        <table className="bg-white-by-medium text-sm rounded-lg border border-gray-200 shadow-sm max-w-full mb-5">
+        <table className={`bg-white-by-medium text-sm rounded-lg border border-gray-200 shadow-sm max-w-full mb-5 ${avoidBreak ? 'break-inside-avoid-page' : ''}`}>
             <thead>
             <tr style={{backgroundColor: `'#efefef`}}>
                 {columns.map((column, index) => (
@@ -55,4 +57,3 @@ export function Table({
         </table>
     )
 }
-

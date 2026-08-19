@@ -1,8 +1,6 @@
 import {ReactNode} from "react";
 import {Chapter} from "@/book-elements/layout/Chapter/Chapter.tsx";
 import {Txt} from "@/book-elements/elements/Text/Txt.tsx";
-import {HL} from "@/book-elements/elements/Highlight/HL.tsx";
-import {Table} from "@/book-elements/elements/Table/Table.tsx";
 import {PB} from "@/book-elements/elements/PB/PB.tsx";
 
 const AuthorProfile = ({name, image, children, breakBefore}: {
@@ -22,7 +20,7 @@ const AuthorProfile = ({name, image, children, breakBefore}: {
                     <div
                         role="img"
                         aria-label={`Fotografia: ${name}`}
-                        className="w-32 h-32 rounded-full shrink-0 bg-center bg-cover"
+                        className="w-32 h-40 rounded-md shrink-0 bg-top bg-cover"
                         style={{backgroundImage: `url(${image})`}}
                     />
                 ) : null}
@@ -43,24 +41,24 @@ const Content = () => (
         }}
         colorSchema={{accent: '#3e3a67', textOnAccent: '#ffffff', lightBg: '#e9e7f5'}}
     >
-        <h2 className="toc">Praca zbiorowa</h2>
+        <h2 className="toc">Metryczka autorów</h2>
         <Txt className="justify">
             Autorzy patrzą na AI z perspektywy sprzedaży, zarządzania zespołem, automatyzacji, technologii i
-            komunikacji. Ten sam proces opisują więc handlowiec, manager oraz osoba, która musi go bezpiecznie zbudować
+            komunikacji. Ten sam proces opisują więc handlowiec, menedżer oraz osoba, która musi go bezpiecznie zbudować
             i utrzymać.
         </Txt>
 
         <AuthorProfile name="Jakub Król" image="/authors/jakub-krol.png">
             Od 15 lat wdraża rozwiązania IT w biznesie. Jako Head of AI projektował i odpowiadał za wdrożenie
             dedykowanych rozwiązań AI w małych i średnich firmach oraz globalnych organizacjach. Szkolił setki osób i
-            dziesiątki firm. Do publikacji wniósł materiał o researchu nowych rynków, lokalizacji komunikacji i
-            wielojęzycznym outboundzie B2B.
+            dziesiątki firm. Do publikacji wniósł materiał o analizie nowych rynków, dostosowaniu komunikacji i
+            wielojęzycznym pozyskiwaniu klientów B2B.
         </AuthorProfile>
 
         <AuthorProfile name="Jarosław Kałasz" image="/authors/jaroslaw-kalasz.png">
             Przedsiębiorca i założyciel ITrix. Pomaga firmom porządkować sprzedaż przez automatyzację procesów,
-            wdrożenia CRM i cyfryzację operacji. W publikacji współtworzy praktyczne procesy prospectingu oraz
-            procesu rozmowa → transkrypcja → CRM → follow-up.
+            wdrożenia CRM i cyfryzację operacji. W publikacji współtworzy praktyczne procesy wyszukiwania klientów oraz
+            procesu rozmowa → zapis → CRM → wiadomość podsumowująca.
         </AuthorProfile>
 
         <AuthorProfile name="Katarzyna Gorzędowska" image="/authors/katarzyna-gorzedowska.png" breakBefore>
@@ -70,14 +68,18 @@ const Content = () => (
         </AuthorProfile>
 
         <AuthorProfile name="Michał Trubacz">
-            Wniósł do książki doświadczenie z kwalifikacją sprzedaży B2B, jakością pipeline’u i wykorzystaniem AI do
-            ujednolicania decyzji. Celem tego podejścia nie jest maksymalizacja liczby leadów, lecz
+            Wniósł do książki doświadczenie z kwalifikacją sprzedaży B2B, jakością szans sprzedaży i wykorzystaniem AI do
+            ujednolicania decyzji. Celem tego podejścia nie jest maksymalizacja liczby kontaktów, lecz
             wcześniejsze rozpoznawanie szans o realnym potencjale.
+        </AuthorProfile>
+
+        <AuthorProfile name="Michał Mól">
+            @TODO UZUPEŁNIĆ
         </AuthorProfile>
 
         <AuthorProfile name="Piotr Cieluchowski">
             Pokazuje, jak opisać styl wizualny marki, utrzymać kontekst pomiędzy slajdami i zbudować powtarzalny
-            system produkcji materiałów sprzedażowych wspierany przez modele multimodalne.
+            system produkcji materiałów sprzedażowych wspierany przez modele analizujące tekst i obraz.
         </AuthorProfile>
 
         <AuthorProfile name="Szymon Mierzwa" image="/authors/szymon-mierzwa.jpg">
@@ -88,7 +90,7 @@ const Content = () => (
 
         <AuthorProfile name="Tomasz Guzik" image="/authors/tomasz-guzik.jpeg" breakBefore>
             Przedsiębiorca, twórca internetowy i autor książki „The Funnelist”. Uczy oraz wdraża automatyzacje i AI w
-            biznesie. Do publikacji wniósł praktykę szybkiego researchu, walidacji lejków, tworzenia materiałów i
+            biznesie. Do publikacji wniósł praktykę szybkiej analizy, sprawdzania lejków, tworzenia materiałów i
             automatyzacji procesów marketingowo-sprzedażowych.
         </AuthorProfile>
 
@@ -105,36 +107,16 @@ const Content = () => (
             Założyciel Web Amigos, architekt oprogramowania z ponad 15-letnim doświadczeniem. Projektuje agentów AI
             i dedykowane systemy cyfrowe łączące dane, procesy i automatyzację. Współpracował między innymi ze
             startupami z Doliny Krzemowej oraz z Academy of Motion Picture Arts and Sciences, SiriusXM,
-            ProSiebenSat.1 i Disney. W publikacji współtworzy studia przypadków dotyczące researchu wykonywanego przez agentów,
-            monitoringu rynku i asystenta wiedzy opartego na RAG.
+            ProSiebenSat.1 i Disney. W publikacji współtworzy studia przypadków dotyczące analizy wykonywanej przez agentów,
+            monitorowania rynku i asystenta tworzącego odpowiedzi na podstawie firmowej wiedzy.
         </AuthorProfile>
 
         <AuthorProfile name="Mateusz Wyciślik">
             Praktyk wzrostu z ponad dziesięcioletnim doświadczeniem, współtwórca ICMO i GigaSell.AI oraz autor
             metodyki Growplan. Od kilku lat prowadzi podcast „Growth Hacking po polsku” i newsletter Growth Letter.
-            Do publikacji wniósł mapę praktycznych zastosowań AI w generowaniu leadów i sprzedaży B2B, w tym pełny
-            proces rozmowa discovery → transkrypcja → raport persony → wstępnie uzupełniony kwestionariusz → demo.
+            Do publikacji wniósł mapę praktycznych zastosowań AI w pozyskiwaniu kontaktów i sprzedaży B2B, w tym pełny
+            proces rozmowa rozpoznająca potrzeby → zapis → raport o odbiorcy → wstępnie uzupełniony kwestionariusz → pokaz rozwiązania.
         </AuthorProfile>
-
-        <h2 className="toc">Plan działania na 30 dni</h2>
-        <Table
-            columns={[
-                {header: 'Tydzień', accessor: 'week'},
-                {header: 'Rezultat', accessor: 'result'},
-                {header: 'Bramka', accessor: 'gate'},
-            ]}
-            data={[
-                {week: '1', result: 'Mapa procesu, baseline, ryzyko i 20 przypadków testowych', gate: 'Jeden właściciel i jedna hipoteza'},
-                {week: '2', result: 'Asystent używany ręcznie, zapis poprawek i błędów', gate: 'Kryteria jakości działają na próbce'},
-                {week: '3', result: 'Automatyczne przekazywanie danych i kolejka zatwierdzeń', gate: 'Logi, ścieżka zastępcza i wyłącznik awaryjny'},
-                {week: '4', result: 'Porównanie A/B lub przed/po oraz decyzja stop/go', gate: 'Korzyść netto przy zachowanych guardrailach'},
-            ]}
-        />
-        <Txt className="justify">
-            Zacznij od procesu, który boli, ale którego błąd da się zatrzymać przed klientem. Zbuduj dowód, że wynik jest
-            lepszy od punktu odniesienia. Dopiero wtedy zwiększaj wolumen i autonomię. <HL>Dobre wdrożenie nie robi jak
-            najwięcej samodzielnie. Ma pomagać ludziom podejmować lepsze decyzje</HL>.
-        </Txt>
     </Chapter>
 )
 

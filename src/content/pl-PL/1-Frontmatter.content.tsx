@@ -9,7 +9,7 @@ const Content = observer(() => (
         <div className="h-full flex flex-col justify-center items-center text-center px-16">
             <p className="uppercase tracking-[0.35em] text-sm text-gray-500">Praca zbiorowa</p>
             <h1 className="bold text-5xl mt-6 mb-8">AI w sprzedaży B2B</h1>
-            <p className="text-xl max-w-xl">Od pojedynczego promptu do bezpiecznego procesu, który da się zmierzyć</p>
+            <p className="text-xl max-w-xl">Od pojedynczego polecenia dla AI do bezpiecznego procesu, który da się zmierzyć</p>
             <p className="mt-20 text-sm text-gray-500">Praktyczny przewodnik dla zespołów handlowych</p>
         </div>
         <PB/>

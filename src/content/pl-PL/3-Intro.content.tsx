@@ -10,7 +10,7 @@ import {PB} from "@/book-elements/elements/PB/PB.tsx";
 const Content = () => (
     <Chapter>
         <FullscreenQuote
-            quote="AI nie naprawia procesu sprzedaży. Najpierw ujawnia jego jakość, a potem ją skaluje."
+            quote="AI nie naprawia procesu sprzedaży. Najpierw ujawnia jego jakość, a potem powiela ją na większą skalę."
             keyword="Najpierw proces"
         />
         <h1 className="toc">Zanim wybierzesz narzędzie</h1>
@@ -23,7 +23,7 @@ const Content = () => (
         <Txt className="justify">
             Narzędzia AI weszły już do codziennej pracy. Nie znaczy to, że firmy potrafią nimi zarządzać. W badaniu
             McKinsey B2B Pulse z 2024 r. tylko 21% liderów komercyjnych deklarowało pełne
-            wdrożenie generatywnej AI w kupowaniu i sprzedaży B2B, a 22% — pilotaże wybranych zastosowań. Z kolei
+            wdrożenie generatywnej AI w kupowaniu i sprzedaży B2B, a 22% prowadziło próby wybranych zastosowań. Z kolei
             Stanford AI Index 2026 pokazuje 88% organizacji używających AI w co najmniej jednym miejscu, lecz wdrożenia
             agentów w poszczególnych funkcjach pozostawały zwykle jednocyfrowe. <HL>Samo używanie narzędzia nie
             oznacza jeszcze dojrzałości operacyjnej</HL>.
@@ -34,16 +34,18 @@ const Content = () => (
         </Fig>
         <h2 className="toc">Co ta publikacja pomoże Ci zrobić</h2>
         <Txt className="justify">
-            Zaczniemy od decyzji, nie od aplikacji. Potem przejdziemy przez strategię, KPI i gotowe procesy, które
+            Zaczniemy od decyzji, nie od aplikacji. Potem przejdziemy przez strategię, mierniki i gotowe procesy, które
             możesz przenieść do własnego zespołu. Każdy z nich ma właściciela, dane wejściowe, reguły, bramkę jakości
             i mierzalny wynik. Dane rynkowe oraz doświadczenia praktyków dostaniesz razem z kontekstem potrzebnym do
             odróżnienia obiecującego sygnału od obietnicy bez pokrycia.
         </Txt>
         <WorkflowLoop/>
         <Sidenote>
-            W kolejnych rozdziałach „AI” oznacza zarówno modele generatywne, jak i rozwiązania klasyfikujące, wyszukujące,
-            rekomendujące lub automatyzujące pracę. „Agent” oznacza system, który potrafi planować i wykonywać kolejne
-            działania z użyciem narzędzi — nie cyfrowego pracownika posiadającego osąd i odpowiedzialność człowieka.
+            <strong>Co oznaczają podstawowe pojęcia?</strong> AI, czyli sztuczna inteligencja, to w tej książce wspólna
+            nazwa programów, które tworzą tekst, porządkują informacje, wyszukują, oceniają albo podpowiadają kolejne
+            działanie. Model AI jest silnikiem rozpoznającym wzorce w danych. Agent AI to program, który korzysta z
+            modelu i narzędzi, aby wykonać kilka kroków po kolei. Nadal nie jest pracownikiem. Nie ma ludzkiego osądu
+            ani odpowiedzialności. CRM to firmowy system, w którym zespół zapisuje kontakty, rozmowy i szanse sprzedaży.
         </Sidenote>
         <PB/>
         <h2 className="toc">Jak czytać dane i studia przypadków</h2>
@@ -56,7 +58,7 @@ const Content = () => (
         <Txt className="justify">
             Nie chodzi o zachwyt nad liczbą wygenerowanych wiadomości. Liczą się trafne rozmowy, szybsze i lepsze
             decyzje, rzetelniejszy CRM, mniej pracy administracyjnej oraz kontrolowane ryzyko.
-            Jeżeli AI poprawia jedną metrykę kosztem zaufania klienta, zgodności z prawem albo jakości pipeline’u, wynik
+            Jeżeli AI poprawia jeden miernik kosztem zaufania klienta, zgodności z prawem albo jakości szans sprzedaży, wynik
             jest pozorny.
         </Txt>
     </Chapter>

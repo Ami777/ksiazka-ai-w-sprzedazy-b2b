@@ -10,7 +10,10 @@ export const AfterRenderTools = ({pagesCount, media}: AfterRenderToolsProps) => 
     const [invlisibleFigs, setinvlisibleFigs] = useState<Element[]>([]);
 
     useEffect(() => {
-        setinvlisibleFigs([...document.querySelectorAll('figure:not(:has(img))')]);
+        setinvlisibleFigs([...document.querySelectorAll('figure')].filter(figure => {
+            const rect = figure.getBoundingClientRect();
+            return rect.width === 0 || rect.height === 0;
+        }));
     }, []);
 
     return (

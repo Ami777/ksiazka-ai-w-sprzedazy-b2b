@@ -3,8 +3,7 @@ import {Txt} from "@/book-elements/elements/Text/Txt.tsx";
 import {HL} from "@/book-elements/elements/Highlight/HL.tsx";
 import {Table} from "@/book-elements/elements/Table/Table.tsx";
 import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
-import {AdoptionBars, EvidenceLadder} from "./parts/BookVisuals.tsx";
-import {PB} from "@/book-elements/elements/PB/PB.tsx";
+import {AdoptionBars, EvidenceLadder, ImplementationPath} from "./parts/BookVisuals.tsx";
 
 const Content = () => (
     <Chapter
@@ -30,19 +29,39 @@ const Content = () => (
                 {header: 'Czego nie dowodzi', accessor: 'limit'},
             ]}
             data={[
-                {number: '21%', meaning: 'Liderzy komercyjni deklarujący pełne wdrożenie genAI w B2B buying/selling — McKinsey 2024', limit: 'Że wdrożenie było skuteczne lub pełne według jednej definicji'},
-                {number: '22%', meaning: 'Liderzy deklarujący pilotaże wybranych use case’ów — McKinsey 2024', limit: 'Że pilotaże weszły do produkcji'},
-                {number: '28%', meaning: 'Deklarowany wzrost response rate przy personalizacji — LinkedIn/Ipsos 2025', limit: 'Przyczynowości i powtarzalności w Twoim segmencie'},
-                {number: '1 tydzień', meaning: 'Deklarowane średnie skrócenie cyklu przy automatyzacji CRM — LinkedIn/Ipsos 2025', limit: 'Identycznego efektu dla każdego cyklu i CRM'},
-                {number: '85%', meaning: 'Użytkownicy agentów mówiący, że AI uwalnia ich do pracy o większej wartości — Salesforce 2026', limit: 'Rzeczywistej liczby odzyskanych godzin i wpływu na przychód'},
-                {number: '28%', meaning: 'Część tygodnia sprzedawcy przeznaczana na faktyczną sprzedaż — Salesforce, State of Sales 2023', limit: 'Że pozostałe 72% można lub należy automatyzować'},
-                {number: '8×', meaning: 'Wyższa konwersja przy reakcji na inbound w pierwszych 5 minutach — InsideSales 2021', limit: 'Efektu w cold outboundzie; raport dostawcy nie opisuje każdej branży'},
-                {number: '1 na 4', meaning: 'Stanowiska potencjalnie eksponowane na genAI — ILO–NASK 2025', limit: 'Że jedno na cztery stanowiska zniknie; raport wskazuje raczej transformację zadań'},
+                {number: '21%', meaning: 'Liderzy sprzedaży deklarujący pełne wdrożenie generatywnej AI w kupowaniu i sprzedaży B2B, McKinsey 2024', limit: 'Że wdrożenie było skuteczne lub pełne według jednej definicji'},
+                {number: '22%', meaning: 'Liderzy deklarujący próby wybranych zastosowań, McKinsey 2024', limit: 'Że próby zaczęły działać w codziennej pracy'},
+                {number: '28%', meaning: 'Deklarowany wzrost odsetka odpowiedzi przy personalizacji, LinkedIn i Ipsos 2025', limit: 'Że personalizacja spowodowała zmianę i że wynik powtórzy się w Twojej grupie'},
+                {number: '1 tydzień', meaning: 'Deklarowane średnie skrócenie cyklu przy automatyzacji CRM, LinkedIn i Ipsos 2025', limit: 'Identycznego efektu dla każdego cyklu i CRM'},
+                {number: '85%', meaning: 'Użytkownicy agentów AI mówiący, że odzyskują czas na ważniejszą pracę, Salesforce 2026', limit: 'Rzeczywistej liczby odzyskanych godzin i wpływu na przychód'},
+                {number: '28%', meaning: 'Część tygodnia sprzedawcy przeznaczana na faktyczną sprzedaż, Salesforce, State of Sales 2023', limit: 'Że pozostałe 72% można lub należy automatyzować'},
+                {number: '8×', meaning: 'Wyższa konwersja przy reakcji na zapytanie przychodzące w pierwszych 5 minutach, InsideSales 2021', limit: 'Efektu w zimnym kontakcie; raport dostawcy nie opisuje każdej branży'},
+                {number: '1 na 4', meaning: 'Stanowiska, których zadania mogą zmienić się pod wpływem generatywnej AI, ILO–NASK 2025', limit: 'Że jedno na cztery stanowiska zniknie; raport wskazuje raczej zmianę zadań'},
             ]}
         />
         <EvidenceLadder/>
 
-        <h2 className="toc">Wdrożenie 1. Od piętnastu minut researchu do gotowej hipotezy rozmowy</h2>
+        <h2 className="toc">Jak czytać opisy wdrożeń</h2>
+        <Txt className="justify">
+            Poniższe wdrożenia pokazują, jak zespoły użyły AI do konkretnego zadania. Nie są rankingiem narzędzi ani
+            obietnicą, że inna firma osiągnie taki sam wynik. Przy każdym przykładzie zwróć uwagę na pracę przed zmianą,
+            zadanie przejęte przez system, punkt kontroli człowieka i sposób pomiaru. Te cztery elementy są ważniejsze
+            niż nazwa aplikacji.
+        </Txt>
+        <Txt className="justify">
+            Zastanów się też, czy Twój proces ma podobne dane, skalę i ograniczenia. Skrócenie przygotowania oferty w
+            zespole z uporządkowanym cennikiem nie mówi nic o firmie, w której handlowcy używają kilku sprzecznych
+            arkuszy. Liczba z jednego wdrożenia jest punktem do postawienia własnego celu, a nie gotowym celem dla
+            wszystkich.
+        </Txt>
+        <Txt className="justify">
+            Czytając przykład, zacznij od pytania „czy mamy ten sam problem?”. Jeżeli tak, odtwórz małą wersję procesu
+            na własnych danych i porównaj ją z dotychczasową pracą. Jeżeli nie, potraktuj opis jako inspirację do
+            rozłożenia własnego problemu na kroki.
+        </Txt>
+        <ImplementationPath/>
+
+        <h2 className="toc break-before-page">Wdrożenie 1. Od piętnastu minut analizy do gotowego pomysłu na rozmowę</h2>
         <Txt className="justify">
             W procesie wdrożonym przez Jarosława Kałasza handlowiec otwierał stronę firmy, LinkedIn, rejestry i kilka
             zakładek z wiadomościami. Po kilkunastu minutach składał z nich pierwszą wiadomość. Proces dawał przyzwoity efekt, ale nie dało się
@@ -53,12 +72,11 @@ const Content = () => (
         </Txt>
         <Sidenote>
             Nie kopiuj mnożnika wolumenu jako celu. Zacznij od 20 wiadomości przygotowanych ręcznie, nazwij cechy
-            dobrego researchu, a potem porównaj procesy na podobnych kontach. Mierz positive reply, kwalifikowane
+            dobrej analizy, a potem porównaj procesy na podobnych firmach. Mierz pozytywne odpowiedzi, zakwalifikowane
             rozmowy, czas kontroli i błędy źródłowe. Więcej wysyłek bez lepszych rozmów nie jest sukcesem.
         </Sidenote>
 
-        <PB/>
-        <h2 className="toc">Wdrożenie 2. Skrzynka jako kolejka kontrolowanych szkiców</h2>
+        <h2 className="toc break-before-page">Wdrożenie 2. Skrzynka jako kolejka kontrolowanych szkiców</h2>
         <Txt className="justify">
             Katarzyna Gorzędowska zaczęła od powtarzalnych pytań klientów i najemców. Zamiast od razu budować
             chatbota wysyłającego odpowiedzi, zespół potraktował skrzynkę jak kolejkę kontrolowanych szkiców. Wiadomość
@@ -67,32 +85,32 @@ const Content = () => (
             zaakceptowanych przypadków pokazuje, które klasy można bezpiecznie automatyzować dalej.
         </Txt>
         <Sidenote>
-            Na dashboardzie tego procesu umieść medianę czasu obsługi, acceptance rate szkiców, reopen rate, błędy
+            W raporcie tego procesu umieść typowy czas obsługi, odsetek zatwierdzonych szkiców, ponownie otwarte sprawy, błędy
             krytyczne i udział eskalacji. Jeżeli czas spada, ale rośnie liczba ponownie otwieranych spraw, system tylko
             przeniósł koszt na późniejszy etap.
         </Sidenote>
 
-        <h2 className="toc">Wdrożenie 3. Mniejszy pipeline, lepsza decyzja</h2>
+        <h2 className="toc break-before-page">Wdrożenie 3. Mniej otwartych szans, lepsza decyzja</h2>
         <Txt className="justify">
-            Michał Trubacz opisuje zespół z wieloma otwartymi szansami, któremu pipeline nie pomaga przewidywać wyniku.
+            Michał Trubacz opisuje zespół z wieloma otwartymi szansami, któremu ich lista nie pomaga przewidywać wyniku.
             Kolejna ocena w skali 0–100 nie rozwiąże tego problemu. AI porównywała transkrypt i dane CRM z jawnymi kryteriami: problemem, wpływem, priorytetem,
             procesem decyzji, gotowością wdrożeniową i dopasowaniem. Przy każdym kryterium pokazywała dowód albo pytanie,
-            którego handlowiec jeszcze nie zadał. Dzięki temu manager mógł szybciej zamknąć temat bez potencjału lub
+            którego handlowiec jeszcze nie zadał. Dzięki temu menedżer mógł szybciej zamknąć temat bez potencjału lub
             skierować następną rozmowę na konkretną lukę.
         </Txt>
         <Sidenote>
             W tym procesie spadek liczby otwartych szans może być dobrym wynikiem. Sprawdzaj, czy rośnie trafność forecastu,
-            konwersja zakwalifikowanej kohorty i czas przeznaczony na najlepsze szanse. Nie pozwól, aby punktacja ukryła
+            odsetek wygranych wśród zakwalifikowanej grupy i czas przeznaczony na najlepsze szanse. Nie pozwól, aby punktacja ukryła
             brak danych albo stała się automatycznym wyrokiem.
         </Sidenote>
 
-        <h2 className="toc">Wdrożenie 4. AI jako audytor rozmów</h2>
+        <h2 className="toc break-before-page">Wdrożenie 4. AI jako pomoc w przeglądzie rozmów</h2>
         <Txt className="justify">
-            W zespole Szymona Mierzwy manager sześciu–siedmiu osób nie mógł ręcznie odsłuchać reprezentatywnej części
+            W zespole Szymona Mierzwy menedżer sześciu–siedmiu osób nie mógł ręcznie odsłuchać reprezentatywnej części
             rozmów. Transkrypcja i agent wyposażony w firmowy skrypt pozwoliły oceniać większą próbę według tej samej
-            listy kryteriów: kontrakt rozmowy, diagnozę, słuchanie, proces decyzji i next steps. Wynik nie trafiał prosto do
-            arkusza ocen. Najpierw prowadził managera do konkretnych fragmentów rozmowy, a dopiero potem stawał się
-            podstawą coachingu. Ten sam zespół testował również automatyzację kontaktu na Instagramie; przez pierwsze
+            listy kryteriów: kontrakt rozmowy, diagnozę, słuchanie, proces decyzji i następne kroki. Wynik nie trafiał prosto do
+            arkusza ocen. Najpierw prowadził menedżera do konkretnych fragmentów rozmowy, a dopiero potem stawał się
+            podstawą rozmowy rozwojowej. Ten sam zespół sprawdzał również automatyzację kontaktu na Instagramie; przez pierwsze
             dwa miesiące działała gorzej od człowieka, a poprawa pojawiła się dopiero po około trzech miesiącach iteracji.
         </Txt>
         <Sidenote>
@@ -102,21 +120,21 @@ const Content = () => (
             nie rzekomy stres, szczerość czy entuzjazm.
         </Sidenote>
 
-        <h2 className="toc">Wdrożenie 5. Szybka walidacja i system marki</h2>
+        <h2 className="toc break-before-page">Wdrożenie 5. Szybkie sprawdzenie pomysłu i system marki</h2>
         <Txt className="justify">
             Tomasz Guzik pokazuje, jak w ciągu 24–48 godzin zamienić nową hipotezę oferty w prosty lejek: zbadać niszę, przygotować
-            landing page, treści, płatność i podstawową analitykę. Szybkość ma jednak służyć walidacji, a nie tworzeniu
+            prostą stronę, treści, płatność i podstawową analitykę. Szybkość ma jednak służyć sprawdzeniu pomysłu, a nie tworzeniu
             iluzji gotowego biznesu. Piotr Cieluchowski dodaje do tego opis stylu: paletę, typografię, siatkę,
             tekstury, reguły zdjęć i kilka wzorcowych ekranów. Model generuje warianty w tym kontekście, a człowiek
             pilnuje hierarchii informacji, praw do materiałów i prawdziwości obietnic.
         </Txt>
         <Sidenote>
-            Przed publikacją testu ustal jedną konwersję i koszt wariantu. Wyniki takie jak watch time, liczba leadów
+            Przed publikacją próby ustal jedno oczekiwane działanie i koszt wariantu. Wyniki takie jak czas oglądania, liczba kontaktów
             czy współczynnik konwersji mają sens dopiero z mianownikiem, okresem i porównywalnym ruchem. Prototyp ma
             odpowiedzieć „czy warto inwestować dalej?”, a nie udawać finalny system marki.
         </Sidenote>
 
-        <h2 className="toc">Wdrożenie 6. Agent bada ścieżkę zakupową rynku</h2>
+        <h2 className="toc break-before-page">Wdrożenie 6. Agent AI bada ścieżkę zakupową rynku</h2>
         <Txt className="justify">
             Anna Prończuk-Omiotek i Patryk Omiotek pracowali z firmą fintech przygotowującą wejście do Polski. Firma
             musiała ustalić, z jakich metod i dostawców płatności korzystają konkretne sklepy internetowe. Wcześniej pracownik ręcznie przechodził proces zakupu, szukał danych
@@ -131,24 +149,23 @@ const Content = () => (
             Automatyczne przechodzenie stron musi respektować regulaminy, zabezpieczenia, obciążenie serwisu i prawo.
         </Sidenote>
 
-        <PB/>
-        <h2 className="toc">Wdrożenie 7. Alert cenowy zamiast kwartalnego raportu</h2>
+        <h2 className="toc break-before-page">Wdrożenie 7. Alarm cenowy zamiast kwartalnego raportu</h2>
         <Txt className="justify">
             Firma działająca w środowisku dynamicznych cen podejmowała decyzje o rabatach i pozycji oferty na podstawie
             okresowych analiz oraz informacji przynoszonych przez handlowców. Rynek zmieniał się jednak szybciej niż
             cykl raportowy, więc reakcja następowała dopiero po pogorszeniu wyników. Agent zaczął regularnie zbierać
             ceny, zakres ofert i ruchy konkurentów, porównywać je z własną ofertą oraz wskazywać odchylenia wymagające uwagi.
-            Zamiast kolejnego zrzutu danych zespół otrzymywał kartę alertu: co się zmieniło, względem czego, z jakiego
+            Zamiast kolejnego zrzutu danych zespół otrzymywał kartę alarmu: co się zmieniło, względem czego, z jakiego
             źródła i jaka decyzja może być potrzebna. Sprzedaż zaczęła reagować na sygnały poprzedzające wynik, nie
             dopiero na sam spadek wyniku.
         </Txt>
         <Sidenote>
             Ciągłość monitoringu nie jest wartością sama w sobie. Ustal próg zmiany, częstotliwość, właściciela decyzji
-            oraz koszt fałszywego alarmu i przeoczenia. Mierz odsetek alertów, które rzeczywiście doprowadziły do analizy
+            oraz koszt fałszywego alarmu i przeoczenia. Mierz odsetek alarmów, które rzeczywiście doprowadziły do analizy
             lub decyzji. Jeśli zespół zaczyna je ignorować, system produkuje szum, nie przewagę.
         </Sidenote>
 
-        <h2 className="toc">Wdrożenie 8. RAG skraca drogę od spotkania do oferty</h2>
+        <h2 className="toc break-before-page">Wdrożenie 8. Asystent korzystający z firmowej wiedzy skraca drogę do oferty</h2>
         <Txt className="justify">
             W kilkunastoosobowym dziale handlowym przygotowanie podsumowania i oferty po spotkaniu zajmowało około 45
             minut. Ogólny chatbot nie pomagał wystarczająco: za każdym razem trzeba było wklejać cenniki, specyfikacje i
@@ -158,44 +175,26 @@ const Content = () => (
             sam zespół obsługiwał o 35% więcej zapytań ofertowych.
         </Txt>
         <Sidenote>
-            Przed skalowaniem zmierz acceptance rate, rodzaj poprawek, błędy cenowe, czas zatwierdzenia i konwersję
+            Przed rozszerzeniem procesu zmierz odsetek zatwierdzonych szkiców, rodzaj poprawek, błędy cenowe, czas zatwierdzenia i odsetek
             obsłużonych zapytań. Wzrost przepustowości nie wystarczy, jeśli szkice tworzą zobowiązania bez pokrycia.
-            Architektura RAG sama nie gwarantuje poufności — liczą się dostawcy, hosting, umowy, uprawnienia i retencja.
+            Sposób tworzenia odpowiedzi na podstawie odnalezionych materiałów sam nie gwarantuje poufności. Liczą się
+            dostawcy, miejsce przetwarzania, umowy, uprawnienia i czas przechowywania.
         </Sidenote>
 
-        <h2 className="toc">Wdrożenie 9. Discovery bez pustego formularza</h2>
+        <h2 className="toc break-before-page">Wdrożenie 9. Rozpoznanie potrzeb bez pustego formularza</h2>
         <Txt className="justify">
             W procesie Mateusza Wyciślika po krótkiej rozmowie discovery transkrypt trafia do systemu. System porządkuje informacje o ofercie, grupie
-            docelowej, problemie i oczekiwanym wyniku. Zespół najpierw podejmuje decyzję fit/no-fit. Jeśli potrafi
-            dostarczyć wartość, przygotowuje raport persony, próbkę potencjalnych firm i kwestionariusz wypełniony tym,
+            docelowej, problemie i oczekiwanym wyniku. Zespół najpierw decyduje, czy rozwiązanie pasuje. Jeśli potrafi
+            dostarczyć wartość, przygotowuje raport o odbiorcy, próbkę potencjalnych firm i kwestionariusz wypełniony tym,
             co klient już powiedział. Klient dostaje materiał zwykle po 20–30 minutach: nie zaczyna od pustej strony,
-            tylko poprawia, dopowiada i zatwierdza kontekst. Dopiero na tej podstawie powstaje demo z prawdziwymi
+            tylko poprawia, dopowiada i zatwierdza kontekst. Dopiero na tej podstawie powstaje pokaz z prawdziwymi
             przykładami potencjalnych odbiorców i wiadomości. Na etapie demonstracji nic nie jest wysyłane.
         </Txt>
         <Sidenote>
             Dla własnego procesu zmierz zgodność pól z rozmową, liczbę korekt klienta, czas zespołu, udział decyzji
-            no-fit i przejście do kolejnego etapu. Czas 20–30 minut jest punktem odniesienia z jednego wdrożenia, nie
+            o braku dopasowania i przejście do kolejnego etapu. Czas 20–30 minut jest punktem odniesienia z jednego wdrożenia, nie
             obietnicą dla każdej firmy. Klient nie musi ponownie wykonywać pracy, którą zrobił już podczas rozmowy.
         </Sidenote>
-
-        <PB/>
-        <h2 className="toc">Jak opisać własne wdrożenie</h2>
-        <Table
-            columns={[
-                {header: 'Pole', accessor: 'field'},
-                {header: 'Co wpisać', accessor: 'content'},
-            ]}
-            data={[
-                {field: 'Kontekst', content: 'Segment, rola, kanał, wolumen, długość cyklu i dojrzałość procesu'},
-                {field: 'Problem', content: 'Konkretny koszt, czas, błąd lub ograniczenie przed zmianą'},
-                {field: 'Interwencja', content: 'Model, dane, proces, człowiek, czas pilota i zmiany równoległe'},
-                {field: 'Baseline', content: 'Ten sam KPI przed zmianą lub porównywalna grupa kontrolna'},
-                {field: 'Wynik', content: 'Licznik, mianownik, okres, segmenty i rozkład, nie tylko średnia'},
-                {field: 'Koszt', content: 'Technologia, wdrożenie, kontrola, utrzymanie i incydenty'},
-                {field: 'Ograniczenia', content: 'Braki danych, bias doboru, sezonowość i inne możliwe przyczyny'},
-                {field: 'Decyzja', content: 'Skalować, zmienić, zatrzymać — oraz według jakiego progu'},
-            ]}
-        />
     </Chapter>
 )
 
