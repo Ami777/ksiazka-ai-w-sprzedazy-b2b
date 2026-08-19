@@ -6,6 +6,7 @@ import NumberedList from "@/book-elements/elements/NumberedList/NumberedList.tsx
 import {AiPrompt} from "@/book-elements/elements/AiPrompt/AiPrompt.tsx";
 import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
 import {Tips} from "@/book-elements/elements/Tips/Tips.tsx";
+import {PB} from "@/book-elements/elements/PB/PB.tsx";
 
 const Content = () => (
     <Chapter
@@ -17,9 +18,9 @@ const Content = () => (
     >
         <h2 className="toc">Najpierw funkcja, potem aplikacja</h2>
         <Txt className="justify">
-            Lista narzędzi starzeje się szybciej niż dobrze opisany proces. Dlatego zamiast rankingu „najlepszych AI”
-            potrzebujesz mapy funkcji. Jedno narzędzie może łączyć kilka kategorii, a podobną funkcję mogą realizować
-            różne produkty. <HL>Wybierasz nie model, lecz kompletną ścieżkę od danych do decyzji</HL>.
+            Lista narzędzi starzeje się szybciej niż dobrze opisany proces. Zamiast rankingu „najlepszych AI”
+            potrzebujesz więc mapy funkcji. Jedno narzędzie może należeć do kilku kategorii, a tę samą funkcję mogą
+            realizować różne produkty. <HL>Wybierasz całą drogę od danych do decyzji, nie sam model</HL>.
         </Txt>
         <Table
             columns={[
@@ -32,7 +33,7 @@ const Content = () => (
                 {layer: 'Dane', job: 'Pozyskanie i wzbogacenie informacji', examples: 'CRM, Sales Intelligence, enrichment, formularze', gate: 'Czy mamy prawo i cel, aby te dane przetwarzać?'},
                 {layer: 'Pamięć', job: 'Udostępnienie wiedzy firmowej', examples: 'Baza wiedzy, wyszukiwanie semantyczne, dokumenty', gate: 'Czy źródła mają właściciela, wersję i datę?'},
                 {layer: 'Rozumowanie', job: 'Analiza, synteza i generowanie', examples: 'LLM, multimodalny asystent, klasyfikator', gate: 'Czy zadanie ma testowalną definicję jakości?'},
-                {layer: 'Orkiestracja', job: 'Przekazywanie danych i uruchamianie kroków', examples: 'Make, Zapier, n8n, workflow CRM', gate: 'Co się stanie po błędzie lub duplikacie?'},
+                {layer: 'Sterowanie procesem', job: 'Przekazywanie danych i uruchamianie kroków', examples: 'Make, Zapier, n8n, procesy CRM', gate: 'Co się stanie po błędzie lub duplikacie?'},
                 {layer: 'Kanał', job: 'Kontakt i praca handlowca', examples: 'E-mail, telefon, LinkedIn, wideokonferencja', gate: 'Czy mamy zgodę, właściwy kanał i transparentność?'},
                 {layer: 'Pomiar', job: 'Ocena jakości i wyniku', examples: 'CRM, BI, eksperymenty, audyt rozmów', gate: 'Czy widzimy mianownik, koszt i punkt odniesienia?'},
             ]}
@@ -44,14 +45,14 @@ const Content = () => (
             {title: 'Sales intelligence i enrichment', description: <>Sales Navigator, Apollo, Clay i inne usługi porządkują sygnały o kontach i osobach. Największym ryzykiem jest traktowanie „dostępne publicznie” jako synonimu „wolno dowolnie użyć”. Ustal pochodzenie, aktualność i dopuszczalny cel danych.</>},
             {title: 'CRM z funkcjami AI', description: <>Salesforce, HubSpot, Dynamics i systemy branżowe potrafią podsumowywać, sugerować kolejne działania i uzupełniać rekordy. Przewagą jest kontekst procesu; wadą może być automatyczne utrwalenie błędu w systemie referencyjnym.</>},
             {title: 'Conversation intelligence', description: <>Gong, Clari, Fathom, Fireflies i funkcje spotkań zamieniają rozmowę w transkrypt, notatkę i sygnały jakości. Przed nagrywaniem ustal informowanie uczestników, podstawę prawną, retencję i dostęp.</>},
-            {title: 'Automatyzacja i agenci', description: <>Make, Zapier, n8n oraz automatyzacje natywne łączą skrzynkę, CRM i modele. Zaczynaj od workflowu deterministycznego, a decyzje probabilistyczne dodawaj w miejscach, gdzie istnieje bramka i ślad audytowy.</>},
+            {title: 'Automatyzacja i agenci', description: <>Make, Zapier, n8n oraz automatyzacje natywne łączą skrzynkę, CRM i modele. Zaczynaj od procesu deterministycznego, a decyzje probabilistyczne dodawaj tam, gdzie istnieje bramka i ślad audytowy.</>},
             {title: 'Tworzenie materiałów', description: <>Canva, Gamma, generatory obrazu i aplikacje budowane z AI pomagają tworzyć prezentacje, karuzele i demo. System marki powinien przechowywać paletę, typografię, zasady obrazów i zatwierdzone wzorce, nie tylko jeden „magiczny prompt”.</>},
         ]}/>
         <h2 className="toc">Dwanaście zastosowań z warsztatu handlowca</h2>
         <Txt className="justify">
-            Ten sam zestaw narzędzi można wykorzystać w zupełnie różnych momentach pracy handlowca. Poniższa mapa nie
-            jest rankingiem produktów. Potraktuj ją jak menu problemów: wybierz jedno zadanie, wykonaj mały test, a
-            dopiero po potwierdzeniu wartości dobierz aplikację i integrację.
+            Ten sam zestaw narzędzi przydaje się w różnych momentach pracy handlowca. Poniższa mapa nie jest rankingiem
+            produktów. Wybierz z niej jeden problem i przeprowadź mały test. Aplikację oraz integrację dobierz dopiero
+            wtedy, gdy test potwierdzi wartość.
         </Txt>
         <Table
             columns={[
@@ -78,12 +79,13 @@ const Content = () => (
             Narzędzia natywne w CRM lub poczcie mają wygodny dostęp do historii, lecz ten sam dostęp zwiększa ryzyko.
             Uprawnienia powinny odpowiadać konkretnemu zadaniu, a nie całemu kontu użytkownika „na wszelki wypadek”.
         </Sidenote>
-        <h2 className="toc">Model, aplikacja i workflow to nie to samo</h2>
+        <PB/>
+        <h2 className="toc">Model, aplikacja i proces to nie to samo</h2>
         <Txt className="justify">
-            Model generuje lub klasyfikuje. Aplikacja dodaje interfejs, uprawnienia i integracje. Workflow określa
-            kolejność działań, wyjątki oraz odpowiedzialność. Świetny model w źle zaprojektowanym workflowie może
-            produkować błędy szybciej. Przeciętny model, który otrzymuje dobrą wiedzę, jasny format i przykłady, często
-            zapewnia stabilniejszy wynik.
+            Model generuje lub klasyfikuje. Aplikacja dodaje interfejs, uprawnienia i integracje. Proces określa
+            kolejność działań, wyjątki oraz odpowiedzialność. Świetny model w źle zaprojektowanym procesie może
+            produkować błędy szybciej. Przeciętny model często daje stabilniejszy wynik, jeśli dostanie dobrą wiedzę,
+            jasny format i przykłady.
         </Txt>
         <Sidenote>
             Nie wybieraj modelu na podstawie jednego efektownego promptu. Zbuduj zestaw 20–50 reprezentatywnych
@@ -124,18 +126,19 @@ Warunki konieczne: [REGION, DPA, SSO, LOGI, API, BUDŻET].
         />
         <h2 className="toc">Baza wiedzy: przewaga, która nie mieści się w modelu</h2>
         <Txt className="justify">
-            Wyobraź sobie wspólną skrzynkę, na którą każdego dnia wpadają te same pytania klientów. Połączenie skrzynki,
-            automatyzacji i modelu można zbudować szybko, ale taki układ bez dobrej wiedzy firmowej będzie tylko szybciej
-            produkował niepewne odpowiedzi. Różnicę robi baza najczęstszych pytań, zatwierdzonych odpowiedzi i zasad
-            eskalacji. To ona zamienia ogólny model w asystenta, któremu zespół może zaufać.
+            Wyobraź sobie wspólną skrzynkę, na którą codziennie trafiają te same pytania klientów. Skrzynkę,
+            automatyzację i model można połączyć szybko. Bez dobrej wiedzy firmowej taki układ będzie jednak szybciej
+            produkował niepewne odpowiedzi. Potrzebuje bazy częstych pytań, zatwierdzonych odpowiedzi oraz zasad
+            eskalacji. Dopiero z nimi ogólny model staje się użytecznym asystentem zespołu.
         </Txt>
         <Txt className="justify">
-            W bardziej rozbudowanym wariancie asystent przeszukuje zatwierdzone szablony, cenniki, FAQ i wygrane oferty,
+            W rozbudowanym wariancie asystent przeszukuje zatwierdzone szablony, cenniki, FAQ i wygrane oferty,
             a po spotkaniu przygotowuje follow-up oraz szkic propozycji. Tak działa podejście RAG: model otrzymuje
             potrzebne fragmenty firmowej wiedzy w chwili tworzenia odpowiedzi. Sam skrót „RAG” nie gwarantuje jednak
-            bezpieczeństwa. Ochrona zależy od architektury, umów, kontroli dostępu, retencji i możliwości sprawdzenia,
+            bezpieczeństwa. O tym decydują architektura, umowy, kontrola dostępu, retencja i możliwość sprawdzenia,
             z których dokumentów powstała odpowiedź.
         </Txt>
+        <PB/>
         <Tips title="Minimalny pakiet wiedzy" tips={[
             'Oferta, zakres i wyłączenia opisane językiem klienta.',
             'Przykłady poprawnych i błędnych odpowiedzi wraz z wyjaśnieniem.',
@@ -146,9 +149,9 @@ Warunki konieczne: [REGION, DPA, SSO, LOGI, API, BUDŻET].
         ]}/>
         <h2 className="toc">Minimalny stack wygrywa z kolekcją subskrypcji</h2>
         <Txt className="justify">
-            Zacznij od asystenta, systemu referencyjnego i jednego miejsca orkiestracji. Dodawaj narzędzie tylko wtedy,
-            gdy usuwa konkretne ograniczenie i ma właściciela. Każda nowa integracja zwiększa powierzchnię wycieku,
-            liczbę punktów awarii i koszt diagnostyki. <HL>Jeśli zespół nie potrafi narysować przepływu danych na jednej
+            Zacznij od asystenta, systemu referencyjnego i jednego miejsca, które uruchamia kolejne kroki. Dodaj
+            narzędzie dopiero wtedy, gdy usuwa konkretne ograniczenie i ma właściciela. Każda nowa integracja zwiększa
+            ryzyko wycieku, liczbę punktów awarii i koszt diagnozy. <HL>Jeśli zespół nie potrafi narysować przepływu danych na jednej
             stronie, nie powinien zwiększać autonomii systemu</HL>.
         </Txt>
     </Chapter>

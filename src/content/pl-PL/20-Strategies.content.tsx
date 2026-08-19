@@ -6,6 +6,7 @@ import NumberedList from "@/book-elements/elements/NumberedList/NumberedList.tsx
 import {AiPrompt} from "@/book-elements/elements/AiPrompt/AiPrompt.tsx";
 import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
 import {WorkflowLoop} from "./parts/BookVisuals.tsx";
+import {PB} from "@/book-elements/elements/PB/PB.tsx";
 
 const Content = () => (
     <Chapter
@@ -19,8 +20,8 @@ const Content = () => (
         <Txt className="justify">
             Każdy zespół ma wąskie gardło. Czasem jest nim brak leadów, częściej jakość listy, zbyt późna kwalifikacja,
             słaby dostęp do komitetu zakupowego, wolny follow-up albo brak wiedzy o tym, dlaczego transakcje stoją.
-            Automatyzacja etapu, który nie jest ograniczeniem, tworzy lokalną sprawność bez wyniku. <HL>Najpierw nazwij
-            decyzję, którą chcesz podejmować szybciej lub lepiej</HL>.
+            Automatyzacja etapu, który nie jest wąskim gardłem, usprawnia fragment pracy, ale nie poprawia wyniku.
+            <HL>Najpierw nazwij decyzję, którą chcesz podejmować szybciej lub lepiej</HL>.
         </Txt>
         <Table
             columns={[
@@ -37,10 +38,11 @@ const Content = () => (
                 {symptom: 'Wiele pilotaży bez ROI', constraint: 'Brak właściciela i kryteriów stop/go', test: 'Jednostronicowa karta eksperymentu'},
             ]}
         />
+        <PB/>
         <h2 className="toc">Automatyzuj decyzję, nie tylko czynność</h2>
         <Txt className="justify">
-            Wiele organizacji automatyzuje najpierw to, co łatwo pokazać na demonstracji: notatkę, mail albo slajd.
-            Tymczasem największy koszt często powstaje wcześniej — przez zbyt późną lub nietrafną decyzję. Większą
+            Wiele organizacji zaczyna od tego, co łatwo pokazać na demonstracji: notatki, maila albo slajdu.
+            Największy koszt często powstaje jednak wcześniej, przez zbyt późną lub nietrafną decyzję. Większą
             wartość może przynieść szybsze rozpoznanie właściwego konta, odchylenia cenowego, luki w discovery albo
             momentu, w którym trzeba przerwać pracę nad słabą szansą.
         </Txt>
@@ -54,7 +56,7 @@ const Content = () => (
                 {layer: 'Obserwacja', question: 'Co zmieniło się w rynku, koncie lub rozmowie?', result: 'Nowy dostawca płatności, ruch ceny, nieobecny interesariusz'},
                 {layer: 'Interpretacja', question: 'Co może to znaczyć i z jaką pewnością?', result: 'Hipoteza szansy albo ryzyka z dowodami'},
                 {layer: 'Decyzja', question: 'Co robimy teraz, później albo wcale?', result: 'Priorytet konta, alert, pytanie, stop/no-go'},
-                {layer: 'Działanie', question: 'Jaki krok jest dozwolony i odwracalny?', result: 'Draft, zadanie w CRM, eskalacja do właściciela'},
+                {layer: 'Działanie', question: 'Jaki krok jest dozwolony i odwracalny?', result: 'Szkic, zadanie w CRM, eskalacja do właściciela'},
                 {layer: 'Uczenie', question: 'Czy decyzja okazała się trafna?', result: 'Etykieta wyniku i korekta reguły'},
             ]}
         />
@@ -86,9 +88,9 @@ Zasady:
         />
         <h2 className="toc">Kwalifikacja jako system decyzji</h2>
         <Txt className="justify">
-            Pipeline łatwo zamienia się w rejestr aktywności. Gdy każdy lead otrzymuje podobną uwagę, zespół
-            optymalizuje liczbę ruchów, a nie wartość czasu. W takim procesie AI jest użyteczne nie jako autor kolejnego
-            podsumowania, lecz jako <HL>warstwa standaryzująca ocenę według jawnych kryteriów</HL>.
+            Pipeline łatwo zamienia się w rejestr aktywności. Gdy każdy lead dostaje podobną uwagę, zespół zwiększa
+            liczbę ruchów, zamiast lepiej wykorzystywać czas. AI nie musi wtedy pisać kolejnego podsumowania. Może
+            <HL>pomóc zespołowi oceniać szanse według tych samych, jawnych kryteriów</HL>.
         </Txt>
         <Table
             columns={[
@@ -109,10 +111,11 @@ Zasady:
             Wynik scoringu nie powinien ukrywać braku danych. Zamiast „lead 72/100” pokaż ocenę każdego kryterium,
             cytat lub źródło, poziom pewności oraz pytanie, które może zmienić decyzję.
         </Sidenote>
+        <PB/>
         <h2 className="toc">Personalizacja to trafność, nie liczba zmiennych</h2>
         <Txt className="justify">
-            Wstawienie nazwy uczelni, ostatniego posta i informacji o hobby może zwiększyć „osobistość” tekstu, a
-            jednocześnie obniżyć jego wiarygodność. Dobra personalizacja łączy obserwowalny sygnał biznesowy z
+            Nazwa uczelni, ostatni post i informacja o hobby mogą nadać tekstowi osobisty ton, a jednocześnie obniżyć
+            jego wiarygodność. Dobra personalizacja łączy obserwowalny sygnał biznesowy z
             uzasadnioną hipotezą i prostym pytaniem. Nie udaje znajomości, której nie ma.
         </Txt>
         <Table
@@ -132,41 +135,39 @@ Zasady:
         <Txt className="justify">
             Zakup B2B jest decyzją grupową. LinkedIn w materiale z 2024 r. wskazywał średnio ponad 11 osób w procesie,
             podczas gdy sprzedawca był połączony zwykle z jedną lub dwiema. Liczba jest zależna od segmentu, ale sens
-            pozostaje praktyczny: AI może pomóc zmapować role, interesy i brakujące rozmowy. Nie powinno jednak
+            prowadzi do praktycznego wniosku: AI może pomóc zmapować role, interesy i brakujące rozmowy. Nie powinno jednak
             automatycznie kontaktować wszystkich osób tą samą historią.
         </Txt>
         <h2 className="toc">Tempo eksperymentów bez chaosu</h2>
         <Txt className="justify">
-            Z pomocą AI pomysł może rano stać się prototypem, a wieczorem trafić do pierwszego testu rynkowego. Ta
-            zwinność jest przewagą, jeśli zespół odróżnia prototyp od procesu produkcyjnego. Najpierw walidujesz potrzebę
-            i komunikat, potem wzmacniasz design, integracje i skalę. Ta sama logika działa w materiałach wizualnych:
-            wyodrębnij „DNA stylu”, zapisz paletę, typografię, układ i zasady, a następnie generuj serię w kontrolowanym
-            kontekście.
+            Z pomocą AI poranny pomysł może wieczorem trafić do pierwszego testu rynkowego. Szybkość pomaga tylko wtedy,
+            gdy zespół odróżnia prototyp od procesu produkcyjnego. Najpierw sprawdź potrzebę i komunikat. Dopiero potem
+            dopracuj projekt, integracje i skalę. Przy materiałach wizualnych najpierw opisz paletę, typografię, układ
+            oraz pozostałe zasady stylu, a następnie twórz serię w tym kontekście.
         </Txt>
         <WorkflowLoop/>
-        <h2 className="toc">Adopcja jest częścią architektury</h2>
+        <h2 className="toc">Wdrożenie obejmuje też ludzi</h2>
         <Txt className="justify">
-            Dostęp do licencji nie oznacza zmiany sposobu pracy. Po uruchomieniu AI szybko pojawiają się trzy grupy:
-            superużytkownicy, okazjonalni użytkownicy oraz osoby, które nie zaczynają z powodu braku pewności, wiedzy lub
-            kontekstu. Jeśli wdrożenie opiera się tylko na nagraniach i bibliotece materiałów, różnica między nimi zwykle
-            się utrwala.
+            Sama licencja nie zmienia sposobu pracy. Po uruchomieniu AI część osób używa jej intensywnie, część
+            sporadycznie, a część nie zaczyna z powodu braku pewności, wiedzy lub kontekstu. Jeśli wdrożenie opiera się
+            tylko na nagraniach i bibliotece materiałów, te różnice zwykle się utrwalają.
         </Txt>
         <NumberedList items={[
             {title: 'Wyrównaj minimum', description: <>Krótko przećwicz bezpieczeństwo danych, weryfikację wyniku i jeden wspólny przypadek.</>},
             {title: 'Zbieraj bóle, nie życzenia narzędziowe', description: <>Pytaj „gdzie tracisz czas lub jakość?”, nie „jakiego agenta chcesz?”.</>},
-            {title: 'Pracuj na żywo', description: <>W czterotygodniowym cyklu zespół co tydzień buduje i testuje własny element workflowu.</>},
+            {title: 'Pracuj na żywo', description: <>W czterotygodniowym cyklu zespół co tydzień buduje i testuje własny element procesu.</>},
             {title: 'Włącz lidera działu', description: <>Lider ustala cel, udostępnia dane i usuwa przeszkody; szkolenie nie jest wydarzeniem HR obok procesu.</>},
             {title: 'Zakończ demonstracją wyniku', description: <>Każdy zespół pokazuje działający przypadek, baseline, błędy i decyzję stop/go.</>},
         ]}/>
         <Sidenote>
-            Dobra proporcja startowa to 90% pracy na żywo i 10% materiałów pomocniczych. Nie traktuj jej jak naukowej
-            stałej, lecz jak zasadę projektową: uczestnik ma zbudować nawyk i działający artefakt, a nie tylko obejrzeć kurs.
+            Na początku można przyjąć 90% pracy na żywo i 10% materiałów pomocniczych. To zasada projektowa, nie stała
+            naukowa. Uczestnik ma zbudować nawyk i działający element procesu, a nie tylko obejrzeć kurs.
         </Sidenote>
         <h2 className="toc">Strategia autonomii</h2>
         <Txt className="justify">
-            Zaczynaj od trybu draftu. Następnie pozwól AI proponować klasyfikacje i pola CRM. Automatyczne wykonanie
+            Zaczynaj od trybu szkicu. Następnie pozwól AI proponować klasyfikacje i pola CRM. Automatyczne wykonanie
             włącz dopiero tam, gdzie błędy są tanie, wykrywalne i odwracalne. Wysoką autonomię rezerwuj dla procesu z
-            monitoringiem, limitami, wersjonowaniem i procedurą zatrzymania. <HL>„Human in the loop” ma sens tylko wtedy,
+            monitoringiem, limitami, wersjonowaniem i procedurą zatrzymania. <HL>Kontrola człowieka ma sens tylko wtedy,
             gdy człowiek ma czas, kompetencję i informację potrzebną do realnego zakwestionowania wyniku</HL>.
         </Txt>
     </Chapter>

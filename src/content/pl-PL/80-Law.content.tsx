@@ -6,6 +6,7 @@ import NumberedList from "@/book-elements/elements/NumberedList/NumberedList.tsx
 import {CheckList} from "@/book-elements/elements/CheckList/CheckList.tsx";
 import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
 import {AutoQr} from "@/book-elements/elements/AutoQr/AutoQr.tsx";
+import {PB} from "@/book-elements/elements/PB/PB.tsx";
 
 const Content = () => (
     <Chapter
@@ -21,7 +22,7 @@ const Content = () => (
             opublikowała nowe wytyczne dotyczące transparentności, a AI Omnibus, który wszedł w życie 27 lipca 2026 r.,
             zmienił część obowiązków i harmonogram systemów wysokiego ryzyka. Zawsze sprawdź aktualny tekst aktu,
             przepisy krajowe i konkretny kontekst. <HL>„AI w sprzedaży”
-            nie jest jedną kategorią prawną</HL>: inne obowiązki dotyczą draftu notatki, inne chatbota, a jeszcze inne
+            nie jest jedną kategorią prawną</HL>: inne obowiązki dotyczą szkicu notatki, inne chatbota, a jeszcze inne
             oceny pracownika lub automatycznej decyzji o osobie.
         </Txt>
         <Table
@@ -47,12 +48,13 @@ const Content = () => (
             {title: 'Jaki jest skutek błędu?', description: <>Nietrafny draft, spam, utrata szansy, dyskryminacja, szkoda finansowa, naruszenie prywatności lub prawa pracownika.</>},
         ]}/>
 
+        <PB/>
         <h2 className="toc">RODO: dane zawodowe nadal mogą być osobowe</h2>
         <Txt className="justify">
             Imię, służbowy e-mail, stanowisko, profil społecznościowy, głos, treść rozmowy i ocena zachowania mogą
             odnosić się do zidentyfikowanej osoby. To, że informacja jest publiczna albo dotyczy pracy, nie wyłącza
             RODO. Potrzebujesz celu, podstawy prawnej, minimalizacji, informacji dla osoby, retencji, bezpieczeństwa i
-            realizacji praw. Prawnie uzasadniony interes z art. 6 ust. 1 lit. f nie jest hasłem — wymaga testu celu,
+            realizacji praw. Prawnie uzasadniony interes z art. 6 ust. 1 lit. f nie jest hasłem. Wymaga testu celu,
             niezbędności i równowagi.
         </Txt>
         <Table
@@ -75,11 +77,11 @@ const Content = () => (
             wtedy, gdy identyfikacja osób z danych treningowych i wydobycie ich danych przez zapytania są bardzo mało
             prawdopodobne. Sama nazwa „model anonimowy” nie wystarcza.
         </Sidenote>
-        <h2 className="toc">Administrator, procesor i dostawca modelu</h2>
+        <h2 className="toc">Administrator, podmiot przetwarzający i dostawca modelu</h2>
         <Txt className="justify">
             Firma decydująca, po co analizuje rozmowy lub dane prospektów, zwykle pozostaje administratorem. Dostawca
-            aplikacji może być procesorem dla określonej usługi, ale jego własne cele mogą zmieniać rolę. Sprawdź umowę
-            powierzenia, podprocesorów, transfer poza EOG, retencję, trening na danych, obsługę żądań i usunięcie po
+            aplikacji może być podmiotem przetwarzającym dla określonej usługi, ale jego własne cele mogą zmieniać tę rolę. Sprawdź umowę
+            powierzenia, dalsze podmioty przetwarzające, transfer poza EOG, retencję, trening na danych, obsługę żądań i usunięcie po
             zakończeniu. Weryfikuj konkretny plan produktu — bezpłatny, indywidualny i enterprise nie muszą mieć tych
             samych zasad.
         </Txt>
@@ -88,9 +90,10 @@ const Content = () => (
             Scoring konta przedsiębiorstwa nie zawsze uruchamia art. 22 RODO. Jednak gdy wynik odnosi się do osoby i
             stanowi podstawę decyzji wyłącznie automatycznej wywołującej skutki prawne lub podobnie istotne, potrzebna
             jest odrębna analiza ograniczeń, wyjątków i zabezpieczeń. Niezależnie od art. 22 zachowaj przejrzystość,
-            możliwość korekty i kontrolę biasu. Szczególnej ostrożności wymagają dane szczególnych kategorii,
+            możliwość korekty i kontrolę stronniczości. Szczególnej ostrożności wymagają dane szczególnych kategorii,
             wnioskowanie o cechach oraz łączenie wielu źródeł.
         </Txt>
+        <PB/>
         <h2 className="toc">DPIA i testy przed wdrożeniem</h2>
         <Txt className="justify">
             Ocena skutków dla ochrony danych (DPIA) jest wymagana, gdy rodzaj przetwarzania prawdopodobnie powoduje
@@ -101,10 +104,10 @@ const Content = () => (
 
         <h2 className="toc">Nagranie i transkrypcja rozmowy</h2>
         <Txt className="justify">
-            Narzędzia conversation intelligence przetwarzają nie tylko „notatkę”, lecz głos, treść wypowiedzi,
+            Narzędzia do analizy rozmów przetwarzają nie tylko „notatkę”, lecz głos, treść wypowiedzi,
             nazwiska, stanowiska, informacje o firmie, a czasem dane szczególnych kategorii ujawnione mimochodem.
             Przed spotkaniem ustal cel, podstawę prawną, sposób poinformowania, zakres dostępu, retencję, podprocesorów
-            i transfer danych. Zapewnij realną alternatywę dla osoby, która nie chce nagrania — na przykład notatkę
+            i transfer danych. Zapewnij realną alternatywę dla osoby, która nie chce nagrania, na przykład notatkę
             handlowca bez rejestracji audio.
         </Txt>
         <Sidenote>
@@ -135,6 +138,7 @@ const Content = () => (
             />
         </center>
 
+        <PB/>
         <h2 className="toc">AI Act: co jest istotne dla sprzedaży</h2>
         <Table
             columns={[
@@ -145,7 +149,7 @@ const Content = () => (
                 {date: '2 lutego 2025', scope: 'Zaczęły obowiązywać zakazane praktyki; pierwotny obowiązek AI literacy został zmieniony przez AI Omnibus w lipcu 2026 r.'},
                 {date: '2 sierpnia 2025', scope: 'Zasady governance i obowiązki dostawców modeli ogólnego przeznaczenia.'},
                 {date: '2 sierpnia 2026', scope: 'Między innymi obowiązki transparentności art. 50 oraz pełniejsze egzekwowanie obowiązków GPAI.'},
-                {date: '2 grudnia 2027', scope: 'Według aktualnego harmonogramu Komisji — systemy wysokiego ryzyka z obszarów Annex III.'},
+                {date: '2 grudnia 2027', scope: 'Według aktualnego harmonogramu Komisji: systemy wysokiego ryzyka z obszarów Annex III.'},
                 {date: '2 sierpnia 2028', scope: 'Systemy wysokiego ryzyka wbudowane w produkty regulowane z Annex I.'},
             ]}
         />
@@ -161,7 +165,7 @@ const Content = () => (
             Art. 50 wymaga, aby osoby były informowane, że wchodzą w interakcję z systemem AI, chyba że jest to oczywiste
             dla rozsądnie poinformowanej i uważnej osoby w danym kontekście. Dostawcy mają też obowiązki związane z
             maszynowo czytelnym oznaczaniem treści syntetycznych, a podmioty stosujące — między innymi w odniesieniu do
-            deepfake’ów i niektórych treści dotyczących spraw publicznych. W sprzedaży praktyczna zasada brzmi:
+            deepfake’ów i niektórych treści dotyczących spraw publicznych. W sprzedaży obowiązuje prosta zasada:
             <HL>nie projektuj bota tak, aby odbiorca miał błędne przekonanie, że rozmawia z człowiekiem</HL>.
         </Txt>
         <h3 className="toc">Praktyki zakazane i kontekst pracowniczy</h3>
@@ -190,24 +194,24 @@ const Content = () => (
             logotypach potrzebujesz prawdziwej zgody oraz zgodnego kontekstu.
         </Txt>
 
-        <h2 className="toc">Checklist umowy z dostawcą</h2>
+        <h2 className="toc">Lista kontrolna umowy z dostawcą</h2>
         <CheckList qr={{id: 'law-vendor-contract'}} items={[
-            {title: 'Role i cele', description: 'Kto jest administratorem/procesorem i czy dostawca używa danych do własnych celów?'},
+            {title: 'Role i cele', description: 'Kto jest administratorem lub podmiotem przetwarzającym i czy dostawca używa danych do własnych celów?'},
             {title: 'Trening i retencja', description: 'Czy treści uczą model, jak długo istnieją i jak wymusić usunięcie?'},
-            {title: 'Lokalizacja i transfer', description: 'Gdzie są dane, jakie mechanizmy transferu i podprocesorzy?'},
+            {title: 'Lokalizacja i transfer', description: 'Gdzie są dane, jakie mechanizmy transferu i dalsze podmioty przetwarzające?'},
             {title: 'Bezpieczeństwo', description: 'SSO, MFA, role, szyfrowanie, logi, izolacja tenantów i obsługa incydentu.'},
             {title: 'Prawa osób', description: 'Dostęp, sprostowanie, usunięcie, sprzeciw i możliwość odnalezienia danych.'},
             {title: 'Własność i poufność', description: 'Prawa do wejścia/wyniku, tajemnica, indemnifikacja i zakazane użycia.'},
             {title: 'Zmiana usługi', description: 'Powiadomienie o zmianach modelu, podprocesorów, funkcji i regulaminu.'},
             {title: 'Wyjście', description: 'Eksport, usunięcie, potwierdzenie i ciągłość procesu po zakończeniu.'},
         ]}/>
-        <h2 className="toc">Minimalny pakiet governance</h2>
+        <h2 className="toc">Minimalny pakiet zarządzania AI</h2>
         <CheckList qr={{id: 'law-governance'}} items={[
             {title: 'Rejestr systemów i use case’ów', description: 'Właściciel, cel, dane, dostawca, użytkownicy i poziom autonomii.'},
             {title: 'Klasyfikacja ryzyka', description: 'Wpływ błędu, wykrywalność, odwracalność i osoby dotknięte.'},
             {title: 'Polityka danych', description: 'Co wolno wklejać, anonimizować, przechowywać i udostępniać.'},
             {title: 'Kompetencje zespołu', description: 'Szkolenie adekwatne do roli, test wiedzy i aktualizacje mimo niewiążącego statusu AI literacy.'},
-            {title: 'Testy i monitoring', description: 'Złoty zestaw, guardraile, próbki, incydenty i drift.'},
+            {title: 'Testy i monitoring', description: 'Złoty zestaw, ograniczenia bezpieczeństwa, próbki, incydenty i zmiany jakości w czasie.'},
             {title: 'Nadzór i odwołanie', description: 'Kto zatwierdza, jak zgłosić błąd i jak zatrzymać system.'},
             {title: 'Przegląd prawny', description: 'RODO, PKE, AI Act, prawo pracy, IP i umowy dla konkretnego procesu.'},
         ]}/>

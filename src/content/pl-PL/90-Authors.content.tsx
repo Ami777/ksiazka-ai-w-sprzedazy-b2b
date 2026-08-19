@@ -45,38 +45,38 @@ const Content = () => (
     >
         <h2 className="toc">Praca zbiorowa</h2>
         <Txt className="justify">
-            Ta książka powstała z połączenia kilku perspektyw: sprzedaży, zarządzania zespołem, automatyzacji,
-            technologii i komunikacji. Dzięki temu jeden proces możesz zobaczyć oczami handlowca, managera oraz osoby,
-            która musi go bezpiecznie zbudować i utrzymać.
+            Autorzy patrzą na AI z perspektywy sprzedaży, zarządzania zespołem, automatyzacji, technologii i
+            komunikacji. Ten sam proces opisują więc handlowiec, manager oraz osoba, która musi go bezpiecznie zbudować
+            i utrzymać.
         </Txt>
 
         <AuthorProfile name="Jakub Król" image="/authors/jakub-krol.png">
-            Od 15 lat wdraża rozwiązania IT w biznesie. Jako Head of AI projektował i odpowiadał za implementację
+            Od 15 lat wdraża rozwiązania IT w biznesie. Jako Head of AI projektował i odpowiadał za wdrożenie
             dedykowanych rozwiązań AI w małych i średnich firmach oraz globalnych organizacjach. Szkolił setki osób i
             dziesiątki firm. Do publikacji wniósł materiał o researchu nowych rynków, lokalizacji komunikacji i
             wielojęzycznym outboundzie B2B.
         </AuthorProfile>
 
         <AuthorProfile name="Jarosław Kałasz" image="/authors/jaroslaw-kalasz.png">
-            Przedsiębiorca i founder ITrix, pomagający firmom porządkować sprzedaż przez automatyzację procesów,
-            wdrożenia CRM i cyfryzację operacji. W publikacji współtworzy praktyczne workflowy prospectingu oraz
+            Przedsiębiorca i założyciel ITrix. Pomaga firmom porządkować sprzedaż przez automatyzację procesów,
+            wdrożenia CRM i cyfryzację operacji. W publikacji współtworzy praktyczne procesy prospectingu oraz
             procesu rozmowa → transkrypcja → CRM → follow-up.
         </AuthorProfile>
 
         <AuthorProfile name="Katarzyna Gorzędowska" image="/authors/katarzyna-gorzedowska.png" breakBefore>
             Przedsiębiorczyni i inwestorka na rynku nieruchomości. Wykorzystuje AI i social media do wsparcia
             sprzedaży, wynajmu i marketingu. Tworzy materiały i społeczność „AI + social media w nieruchomościach”. Do
-            publikacji dostarczyła case study automatyzacji komunikacji z klientami i najemcami.
+            publikacji dostarczyła studium przypadku automatyzacji komunikacji z klientami i najemcami.
         </AuthorProfile>
 
         <AuthorProfile name="Michał Trubacz">
-            Wniósł do książki perspektywę kwalifikacji sprzedaży B2B, jakości pipeline’u i wykorzystania AI do
-            standaryzacji decyzji. Jego podejście przypomina, że celem nie jest maksymalizacja liczby leadów, lecz
+            Wniósł do książki doświadczenie z kwalifikacją sprzedaży B2B, jakością pipeline’u i wykorzystaniem AI do
+            ujednolicania decyzji. Celem tego podejścia nie jest maksymalizacja liczby leadów, lecz
             wcześniejsze rozpoznawanie szans o realnym potencjale.
         </AuthorProfile>
 
         <AuthorProfile name="Piotr Cieluchowski">
-            Pokazuje, jak wydobyć „DNA wizualne” marki, utrzymać kontekst pomiędzy slajdami i zbudować powtarzalny
+            Pokazuje, jak opisać styl wizualny marki, utrzymać kontekst pomiędzy slajdami i zbudować powtarzalny
             system produkcji materiałów sprzedażowych wspierany przez modele multimodalne.
         </AuthorProfile>
 
@@ -98,14 +98,14 @@ const Content = () => (
             organizacjami, między innymi Mercedes-Benz, Santander, GE, Medicover, Allegro, Otodom i T-Mobile. Jest
             prelegentką konferencji krajowych i międzynarodowych; w 2024 r. zajęła pierwsze miejsce podczas
             I love Marketing & Technology AI Day. Do publikacji wniosła perspektywę zarządzania zmianą oraz trzy
-            case studies AI jako warstwy poprawiającej decyzje sprzedażowe.
+            studia przypadków, w których AI wspiera decyzje sprzedażowe.
         </AuthorProfile>
 
         <AuthorProfile name="Patryk Omiotek" image="/authors/patryk-omiotek.jpg" breakBefore>
             Założyciel Web Amigos, architekt oprogramowania z ponad 15-letnim doświadczeniem. Projektuje agentów AI
             i dedykowane systemy cyfrowe łączące dane, procesy i automatyzację. Współpracował między innymi ze
             startupami z Doliny Krzemowej oraz z Academy of Motion Picture Arts and Sciences, SiriusXM,
-            ProSiebenSat.1 i Disney. W publikacji współtworzy case studies dotyczące agentowego researchu,
+            ProSiebenSat.1 i Disney. W publikacji współtworzy studia przypadków dotyczące researchu wykonywanego przez agentów,
             monitoringu rynku i asystenta wiedzy opartego na RAG.
         </AuthorProfile>
 
@@ -125,15 +125,15 @@ const Content = () => (
             ]}
             data={[
                 {week: '1', result: 'Mapa procesu, baseline, ryzyko i 20 przypadków testowych', gate: 'Jeden właściciel i jedna hipoteza'},
-                {week: '2', result: 'Copilot używany ręcznie, zapis poprawek i błędów', gate: 'Rubryka jakości działa na próbce'},
-                {week: '3', result: 'Automatyczny transport danych i kolejka zatwierdzeń', gate: 'Logi, fallback i kill switch'},
+                {week: '2', result: 'Asystent używany ręcznie, zapis poprawek i błędów', gate: 'Kryteria jakości działają na próbce'},
+                {week: '3', result: 'Automatyczne przekazywanie danych i kolejka zatwierdzeń', gate: 'Logi, ścieżka zastępcza i wyłącznik awaryjny'},
                 {week: '4', result: 'Porównanie A/B lub przed/po oraz decyzja stop/go', gate: 'Korzyść netto przy zachowanych guardrailach'},
             ]}
         />
         <Txt className="justify">
             Zacznij od procesu, który boli, ale którego błąd da się zatrzymać przed klientem. Zbuduj dowód, że wynik jest
-            lepszy od baseline’u. Dopiero wtedy zwiększaj wolumen i autonomię. <HL>Najlepszym wdrożeniem nie jest to,
-            które najwięcej robi samo, lecz to, które najpewniej poprawia decyzje ludzi</HL>.
+            lepszy od punktu odniesienia. Dopiero wtedy zwiększaj wolumen i autonomię. <HL>Dobre wdrożenie nie robi jak
+            najwięcej samodzielnie. Ma pomagać ludziom podejmować lepsze decyzje</HL>.
         </Txt>
     </Chapter>
 )

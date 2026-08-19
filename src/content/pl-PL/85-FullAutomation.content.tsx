@@ -13,7 +13,7 @@ const Content = () => (
     <Chapter
         intro={{
             title: 'Pełna automatyzacja pozyskiwania klientów B2B',
-            subtitle: 'Jak połączyć research, kontakt, dialog i konwersję — na przykładzie GigaSell.AI.',
+            subtitle: 'Jak połączyć research, kontakt, dialog i konwersję na przykładzie GigaSell.AI.',
             titleClassName: 'text-5xl! leading-tight',
         }}
         colorSchema={{accent: '#075e54', textOnAccent: '#ffffff', lightBg: '#dcf5ef'}}
@@ -43,14 +43,14 @@ const Content = () => (
             Osobny generator tekstu może skrócić pisanie, lecz nie naprawi złej listy, braku wiedzy, opóźnionej reakcji
             ani zgubionego follow-upu. W badaniu InsideSales z 2021 r. na ponad 55 mln aktywności i 5,7 mln leadów
             inbound konwersja była osiem razy wyższa przy pierwszej próbie kontaktu w ciągu pięciu minut niż później,
-            do 24 godzin. Liczby nie należy przenosić na cold outbound, ale zasada jest uniwersalna: wartość powstaje na
-            styku jakości i czasu reakcji.
+            do 24 godzin. Tej liczby nie należy przenosić na cold outbound. W procesie inbound pokazuje ona, że
+            liczą się zarówno jakość, jak i czas reakcji.
         </Txt>
         <Txt className="justify">
             Z kolei McKinsey opisał w 2025 r. anonimową firmę przemysłową, która po połączeniu ponad dziesięciu źródeł,
             priorytetyzacji szans i generowania propozycji wartości uzyskała 40% wyższą konwersję oraz 30% szybszą
-            realizację leadów. To case study firmy doradczej, nie uniwersalny benchmark, ale pokazuje ważną zależność:
-            rezultat pojawił się po spięciu danych, decyzji i działania, a nie po dodaniu samego interfejsu czatu.
+            realizację leadów. To studium przypadku firmy doradczej, nie uniwersalny punkt odniesienia. Wynik pojawił
+            się po połączeniu danych, decyzji i działania, a nie po dodaniu samego interfejsu czatu.
         </Txt>
         <AutonomousAcquisitionFlow/>
 
@@ -62,13 +62,13 @@ const Content = () => (
             ]}
             data={[
                 {layer: '1. Cel kampanii', definition: 'Jedna końcowa konwersja i zakaz samodzielnej zmiany celu przez agenta.'},
-                {layer: '2. ICP i wykluczenia', definition: 'Fit, no-fit, suppression list, dozwolone źródła i wynik „brak dopasowania”.'},
+                {layer: '2. ICP i wykluczenia', definition: 'Fit, no-fit, lista wykluczeń, dozwolone źródła i wynik „brak dopasowania”.'},
                 {layer: '3. Odkrycie', definition: 'Karta dowodów oddzielająca fakt, wniosek i niepewność.'},
                 {layer: '4. Wiedza', definition: 'Wersjonowane produkty, przykłady, ceny, ograniczenia i zakazane obietnice.'},
-                {layer: '5. Kontakt', definition: 'Kanał, kolejność, timing i treść wynikające z prawa, sygnału i segmentu.'},
+                {layer: '5. Kontakt', definition: 'Kanał, kolejność, moment i treść wynikające z prawa, sygnału i segmentu.'},
                 {layer: '6. Dialog i pamięć', definition: 'Klasyfikacja intencji, odpowiedzi z wiedzy, kontekst, limit czasu i liczba prób.'},
                 {layer: '7. Konwersja', definition: 'Próg gotowości oraz komplet historii, dowodów, obiekcji i następnego kroku.'},
-                {layer: '8. Nadzór', definition: 'Logi, wersje, próbki jakości, limity, opt-out, alerty i kill switch.'},
+                {layer: '8. Nadzór', definition: 'Logi, wersje, próbki jakości, limity, rezygnacje, alerty i wyłącznik awaryjny.'},
             ]}
         />
 
@@ -84,7 +84,7 @@ const Content = () => (
                 {system: 'Proponowanie segmentu i kąta rozmowy', human: 'Odpowiedzialność za strategię i obietnicę', condition: 'Hipoteza jest widoczna jako hipoteza'},
                 {system: 'Tworzenie oraz planowanie komunikacji', human: 'Decyzję o legalności kanału i uruchomieniu', condition: 'Zgody, limity, opt-out i audyt'},
                 {system: 'Odpowiedzi na typowe pytania z bazy wiedzy', human: 'Wyjątki, negocjacje i zobowiązania', condition: 'Cytowane źródło i próg eskalacji'},
-                {system: 'Klasyfikację intencji i następny krok', human: 'Rozstrzygnięcie niejednoznacznego fitu', condition: 'Dowód, confidence i możliwość override'},
+                {system: 'Klasyfikację intencji i następny krok', human: 'Rozstrzygnięcie niejednoznacznego dopasowania', condition: 'Dowód, poziom pewności i możliwość zmiany decyzji'},
                 {system: 'Logowanie oraz aktualizację zatwierdzonych pól', human: 'Właścicielstwo relacji i jakości CRM', condition: 'Zmiana widoczna przed nadpisaniem'},
             ]}
         />
@@ -93,7 +93,7 @@ const Content = () => (
         <Txt className="justify">
             GigaSell.AI łączy wyszukiwanie potencjalnych firm, wzbogacanie wiedzy o kontach, przygotowanie dopasowanej
             komunikacji, wieloetapowy follow-up, odpowiedzi z wiedzy o produkcie i przekazanie kontaktu po osiągnięciu
-            ustalonego celu. Niezależnie od wybranej platformy zwróć uwagę na trzy decyzje architektoniczne.
+            ustalonego celu. Niezależnie od wybranej platformy sprawdź trzy decyzje projektowe.
         </Txt>
         <NumberedList items={[
             {title: 'Najpierw próbka i dopasowanie', description: <>Przed kampanią zespół może pokazać przykładowe konta i komunikację. Demo nie powinno wysyłać wiadomości; służy zatwierdzeniu kierunku.</>},
@@ -115,37 +115,38 @@ const Content = () => (
             ]}
             data={[
                 {situation: 'Brak jednoznacznego ICP i propozycji wartości', risk: 'Agent skaluje przypadkową listę i ogólny przekaz', step: 'Ręczny research oraz 10–20 rozmów'},
-                {situation: 'Kilka bardzo dużych kont rocznie', risk: 'Relacja i praca account teamu dominują nad wolumenem', step: 'Copilot researchu i account planning'},
-                {situation: 'Oferta zmienia się przy każdym kliencie', risk: 'Baza wiedzy nie definiuje bezpiecznych zobowiązań', step: 'Asystent discovery i draft oferty'},
+                {situation: 'Kilka bardzo dużych kont rocznie', risk: 'Relacja i praca zespołu obsługującego konto dominują nad wolumenem', step: 'Asystent researchu i planowania konta'},
+                {situation: 'Oferta zmienia się przy każdym kliencie', risk: 'Baza wiedzy nie definiuje bezpiecznych zobowiązań', step: 'Asystent discovery i szkic oferty'},
                 {situation: 'Brak zgody na kanał lub niejasna podstawa', risk: 'Skala zwiększa skutek naruszenia', step: 'Analiza prawna oraz proces pozyskiwania zgód'},
-                {situation: 'CRM i dane są niespójne', risk: 'Automatyzacja powiela duplikaty i błędne tożsamości', step: 'Porządek danych, reguły merge i routing'},
-                {situation: 'Zespół nie ma właściciela wyjątków', risk: 'Human in the loop staje się martwą kolejką', step: 'SLA, dyżur, limity i kill switch'},
+                {situation: 'CRM i dane są niespójne', risk: 'Automatyzacja powiela duplikaty i błędne tożsamości', step: 'Porządek danych, reguły łączenia i przekazywania rekordów'},
+                {situation: 'Zespół nie ma właściciela wyjątków', risk: 'Kontrola człowieka staje się martwą kolejką', step: 'SLA, dyżur, limity i wyłącznik awaryjny'},
             ]}
         />
 
+        <PB/>
         <h2 className="toc">Uruchamiaj autonomię etapami</h2>
         <NumberedList items={[
             {title: 'Tryb obserwacji', description: <>System analizuje historyczne przypadki i nie wykonuje akcji. Porównujesz wynik z decyzjami zespołu.</>},
-            {title: 'Tryb sugestii', description: <>AI tworzy karty kont, wiadomości i next steps, ale człowiek wszystko zatwierdza.</>},
+            {title: 'Tryb sugestii', description: <>AI tworzy karty kont, wiadomości i następne kroki, ale człowiek wszystko zatwierdza.</>, pb: true},
             {title: 'Tryb ograniczonej egzekucji', description: <>Automatycznie przechodzą tylko sprawdzone klasy niskiego ryzyka, z limitami i opóźnieniem umożliwiającym zatrzymanie.</>},
             {title: 'Tryb zarządzania wyjątkami', description: <>Człowiek nadzoruje dashboard, próbkę oraz przypadki przekraczające progi. Każda nowa klasa zaczyna ponownie od sugestii.</>},
         ]}/>
         <CheckList qr={{id: 'automation-readiness'}} items={[
             {title: 'Cel i baseline', description: 'Jedna konwersja, obecny wynik, koszt i czas procesu.'},
-            {title: 'ICP i wykluczenia', description: 'Kryteria fit/no-fit, dozwolone źródła oraz suppression list.'},
+            {title: 'ICP i wykluczenia', description: 'Kryteria fit/no-fit, dozwolone źródła oraz lista wykluczeń.'},
             {title: 'Prawo kanału', description: 'Udokumentowana analiza odbiorcy, zgody, treści, kanału i opt-out.'},
             {title: 'Wersjonowana wiedza', description: 'Oferta, ceny, dowody, zakazy i właściciele dokumentów.'},
             {title: 'Testy graniczne', description: 'Brak danych, konflikt, duplikat, zły odbiorca, skarga i awaria.'},
             {title: 'Hand-off', description: 'Próg gotowości, komplet przekazania, właściciel i czas reakcji.'},
-            {title: 'KPI i guardraile', description: 'Jakość, czas, lejek, koszt, skargi, błędy i porównywalna kohorta.'},
-            {title: 'Kill switch', description: 'Jedna osoba może zatrzymać wysyłkę, kolejkę i kolejne akcje.'},
+            {title: 'KPI i ograniczenia bezpieczeństwa', description: 'Jakość, czas, lejek, koszt, skargi, błędy i porównywalna kohorta.', pb: true},
+            {title: 'Wyłącznik awaryjny', description: 'Jedna osoba może zatrzymać wysyłkę, kolejkę i kolejne akcje.'},
         ]}/>
 
         <PB/>
         <h2 className="toc">Karta autonomicznej kampanii</h2>
         <AiPrompt
             qr={{id: 'automation-charter'}}
-            title="Zaprojektuj system od celu do bezpiecznego hand-offu"
+            title="Zaprojektuj system od celu do bezpiecznego przekazania"
             prompt={`Zaprojektuj kartę autonomicznego procesu pozyskiwania klientów B2B dla:
 - oferta: [OFERTA],
 - ICP: [ICP],
@@ -163,10 +164,10 @@ Najpierw wypisz braki i hipotezy. Następnie przygotuj:
 Dla każdej nieodwracalnej akcji podaj właściciela i wymagany dowód. Nie zakładaj, że cold outreach jest dozwolony. Nie wymyślaj danych, zgód ani funkcji narzędzi.`}
         />
         <Txt className="justify">
-            Najlepszy test pełnej automatyzacji nie brzmi „ile osób zastąpi?”, lecz: czy system szybciej rozpoznaje
+            Pełnej automatyzacji nie oceniaj pytaniem „ile osób zastąpi?”. Sprawdź, czy system szybciej rozpoznaje
             właściwy moment, prowadzi spójny dialog, zatrzymuje się przy niepewności i przekazuje handlowcowi lepiej
-            przygotowaną relację. Jeśli nie potrafisz tego pokazać na porównywalnej kohorcie, masz efektowne demo — nie
-            jeszcze działający system pozyskiwania klientów.
+            przygotowaną relację. Jeśli nie potrafisz tego pokazać na porównywalnej kohorcie, masz efektowne demo, ale
+            jeszcze nie działający system pozyskiwania klientów.
         </Txt>
     </Chapter>
 )

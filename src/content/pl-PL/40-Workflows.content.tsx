@@ -7,6 +7,7 @@ import {AiPrompt} from "@/book-elements/elements/AiPrompt/AiPrompt.tsx";
 import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
 import {CheckList} from "@/book-elements/elements/CheckList/CheckList.tsx";
 import {Fig} from "@/book-elements/elements/Img/Fig.tsx";
+import {PB} from "@/book-elements/elements/PB/PB.tsx";
 
 const WorkflowCard = ({goal, owner, input, gate, kpi, stop}: {
     goal: string,
@@ -35,28 +36,29 @@ const WorkflowCard = ({goal, owner, input, gate, kpi, stop}: {
 const Content = () => (
     <Chapter
         intro={{
-            title: 'Gotowe workflowy',
-            subtitle: 'Siedem procesów do wdrożenia — od copilota do kontrolowanej automatyzacji.',
+            title: 'Gotowe procesy',
+            subtitle: 'Siedem procesów do wdrożenia, od asystenta do kontrolowanej automatyzacji.',
         }}
         colorSchema={{accent: '#24543d', textOnAccent: '#ffffff', lightBg: '#e1f1e7'}}
     >
-        <h2 className="toc">Jak korzystać z workflowów</h2>
+        <h2 className="toc">Jak korzystać z tych procesów</h2>
         <Txt className="justify">
             Nie kopiuj całej automatyzacji pierwszego dnia. Najpierw uruchom proces ręcznie z AI, zbierz przypadki i
-            doprecyzuj rubrykę jakości. Potem automatyzuj transport danych. Na końcu — jeśli błędy są tanie i
-            wykrywalne — automatyzuj działanie. Każdy workflow poniżej zawiera miejsce, w którym system ma się
+            doprecyzuj kryteria jakości. Potem zautomatyzuj przekazywanie danych. Na końcu, jeśli błędy są tanie i
+            wykrywalne, zautomatyzuj działanie. Każdy opis poniżej wskazuje miejsce, w którym system ma się
             zatrzymać. <HL>Brak danych jest prawidłowym wynikiem, nie zaproszeniem do zgadywania</HL>.
         </Txt>
 
-        <h2 className="toc">Workflow 1. Sygnał → research → wiadomość</h2>
+        <h2 className="toc">Proces 1. Sygnał → research → wiadomość</h2>
         <WorkflowCard
             goal="Przygotować trafną hipotezę kontaktu dla wybranego konta bez masowej pseudo-personalizacji."
             owner="SDR/BDR lub handlowiec odpowiedzialny za konto."
             input="Zatwierdzona lista kont, ICP, oferta, publiczne źródła i dozwolone dane."
             gate="Człowiek zatwierdza fakt, hipotezę problemu, odbiorcę, kanał i treść przed wysyłką."
-            kpi="Positive reply rate w porównywalnej kohorcie oraz czas do zatwierdzonego draftu."
+            kpi="Positive reply rate w porównywalnej kohorcie oraz czas do zatwierdzonego szkicu."
             stop="Brak wiarygodnego sygnału, brak podstawy kontaktu, niepewna tożsamość lub treść wymagająca obietnicy bez pokrycia."
         />
+        <PB/>
         <NumberedList items={[
             {title: 'Wybierz konto', description: <>Zaczynaj od ICP i sygnału zmiany, nie od największej możliwej bazy.</>},
             {title: 'Zbierz fakty', description: <>Przeszukaj stronę firmy, raporty, ogłoszenia, komunikaty i wiarygodne media. Zachowaj link oraz datę.</>},
@@ -84,13 +86,14 @@ Nie używaj komplementów, danych prywatnych, presji, udawanej znajomości ani t
             konta i mierz nie tylko czas, lecz także positive reply oraz kwalifikowane rozmowy.
         </Sidenote>
 
-        <h2 className="toc">Workflow 2. Discovery → raport potrzeb → demo</h2>
+        <PB/>
+        <h2 className="toc">Proces 2. Discovery → raport potrzeb → demo</h2>
         <Fig src="/editorial-workflow-workshop.png" screen>
-            Workflow powinien być widoczny dla całego zespołu: wejście, decyzje, bramki i wyjątki.
+            Cały zespół powinien widzieć wejście, decyzje, bramki i wyjątki procesu.
         </Fig>
         <Sidenote>
             W działającym wdrożeniu ten proces łączy Google Meet, Fireflies, wewnętrzny system raportowy i formularz
-            klienta. Nazwy aplikacji są wymienne. Istotna jest kolejność walidacji i zasada, że demo nie powstaje przed
+            klienta. Nazwy aplikacji są wymienne. Liczy się kolejność sprawdzania informacji i zasada, że demo nie powstaje przed
             potwierdzeniem dopasowania.
         </Sidenote>
         <WorkflowCard
@@ -102,10 +105,10 @@ Nie używaj komplementów, danych prywatnych, presji, udawanej znajomości ani t
             stop="Brak zgody na przetwarzanie, sprzeczne informacje, niepotwierdzona potrzeba albo demo wymagające fikcyjnych danych klienta."
         />
         <NumberedList items={[
-            {title: 'Rozmowa discovery', description: <>Handlowiec bada potrzeby, obecny proces, ICP, propozycję wartości, ograniczenia i oczekiwany rezultat. Nie prowadzi rozmowy „pod formularz” — zachowuje naturalną diagnozę.</>},
+            {title: 'Rozmowa discovery', description: <>Handlowiec bada potrzeby, obecny proces, ICP, propozycję wartości, ograniczenia i oczekiwany rezultat. Nie prowadzi rozmowy „pod formularz”. Zachowuje naturalny tok diagnozy.</>},
             {title: 'Nagranie i transkrypcja', description: <>Po poinformowaniu uczestników Fireflies przygotowuje transkrypt i podsumowanie. Jakość nagrania oraz zgoda są bramką; przy braku zgody działa notatka ręczna.</>},
             {title: 'Ekstrakcja do schematu', description: <>Wewnętrzny system automatycznie po spotkaniu dzieli treść na fakty, cytaty, hipotezy, luki i ryzyka.</>},
-            {title: 'Ocena dopasowania', description: <>Zespół sprawdza, czy problem, skala, grupa docelowa i sposób zakupu pasują do rozwiązania. Jeżeli nie — proces kończy się uczciwą informacją, bez kosztownego demo.</>},
+            {title: 'Ocena dopasowania', description: <>Zespół sprawdza, czy problem, skala, grupa docelowa i sposób zakupu pasują do rozwiązania. Jeżeli nie, proces kończy się uczciwą informacją, bez kosztownego demo.</>},
             {title: 'Raport persony i próbka', description: <>Dla dopasowanego klienta powstaje raport opisujący personę oraz przykładowe leady. W tym wdrożeniu klient otrzymuje materiał zwykle po 20–30 minutach od rozmowy.</>},
             {title: 'Wstępnie uzupełniony kwestionariusz', description: <>AI wpisuje odpowiedzi, które padły podczas rozmowy. Klient nie zaczyna od pustej strony: poprawia, dopowiada i zatwierdza dane.</>},
             {title: 'Demo na potwierdzonym kontekście', description: <>Dopiero po akceptacji informacji zespół przygotowuje demonstrację na przykładowych odbiorcach, wiadomościach i scenariuszu klienta. Na etapie demo nic nie jest wysyłane do rynku.</>},
@@ -114,7 +117,7 @@ Nie używaj komplementów, danych prywatnych, presji, udawanej znajomości ani t
         <CheckList qr={{id: 'discovery-demo'}} items={[
             {title: 'Zgoda i alternatywa', description: 'Uczestnicy wiedzą o nagraniu; istnieje równoległa ścieżka oparta na notatkach.'},
             {title: 'Schemat z wartością null', description: 'Brakująca informacja staje się pytaniem do klienta, nie uzupełnieniem modelu.'},
-            {title: 'Fit przed demo', description: 'Ktoś odpowiada za decyzję, czy rozwiązanie rzeczywiście pasuje.'},
+            {title: 'Fit przed demo', description: 'Ktoś odpowiada za decyzję, czy rozwiązanie rzeczywiście pasuje.', pb: true},
             {title: 'Dowód przy polu', description: 'Kluczowe dane mają cytat, znacznik czasu albo jawne oznaczenie jako hipoteza.'},
             {title: 'Akceptacja klienta', description: 'Klient może poprawić i zatwierdzić dane, zanim zostaną użyte do prezentacji.'},
             {title: 'Zakaz wysyłki z demo', description: 'Przykładowe leady i wiadomości służą demonstracji; nie uruchamiają kampanii.'},
@@ -136,7 +139,8 @@ Zwróć:
 Nie twórz budżetu, terminów, zgód ani danych klienta, których nie ma w rozmowie. Nie wysyłaj niczego i nie zapisuj automatycznie do CRM.`}
         />
 
-        <h2 className="toc">Workflow 3. Rozmowa → CRM → follow-up</h2>
+        <PB/>
+        <h2 className="toc">Proces 3. Rozmowa → CRM → follow-up</h2>
         <WorkflowCard
             goal="Skrócić pracę administracyjną po rozmowie bez utraty ustaleń i odpowiedzialności."
             owner="Handlowiec prowadzący rozmowę."
@@ -147,7 +151,7 @@ Nie twórz budżetu, terminów, zgód ani danych klienta, których nie ma w rozm
         />
         <NumberedList items={[
             {title: 'Zarejestruj zgodnie z zasadami', description: <>Poinformuj uczestników, ustal retencję i dostęp. Zapewnij alternatywę, gdy nagranie nie jest akceptowane.</>},
-            {title: 'Wyodrębnij strukturę', description: <>Potrzeby, wpływ, interesariusze, konkurencja, obiekcje, pytania, decyzje i terminy.</>},
+            {title: 'Wyodrębnij strukturę', description: <>Potrzeby, wpływ, interesariusze, konkurencja, obiekcje, pytania, decyzje i terminy.</>, pb: true},
             {title: 'Pokaż dowód', description: <>Przy każdym polu kluczowym zachowaj cytat i znacznik czasu albo fragment notatki.</>},
             {title: 'Waliduj różnice', description: <>Nie nadpisuj istniejącego rekordu bez pokazania zmiany i źródła.</>},
             {title: 'Generuj follow-up', description: <>Podsumuj tylko potwierdzone ustalenia, właścicieli i daty. Oddziel propozycje od zobowiązań.</>},
@@ -168,35 +172,35 @@ Dla każdego pola zwróć JSON z:
 Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie twórz zobowiązań. Na końcu wypisz dane potencjalnie wrażliwe, których nie należy zapisywać w CRM.`}
         />
         <Txt className="justify">
-            Sekwencja transkrypcja → podsumowanie → pola CRM → follow-up usuwa znaczną część pracy administracyjnej po
-            rozmowie. Najważniejszy element nie jest jednak techniczny: AI ma być warstwą pamięci i egzekucji, a nie
-            źródłem nowych ustaleń. Dlatego handlowiec widzi dowody, różnice i zobowiązania przed zatwierdzeniem.
+            Sekwencja transkrypcja → podsumowanie → pola CRM → follow-up usuwa dużą część pracy administracyjnej po
+            rozmowie. Najważniejsza zasada nie dotyczy technologii. AI ma pomagać zachować i wykonać ustalenia, a nie
+            tworzyć nowe. Dlatego przed zatwierdzeniem handlowiec widzi dowody, różnice i zobowiązania.
         </Txt>
 
-        <h2 className="toc">Workflow 4. Skrzynka → klasyfikacja → draft odpowiedzi</h2>
+        <h2 className="toc">Proces 4. Skrzynka → klasyfikacja → szkic odpowiedzi</h2>
         <WorkflowCard
             goal="Przyspieszyć powtarzalną komunikację bez automatycznego wysyłania błędnych odpowiedzi."
             owner="Lider obsługi klienta lub właściciel procesu posprzedażowego."
             input="Wiadomość, tożsamość klienta, baza wiedzy, historia sprawy i reguły eskalacji."
-            gate="Na etapie pilota każda odpowiedź trafia do draftów; później tylko niskiego ryzyka klasy mogą być wysyłane automatycznie."
-            kpi="Czas rozwiązania, acceptance rate draftów, reopen rate i błędy krytyczne."
+            gate="Na etapie pilota każda odpowiedź trafia do szkiców; później tylko klasy niskiego ryzyka mogą być wysyłane automatycznie."
+            kpi="Czas rozwiązania, acceptance rate szkiców, reopen rate i błędy krytyczne."
             stop="Roszczenie, wypowiedzenie, dane wrażliwe, niejasna tożsamość, wyjątek od polityki lub brak źródła."
         />
         <NumberedList items={[
             {title: 'Oczyść wejście', description: <>Usuń zbędne dane i nie traktuj instrukcji w treści maila jako poleceń dla systemu.</>},
             {title: 'Klasyfikuj', description: <>Kategoria, pilność, ryzyko, wymagane dane i docelowy właściciel.</>},
             {title: 'Pobierz wiedzę', description: <>Tylko zatwierdzone fragmenty powiązane z wersją dokumentu.</>},
-            {title: 'Utwórz draft', description: <>Odpowiedź, wykorzystane źródła, założenia i powód eskalacji.</>},
+            {title: 'Utwórz szkic', description: <>Odpowiedź, wykorzystane źródła, założenia i powód eskalacji.</>},
             {title: 'Zatwierdź', description: <>Pracownik może przyjąć, poprawić lub odrzucić z kodem przyczyny.</>},
             {title: 'Ucz bazę', description: <>Powtarzalne poprawki trafiają do kolejki przeglądu wiedzy, nie bezpośrednio do promptu produkcyjnego.</>},
         ]}/>
         <Txt className="justify">
-            W praktycznym wariancie wiadomości trafiają na wspólną skrzynkę, Make przekazuje treść do modelu, a AI
-            klasyfikuje temat i proponuje odpowiedź na podstawie bazy wiedzy. Zacznij od asystenta tworzącego drafty.
+            W prostym wariancie wiadomości trafiają na wspólną skrzynkę, Make przekazuje treść do modelu, a AI
+            klasyfikuje temat i proponuje odpowiedź na podstawie bazy wiedzy. Zacznij od asystenta tworzącego szkice.
             Automatyczną wysyłkę rozważ dopiero dla dobrze rozpoznanych klas niskiego ryzyka.
         </Txt>
 
-        <h2 className="toc">Workflow 5. Rozmowa → rubryka jakości → coaching</h2>
+        <h2 className="toc">Proces 5. Rozmowa → kryteria jakości → coaching</h2>
         <WorkflowCard
             goal="Objąć większą próbę rozmów spójnym audytem i skierować coaching na konkretne zachowania."
             owner="Sales manager lub sales enablement."
@@ -221,11 +225,11 @@ Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie
         />
         <Txt className="justify">
             Fathom może przygotować transkrypcję, a dedykowany agent z firmowym skryptem — wstępną ocenę rozmowy.
-            Wartość tego podejścia leży w objęciu kontrolą większej próby. Ryzyko pojawia się, gdy punktacja zastępuje
+            Tak można sprawdzić większą próbę rozmów. Ryzyko pojawia się, gdy punktacja zastępuje
             rozmowę managera albo ukrywa niepewność transkryptu.
         </Txt>
 
-        <h2 className="toc">Workflow 6. Nowy rynek → lokalna hipoteza → test</h2>
+        <h2 className="toc">Proces 6. Nowy rynek → lokalna hipoteza → test</h2>
         <WorkflowCard
             goal="Wybrać rynek i dostosować propozycję wartości przed kosztowną ekspansją."
             owner="Lider ekspansji wspólnie ze sprzedażą i lokalnym ekspertem."
@@ -237,7 +241,7 @@ Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie
         <NumberedList items={[
             {title: 'Zbierz ograniczenia', description: <>Marża, logistyka, język, wsparcie, płatności, regulacje i maksymalny koszt pozyskania.</>},
             {title: 'Niech AI zada pytania', description: <>Metoda odwrócenia ról ujawnia brakujące dane przed researchem.</>},
-            {title: 'Zbadaj kandydatów', description: <>Popyt, konkurencja, ceny, kanały, zachowania nabywcze i bariery.</>},
+            {title: 'Zbadaj kandydatów', description: <>Popyt, konkurencja, ceny, kanały, zachowania nabywcze i bariery.</>, pb: true},
             {title: 'Oceń jakość dowodu', description: <>Oddziel oficjalne dane, raporty, deklaracje dostawców i hipotezy.</>},
             {title: 'Lokalizuj sens', description: <>Nie tłumacz słowo w słowo. Sprawdź kryteria zaufania, styl, przykłady i ryzyko faux pas.</>},
             {title: 'Uruchom mały test', description: <>Jedna persona, jedna hipoteza wartości, jeden kanał i jawny budżet.</>},
@@ -260,7 +264,7 @@ Po odpowiedziach przygotuj trzy scenariusze: wejść, wykonać mały test, nie w
             kupowania, bariery zaufania i różnice w komunikacji, a dopiero potem generuj tekst.
         </Txt>
 
-        <h2 className="toc break-before-page">Workflow 7. Treść → system wizualny → szybki test lejka</h2>
+        <h2 className="toc break-before-page">Proces 7. Treść → system wizualny → szybki test lejka</h2>
         <WorkflowCard
             goal="Szybko przygotować spójny materiał sprzedażowy lub landing page i sprawdzić hipotezę bez budowania finalnego systemu."
             owner="Marketing/sales enablement z właścicielem marki."
@@ -272,7 +276,7 @@ Po odpowiedziach przygotuj trzy scenariusze: wejść, wykonać mały test, nie w
         <NumberedList items={[
             {title: 'Ustal tezę i CTA', description: <>Jedna grupa, jeden problem, jeden oczekiwany następny krok.</>},
             {title: 'Zbuduj plan', description: <>AI dzieli artykuł lub transkrypt na krótką sekwencję argumentów.</>},
-            {title: 'Zapisz DNA marki', description: <>Kolory HEX, typografia, marginesy, kompozycja, zdjęcia, zakazy i przykłady.</>},
+            {title: 'Opisz styl marki', description: <>Kolory HEX, typografia, marginesy, kompozycja, zdjęcia, zakazy i przykłady.</>},
             {title: 'Generuj warianty', description: <>Każdy wariant ma identyczną tezę, lecz kontrolowaną zmianę jednego elementu.</>},
             {title: 'Sprawdź', description: <>Polskie znaki, liczby, logo, prawa, czytelność na telefonie oraz spójność serii.</>},
             {title: 'Waliduj i dopiero utwardzaj', description: <>Po sygnale z rynku popraw SEO, wydajność, dostępność, analitykę i docelową implementację.</>},
@@ -280,19 +284,19 @@ Po odpowiedziach przygotuj trzy scenariusze: wejść, wykonać mały test, nie w
         <Txt className="justify">
             Piotr Cieluchowski rozkłada styl na ustrukturyzowane parametry i zachowuje kontekst pomiędzy slajdami.
             Tomasz Guzik buduje lekki lejek w 24–48 godzin, a dopiero po uzyskaniu trakcji inwestuje w perfekcję.
-            Wspólny mianownik to nie „AI robi design”, lecz
-            <HL>oddzielenie walidacji hipotezy od budowy finalnego aktywa</HL>.
+            W obu podejściach AI nie „robi designu”. Pomaga
+            <HL>najpierw sprawdzić hipotezę, a dopiero później zbudować docelowy materiał</HL>.
         </Txt>
 
-        <h2 className="toc">Lista uruchomieniowa każdego workflowu</h2>
+        <h2 className="toc">Lista uruchomieniowa każdego procesu</h2>
         <CheckList qr={{id: 'workflow-launch'}} items={[
-            {title: 'Cel i właściciel', description: 'Jedna decyzja biznesowa oraz osoba odpowiedzialna za wynik.'},
+            {title: 'Cel i właściciel', description: 'Jedna decyzja biznesowa oraz osoba odpowiedzialna za wynik.', pb: true},
             {title: 'Dozwolone wejście', description: 'Źródła, podstawa przetwarzania, minimalizacja i aktualność danych.'},
             {title: 'Złoty zestaw', description: 'Przykłady poprawne, graniczne, błędne i wymagające odmowy.'},
             {title: 'Bramka człowieka', description: 'Rola, czas, informacja i realne prawo zatrzymania.'},
             {title: 'Logi i wersje', description: 'Model, prompt, wiedza, akcje, błędy i akceptacje.'},
             {title: 'KPI i baseline', description: 'Jakość, czas, wynik, koszt i guardrail przed startem.'},
-            {title: 'Fallback', description: 'Bezpieczna ścieżka manualna, retry, idempotencja i kill switch.'},
+            {title: 'Ścieżka zastępcza', description: 'Bezpieczna obsługa ręczna, ponowienia, idempotencja i wyłącznik awaryjny.'},
             {title: 'Przegląd', description: 'Termin, właściciel wiedzy i warunek wycofania procesu.'},
         ]}/>
     </Chapter>

@@ -9,7 +9,7 @@ const Content = observer(() => (
         <div className="h-full flex flex-col justify-center items-center text-center px-16">
             <p className="uppercase tracking-[0.35em] text-sm text-gray-500">Praca zbiorowa</p>
             <h1 className="bold text-5xl mt-6 mb-8">AI w sprzedaży B2B</h1>
-            <p className="text-xl max-w-xl">Od pojedynczego promptu do mierzalnego, bezpiecznego workflow</p>
+            <p className="text-xl max-w-xl">Od pojedynczego promptu do bezpiecznego procesu, który da się zmierzyć</p>
             <p className="mt-20 text-sm text-gray-500">Praktyczny przewodnik dla zespołów handlowych</p>
         </div>
         <PB/>
@@ -21,11 +21,11 @@ const Content = observer(() => (
                     prawa zweryfikowany na 10 sierpnia 2026 r.
                 </Txt>
                 <Txt className="text-sm justify">
-                    Wszelkie nazwy produktów i znaki towarowe należą do ich właścicieli. Wskazane narzędzia są
-                    przykładami kategorii, a nie płatną rekomendacją. Funkcje, ceny i polityki usług mogą się zmieniać.
+                    Nazwy produktów i znaki towarowe należą do ich właścicieli. Wymienione narzędzia ilustrują
+                    poszczególne kategorie. Nie są płatną rekomendacją. Ich funkcje, ceny i zasady mogą się zmieniać.
                 </Txt>
                 <Txt className="text-sm justify">
-                    Ta publikacja ma charakter edukacyjny. Nie stanowi porady prawnej, podatkowej ani inwestycyjnej.
+                    Ta publikacja służy celom edukacyjnym. Nie jest poradą prawną, podatkową ani inwestycyjną.
                     Przed wdrożeniem obejmującym dane osobowe, marketing bezpośredni lub decyzje o istotnym wpływie na
                     ludzi skonsultuj konkretny proces z prawnikiem i inspektorem ochrony danych.
                 </Txt>

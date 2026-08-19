@@ -6,6 +6,7 @@ import NumberedList from "@/book-elements/elements/NumberedList/NumberedList.tsx
 import {CheckList} from "@/book-elements/elements/CheckList/CheckList.tsx";
 import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
 import {EvidenceLadder} from "./parts/BookVisuals.tsx";
+import {PB} from "@/book-elements/elements/PB/PB.tsx";
 
 const Content = () => (
     <Chapter
@@ -17,10 +18,10 @@ const Content = () => (
     >
         <h2 className="toc">Jedna liczba nie wystarczy</h2>
         <Txt className="justify">
-            Jeżeli dashboard pokazuje tylko liczbę wygenerowanych wiadomości, system nauczy organizację generować
+            Jeżeli dashboard pokazuje tylko liczbę wygenerowanych wiadomości, organizacja nauczy się generować
             wiadomości. Jeżeli pokazuje wyłącznie response rate, może nagradzać kontrowersyjne zaczepki. Jeżeli mierzy
-            tylko oszczędzony czas, może ukryć koszt poprawek i utracone zaufanie. <HL>Dobry system KPI łączy jakość,
-            przepływ, rezultat, ekonomię i ryzyko</HL>.
+            tylko oszczędzony czas, może ukryć koszt poprawek i utracone zaufanie. <HL>Dlatego KPI muszą obejmować
+            jakość, przebieg procesu, wynik, ekonomię i ryzyko</HL>.
         </Txt>
         <Table
             columns={[
@@ -90,10 +91,10 @@ const Content = () => (
         />
         <h2 className="toc">KPI sprzedażowe: buduj lejek przyczynowy</h2>
         <Txt className="justify">
-            AI najpierw zmienia zachowanie operacyjne, dopiero potem wynik. Jeżeli automatyzujesz research, oczekujesz
-            skrócenia czasu przygotowania i większego pokrycia źródłami. To powinno zwiększyć trafność wiadomości, potem
-            positive reply rate, liczbę kwalifikowanych rozmów i w końcu pipeline. Gdy skaczesz od liczby promptów do
-            przychodu, tracisz możliwość diagnozy.
+            AI najpierw zmienia sposób pracy, a dopiero potem może wpłynąć na wynik. Po automatyzacji researchu sprawdź,
+            czy skrócił się czas przygotowania i wzrosło pokrycie źródłami. Następnie obserwuj trafność wiadomości,
+            positive reply rate, liczbę kwalifikowanych rozmów i pipeline. Przeskok od liczby promptów do przychodu
+            uniemożliwia diagnozę.
         </Txt>
         <Table
             columns={[
@@ -114,7 +115,7 @@ const Content = () => (
             W analizie InsideSales z 2021 r. obejmującej ponad 55 mln aktywności, 5,7 mln leadów inbound i ponad 400
             firm współczynnik konwersji był osiem razy wyższy dla pierwszej próby w ciągu pięciu minut niż dla prób
             podejmowanych później, do 24 godzin. To mocny argument za mierzeniem speed-to-lead, ale nie uniwersalna
-            obietnica: dane dotyczą leadów przychodzących i pochodzą od dostawcy technologii sprzedażowej.
+            obietnica. Dane dotyczą leadów przychodzących i pochodzą od dostawcy technologii sprzedażowej.
         </Sidenote>
         <h2 className="toc">Positive reply zamiast surowego response rate</h2>
         <Txt className="justify">
@@ -123,9 +124,10 @@ const Content = () => (
             termin powrotu. Raportuj osobno odpowiedzi neutralne, negatywne, automatyczne i skargi. Dla e-maila pokazuj
             także delivery rate, ponieważ poprawa odpowiedzi może wynikać ze zmiany jakości listy.
         </Txt>
+        <PB/>
         <h2 className="toc">Ekonomia pełnego procesu</h2>
         <Txt className="justify">
-            Koszt AI to nie tylko subskrypcja. Dodaj integrację, czyszczenie danych, przygotowanie wiedzy, ocenę wyników,
+            Subskrypcja jest tylko częścią kosztu AI. Dodaj integrację, czyszczenie danych, przygotowanie wiedzy, ocenę wyników,
             poprawki, monitoring, incydenty i koszt zmiany dostawcy. Z drugiej strony nie licz całego „zaoszczędzonego
             czasu” jako przychodu. Wartość pojawia się dopiero, gdy czas zostaje przeniesiony na czynność o większej
             wartości lub pozwala uniknąć zatrudnienia.

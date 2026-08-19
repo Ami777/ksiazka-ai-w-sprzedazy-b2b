@@ -60,7 +60,7 @@ export const EvidenceLadder = () => {
     const items = [
         ['Najmocniejsze', 'Eksperyment z grupą kontrolną i miarą biznesową'],
         ['Mocne', 'Dane przed/po z porównywalnym procesem i stabilnym mianownikiem'],
-        ['Pomocnicze', 'Ankieta z opisaną próbą albo case study konkretnej firmy'],
+        ['Pomocnicze', 'Ankieta z opisaną próbą albo studium przypadku konkretnej firmy'],
         ['Sygnał', 'Deklaracja autora, demo dostawcy, pojedynczy sukces'],
         ['Hipoteza', 'Opinia, obietnica narzędzia, wynik bez punktu odniesienia'],
     ];
@@ -89,7 +89,7 @@ export const RiskMatrix = () => (
             <div className="p-3 rounded bg-emerald-100">Automatyzuj po teście: formatowanie, notatki, tagowanie.</div>
             <div className="p-3 rounded bg-amber-100">Wymagaj zatwierdzenia: oferta, rekomendacja, kwalifikacja.</div>
             <strong className="p-3">Trudno wykryć</strong>
-            <div className="p-3 rounded bg-amber-100">Próbkuj i audytuj: personalizacja, enrichment, scoring.</div>
+            <div className="p-3 rounded bg-amber-100">Próbkuj i audytuj: personalizacja, wzbogacanie danych, scoring.</div>
             <div className="p-3 rounded bg-red-100">Nie automatyzuj bez mocnych kontroli: zobowiązania, dane wrażliwe, decyzje o prawach ludzi.</div>
         </div>
         <SourceCaption>Macierz autonomii: poziom automatyzacji zależy od wykrywalności i skutku błędu, nie od atrakcyjności demonstracji.</SourceCaption>
@@ -101,11 +101,11 @@ export const AutonomousAcquisitionFlow = () => {
         ['1', 'Cel i ICP', 'Jawna konwersja, wykluczenia i priorytety'],
         ['2', 'Odkrycie', 'Konta, sygnały i publiczne źródła'],
         ['3', 'Wiedza', 'Oferta, dowody, reguły i ograniczenia'],
-        ['4', 'Kontakt', 'Dozwolony kanał, trafna hipoteza i timing'],
+        ['4', 'Kontakt', 'Dozwolony kanał, trafna hipoteza i moment'],
         ['5', 'Dialog', 'Klasyfikacja intencji, odpowiedź i pytania'],
         ['6', 'Pamięć', 'Stan relacji, kontekst i zaplanowany powrót'],
         ['7', 'Konwersja', 'Umówienie rozmowy, kwalifikacja albo CRM'],
-        ['8', 'Nadzór', 'Logi, KPI, wyjątki, audyt i kill switch'],
+        ['8', 'Nadzór', 'Logi, KPI, wyjątki, audyt i wyłącznik awaryjny'],
     ];
 
     return (
