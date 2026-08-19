@@ -49,9 +49,9 @@ const Content = () => (
         ]}/>
         <h2 className="toc">Dwanaście zastosowań z warsztatu handlowca</h2>
         <Txt className="justify">
-            Mateusz Wyciślik pokazuje, że ten sam zestaw narzędzi można ułożyć wokół bardzo różnych momentów pracy.
-            Poniższa mapa nie jest rankingiem produktów. To lista zadań, dla których można najpierw wykonać mały test,
-            a dopiero potem wybrać aplikację i integrację.
+            Ten sam zestaw narzędzi można wykorzystać w zupełnie różnych momentach pracy handlowca. Poniższa mapa nie
+            jest rankingiem produktów. Potraktuj ją jak menu problemów: wybierz jedno zadanie, wykonaj mały test, a
+            dopiero po potwierdzeniu wartości dobierz aplikację i integrację.
         </Txt>
         <Table
             columns={[
@@ -124,15 +124,17 @@ Warunki konieczne: [REGION, DPA, SSO, LOGI, API, BUDŻET].
         />
         <h2 className="toc">Baza wiedzy: przewaga, która nie mieści się w modelu</h2>
         <Txt className="justify">
-            Katarzyna Gorzędowska opisuje automatyzację odpowiedzi na wiadomości najemców. Technicznie można połączyć
-            skrzynkę, Make i model w kilka godzin. O jakości decyduje jednak baza najczęstszych pytań, zatwierdzonych
-            odpowiedzi i standardów eskalacji. To ona zamienia ogólny model w asystenta konkretnej firmy.
+            Wyobraź sobie wspólną skrzynkę, na którą każdego dnia wpadają te same pytania klientów. Połączenie skrzynki,
+            automatyzacji i modelu można zbudować szybko, ale taki układ bez dobrej wiedzy firmowej będzie tylko szybciej
+            produkował niepewne odpowiedzi. Różnicę robi baza najczęstszych pytań, zatwierdzonych odpowiedzi i zasad
+            eskalacji. To ona zamienia ogólny model w asystenta, któremu zespół może zaufać.
         </Txt>
         <Txt className="justify">
-            Anna Prończuk-Omiotek i Patryk Omiotek opisują dodatkowo asystenta RAG dla zespołu B2B: przeszukuje
-            zatwierdzone szablony, cenniki, FAQ i wygrane oferty, aby po spotkaniu przygotować follow-up oraz draft
-            propozycji. RAG nie oznacza automatycznie bezpieczeństwa. Ochrona zależy od architektury, umów, kontroli
-            dostępu, retencji i tego, czy odpowiedź rzeczywiście wskazuje użyte fragmenty wiedzy.
+            W bardziej rozbudowanym wariancie asystent przeszukuje zatwierdzone szablony, cenniki, FAQ i wygrane oferty,
+            a po spotkaniu przygotowuje follow-up oraz szkic propozycji. Tak działa podejście RAG: model otrzymuje
+            potrzebne fragmenty firmowej wiedzy w chwili tworzenia odpowiedzi. Sam skrót „RAG” nie gwarantuje jednak
+            bezpieczeństwa. Ochrona zależy od architektury, umów, kontroli dostępu, retencji i możliwości sprawdzenia,
+            z których dokumentów powstała odpowiedź.
         </Txt>
         <Tips title="Minimalny pakiet wiedzy" tips={[
             'Oferta, zakres i wyłączenia opisane językiem klienta.',

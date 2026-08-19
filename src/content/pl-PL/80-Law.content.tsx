@@ -18,8 +18,9 @@ const Content = () => (
         <h2 className="toc">Stan prawny trzeba datować</h2>
         <Txt className="justify">
             Ten rozdział odzwierciedla stan zweryfikowany 10 sierpnia 2026 r. AI Act jest wdrażany etapami, Komisja
-            opublikowała nowe wytyczne dotyczące transparentności, a harmonogram systemów wysokiego ryzyka został
-            zmieniony. Zawsze sprawdź aktualny tekst aktu, przepisy krajowe i konkretny kontekst. <HL>„AI w sprzedaży”
+            opublikowała nowe wytyczne dotyczące transparentności, a AI Omnibus, który wszedł w życie 27 lipca 2026 r.,
+            zmienił część obowiązków i harmonogram systemów wysokiego ryzyka. Zawsze sprawdź aktualny tekst aktu,
+            przepisy krajowe i konkretny kontekst. <HL>„AI w sprzedaży”
             nie jest jedną kategorią prawną</HL>: inne obowiązki dotyczą draftu notatki, inne chatbota, a jeszcze inne
             oceny pracownika lub automatycznej decyzji o osobie.
         </Txt>
@@ -141,7 +142,7 @@ const Content = () => (
                 {header: 'Zakres', accessor: 'scope'},
             ]}
             data={[
-                {date: '2 lutego 2025', scope: 'Zakazane praktyki oraz obowiązek zapewnienia odpowiedniego poziomu AI literacy.'},
+                {date: '2 lutego 2025', scope: 'Zaczęły obowiązywać zakazane praktyki; pierwotny obowiązek AI literacy został zmieniony przez AI Omnibus w lipcu 2026 r.'},
                 {date: '2 sierpnia 2025', scope: 'Zasady governance i obowiązki dostawców modeli ogólnego przeznaczenia.'},
                 {date: '2 sierpnia 2026', scope: 'Między innymi obowiązki transparentności art. 50 oraz pełniejsze egzekwowanie obowiązków GPAI.'},
                 {date: '2 grudnia 2027', scope: 'Według aktualnego harmonogramu Komisji — systemy wysokiego ryzyka z obszarów Annex III.'},
@@ -149,10 +150,11 @@ const Content = () => (
             ]}
         />
         <Txt className="justify">
-            Obowiązek AI literacy z art. 4 dotyczy dostawców i podmiotów stosujących systemy AI. Środki powinny
-            odpowiadać wiedzy, doświadczeniu, szkoleniu, kontekstowi użycia i osobom, na które system oddziałuje. Dla
-            zespołu sprzedaży oznacza to coś więcej niż szkolenie z promptów: rozpoznawanie konfabulacji, danych
-            osobowych, ograniczeń automatyzacji, zasad kanałów, eskalacji oraz wpływu na klienta.
+            AI Omnibus zastąpił wiążący obowiązek firm dotyczący AI literacy niewiążącą zachętą, przenosząc większy
+            ciężar promocji kompetencji na Komisję i państwa członkowskie. Nie jest to jednak dobry powód, aby porzucić
+            szkolenia. Zespół, który zatwierdza wyniki AI, musi umieć rozpoznawać konfabulacje, dane osobowe, ograniczenia
+            automatyzacji, zasady kanałów, potrzebę eskalacji oraz wpływ błędu na klienta. To kontrola jakości procesu,
+            nawet jeśli nie wynika już wprost z obowiązku szkoleniowego firmy.
         </Txt>
         <h3 className="toc">Transparentność kontaktu i treści</h3>
         <Txt className="justify">
@@ -204,7 +206,7 @@ const Content = () => (
             {title: 'Rejestr systemów i use case’ów', description: 'Właściciel, cel, dane, dostawca, użytkownicy i poziom autonomii.'},
             {title: 'Klasyfikacja ryzyka', description: 'Wpływ błędu, wykrywalność, odwracalność i osoby dotknięte.'},
             {title: 'Polityka danych', description: 'Co wolno wklejać, anonimizować, przechowywać i udostępniać.'},
-            {title: 'AI literacy', description: 'Szkolenie adekwatne do roli, test wiedzy i aktualizacje.'},
+            {title: 'Kompetencje zespołu', description: 'Szkolenie adekwatne do roli, test wiedzy i aktualizacje mimo niewiążącego statusu AI literacy.'},
             {title: 'Testy i monitoring', description: 'Złoty zestaw, guardraile, próbki, incydenty i drift.'},
             {title: 'Nadzór i odwołanie', description: 'Kto zatwierdza, jak zgłosić błąd i jak zatrzymać system.'},
             {title: 'Przegląd prawny', description: 'RODO, PKE, AI Act, prawo pracy, IP i umowy dla konkretnego procesu.'},

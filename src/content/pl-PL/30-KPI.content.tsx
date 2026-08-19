@@ -163,12 +163,6 @@ const Content = () => (
             {title: 'Guardraile', description: 'Skargi, opt-out, halucynacje istotne, dane bez uprawnienia i nieautoryzowane akcje.'},
             {title: 'Wersja systemu', description: 'Model, prompt, baza wiedzy i workflow przypisane do wyniku.'},
         ]}/>
-        <Txt className="justify">
-            LinkedIn i Ipsos raportowali w 2025 r. między innymi deklarowany wzrost response rate o 28% wśród zespołów
-            używających AI do personalizacji oraz średnie skrócenie cyklu o tydzień przy automatyzacji CRM. To dobry
-            benchmark hipotezy, ale nie target do skopiowania. Twoim źródłem prawdy jest eksperyment na własnym
-            procesie, z własnym segmentem i kosztem.
-        </Txt>
     </Chapter>
 )
 

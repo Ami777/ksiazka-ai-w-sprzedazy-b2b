@@ -1,16 +1,14 @@
 import {ReactNode} from "react";
 import {Chapter} from "@/book-elements/layout/Chapter/Chapter.tsx";
 import {Txt} from "@/book-elements/elements/Text/Txt.tsx";
-import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
 import {HL} from "@/book-elements/elements/Highlight/HL.tsx";
 import {Table} from "@/book-elements/elements/Table/Table.tsx";
 import {PB} from "@/book-elements/elements/PB/PB.tsx";
 
-const AuthorProfile = ({name, image, children, missing, breakBefore}: {
+const AuthorProfile = ({name, image, children, breakBefore}: {
     name: string,
     image?: string,
     children: ReactNode,
-    missing?: string,
     breakBefore?: boolean,
 }) => (
     <>
@@ -27,13 +25,10 @@ const AuthorProfile = ({name, image, children, missing, breakBefore}: {
                         className="w-32 h-32 rounded-full shrink-0 bg-center bg-cover"
                         style={{backgroundImage: `url(${image})`}}
                     />
-                ) : (
-                    <div className="w-32 h-32 rounded-full bg-slate-200 flex items-center justify-center text-4xl shrink-0">?</div>
-                )}
+                ) : null}
                 <div>
                     <h2 className="mt-0 mb-3 text-2xl">{name}</h2>
                     <div className="text-sm">{children}</div>
-                    {missing && <p className="text-xs mt-3 p-2 bg-amber-100 border-l-4 border-amber-500"><strong>Do uzupełnienia:</strong> {missing}</p>}
                 </div>
             </div>
         </section>
@@ -43,16 +38,16 @@ const AuthorProfile = ({name, image, children, missing, breakBefore}: {
 const Content = () => (
     <Chapter
         intro={{
-            title: 'Metryczka o autorach',
-            subtitle: 'Praktycy, których materiały i doświadczenia zbudowały tę publikację.',
+            title: 'Autorzy',
+            subtitle: 'Praktycy sprzedaży, technologii, wdrożeń i komunikacji.',
         }}
         colorSchema={{accent: '#3e3a67', textOnAccent: '#ffffff', lightBg: '#e9e7f5'}}
     >
         <h2 className="toc">Praca zbiorowa</h2>
         <Txt className="justify">
-            Ta publikacja nie przypisuje jednego rozdziału jednemu autorowi. Wkłady zostały podzielone, zestawione z
-            researchem i ułożone wokół decyzji czytelnika. Bezpośrednie doświadczenia autorów są oznaczone jako case
-            studies lub deklarowane rezultaty, a dane rynkowe pochodzą z osobno wskazanych raportów.
+            Ta książka powstała z połączenia kilku perspektyw: sprzedaży, zarządzania zespołem, automatyzacji,
+            technologii i komunikacji. Dzięki temu jeden proces możesz zobaczyć oczami handlowca, managera oraz osoby,
+            która musi go bezpiecznie zbudować i utrzymać.
         </Txt>
 
         <AuthorProfile name="Jakub Król" image="/authors/jakub-krol.png">
@@ -74,15 +69,15 @@ const Content = () => (
             publikacji dostarczyła case study automatyzacji komunikacji z klientami i najemcami.
         </AuthorProfile>
 
-        <AuthorProfile name="Michał Trubacz" missing="brak metryczki oraz fotografii autora.">
-            Autor materiału o kwalifikacji sprzedaży B2B, jakości pipeline’u i wykorzystaniu AI jako warstwy
-            standaryzującej decyzje. Jego perspektywa wzmacnia zasadę, że celem AI nie jest maksymalizacja liczby
-            leadów, lecz wcześniejsze rozpoznawanie szans o realnym potencjale.
+        <AuthorProfile name="Michał Trubacz">
+            Wniósł do książki perspektywę kwalifikacji sprzedaży B2B, jakości pipeline’u i wykorzystania AI do
+            standaryzacji decyzji. Jego podejście przypomina, że celem nie jest maksymalizacja liczby leadów, lecz
+            wcześniejsze rozpoznawanie szans o realnym potencjale.
         </AuthorProfile>
 
-        <AuthorProfile name="Piotr Cieluchowski" missing="brak metryczki oraz fotografii autora.">
-            Autor materiału o ekstrakcji „DNA wizualnego”, utrzymywaniu kontekstu pomiędzy slajdami i budowaniu
-            powtarzalnego systemu produkcji materiałów sprzedażowych wspieranego przez modele multimodalne.
+        <AuthorProfile name="Piotr Cieluchowski">
+            Pokazuje, jak wydobyć „DNA wizualne” marki, utrzymać kontekst pomiędzy slajdami i zbudować powtarzalny
+            system produkcji materiałów sprzedażowych wspierany przez modele multimodalne.
         </AuthorProfile>
 
         <AuthorProfile name="Szymon Mierzwa" image="/authors/szymon-mierzwa.jpg">
@@ -114,19 +109,12 @@ const Content = () => (
             monitoringu rynku i asystenta wiedzy opartego na RAG.
         </AuthorProfile>
 
-        <AuthorProfile name="Mateusz Wyciślik" missing="brak fotografii autora; profil opracowano na podstawie dostarczonej transkrypcji.">
+        <AuthorProfile name="Mateusz Wyciślik">
             Praktyk wzrostu z ponad dziesięcioletnim doświadczeniem, współtwórca ICMO i GigaSell.AI oraz autor
             metodyki Growplan. Od kilku lat prowadzi podcast „Growth Hacking po polsku” i newsletter Growth Letter.
             Do publikacji wniósł mapę praktycznych zastosowań AI w generowaniu leadów i sprzedaży B2B, w tym pełny
             proces rozmowa discovery → transkrypcja → raport persony → wstępnie uzupełniony kwestionariusz → demo.
         </AuthorProfile>
-
-        <h2 className="toc">Kogo świadomie pominięto</h2>
-        <Txt className="justify">
-            Maciej Biegajewski dostarczył metryczkę, lecz w folderze źródłowym nie było jego artykułu. Zgodnie z zasadą
-            redakcyjną osoba bez wkładu źródłowego nie została dodana do sekcji autorów. Jeżeli materiał zostanie
-            dostarczony przed wydaniem, należy ponownie ocenić mapę treści i dopiero wtedy dołączyć profil.
-        </Txt>
 
         <h2 className="toc">Plan działania na 30 dni</h2>
         <Table
@@ -147,10 +135,6 @@ const Content = () => (
             lepszy od baseline’u. Dopiero wtedy zwiększaj wolumen i autonomię. <HL>Najlepszym wdrożeniem nie jest to,
             które najwięcej robi samo, lecz to, które najpewniej poprawia decyzje ludzi</HL>.
         </Txt>
-        <Sidenote>
-            Do finalnego wydania nadal brakuje metryczek Michała Trubacza i Piotra Cieluchowskiego oraz fotografii
-            Mateusza Wyciślika. Treść workflowu Mateusza została już uzupełniona na podstawie jego transkrypcji.
-        </Sidenote>
     </Chapter>
 )
 

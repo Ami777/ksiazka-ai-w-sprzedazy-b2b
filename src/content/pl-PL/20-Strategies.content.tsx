@@ -39,10 +39,10 @@ const Content = () => (
         />
         <h2 className="toc">Automatyzuj decyzję, nie tylko czynność</h2>
         <Txt className="justify">
-            Anna Prończuk-Omiotek i Patryk Omiotek zwracają uwagę na częsty paradoks: organizacja automatyzuje to, co
-            łatwo pokazać — notatkę, mail albo slajd — choć największy koszt powstaje przez zbyt późną lub nietrafną
-            decyzję. Wartość może leżeć w szybszym rozpoznaniu właściwego konta, odchylenia cenowego, luki w discovery
-            albo momentu, w którym trzeba przerwać pracę nad słabą szansą.
+            Wiele organizacji automatyzuje najpierw to, co łatwo pokazać na demonstracji: notatkę, mail albo slajd.
+            Tymczasem największy koszt często powstaje wcześniej — przez zbyt późną lub nietrafną decyzję. Większą
+            wartość może przynieść szybsze rozpoznanie właściwego konta, odchylenia cenowego, luki w discovery albo
+            momentu, w którym trzeba przerwać pracę nad słabą szansą.
         </Txt>
         <Table
             columns={[
@@ -86,9 +86,9 @@ Zasady:
         />
         <h2 className="toc">Kwalifikacja jako system decyzji</h2>
         <Txt className="justify">
-            Michał Trubacz zwraca uwagę, że pipeline często staje się rejestrem aktywności. Gdy każdy lead otrzymuje
-            podobną uwagę, zespół optymalizuje liczbę ruchów, a nie wartość czasu. AI jest wtedy użyteczne nie jako
-            autor kolejnego podsumowania, lecz jako <HL>warstwa standaryzująca ocenę według jawnych kryteriów</HL>.
+            Pipeline łatwo zamienia się w rejestr aktywności. Gdy każdy lead otrzymuje podobną uwagę, zespół
+            optymalizuje liczbę ruchów, a nie wartość czasu. W takim procesie AI jest użyteczne nie jako autor kolejnego
+            podsumowania, lecz jako <HL>warstwa standaryzująca ocenę według jawnych kryteriów</HL>.
         </Txt>
         <Table
             columns={[
@@ -137,19 +137,19 @@ Zasady:
         </Txt>
         <h2 className="toc">Tempo eksperymentów bez chaosu</h2>
         <Txt className="justify">
-            Tomasz Guzik opisuje zmianę, w której pomysł może rano stać się prototypem, a wieczorem trafić do rynku.
-            Ta zwinność jest przewagą, jeśli zespół potrafi odróżnić prototyp od procesu produkcyjnego. Najpierw
-            walidujesz potrzebę i komunikat, potem wzmacniasz design, integracje i skalę. Piotr Cieluchowski pokazuje
-            analogiczną logikę w materiałach wizualnych: wyodrębnij „DNA stylu”, zapisz paletę, typografię, układ i
-            zasady, a następnie generuj serię w kontrolowanym kontekście.
+            Z pomocą AI pomysł może rano stać się prototypem, a wieczorem trafić do pierwszego testu rynkowego. Ta
+            zwinność jest przewagą, jeśli zespół odróżnia prototyp od procesu produkcyjnego. Najpierw walidujesz potrzebę
+            i komunikat, potem wzmacniasz design, integracje i skalę. Ta sama logika działa w materiałach wizualnych:
+            wyodrębnij „DNA stylu”, zapisz paletę, typografię, układ i zasady, a następnie generuj serię w kontrolowanym
+            kontekście.
         </Txt>
         <WorkflowLoop/>
         <h2 className="toc">Adopcja jest częścią architektury</h2>
         <Txt className="justify">
-            Dostęp do licencji nie oznacza zmiany sposobu pracy. Anna Prończuk-Omiotek opisuje trzy grupy, które
-            szybko pojawiają się po uruchomieniu AI: superużytkowników, okazjonalnych użytkowników i osoby wykluczone
-            przez brak pewności lub kontekstu. Jeśli projekt opiera się tylko na nagraniach i bibliotece materiałów,
-            różnica między nimi zwykle się utrwala.
+            Dostęp do licencji nie oznacza zmiany sposobu pracy. Po uruchomieniu AI szybko pojawiają się trzy grupy:
+            superużytkownicy, okazjonalni użytkownicy oraz osoby, które nie zaczynają z powodu braku pewności, wiedzy lub
+            kontekstu. Jeśli wdrożenie opiera się tylko na nagraniach i bibliotece materiałów, różnica między nimi zwykle
+            się utrwala.
         </Txt>
         <NumberedList items={[
             {title: 'Wyrównaj minimum', description: <>Krótko przećwicz bezpieczeństwo danych, weryfikację wyniku i jeden wspólny przypadek.</>},
@@ -159,8 +159,8 @@ Zasady:
             {title: 'Zakończ demonstracją wyniku', description: <>Każdy zespół pokazuje działający przypadek, baseline, błędy i decyzję stop/go.</>},
         ]}/>
         <Sidenote>
-            Proporcja „90% pracy na żywo, 10% materiałów” pochodzi z praktyki wdrożeniowej autorki, nie z badania
-            porównawczego. Jej sens jest operacyjny: uczestnik ma zbudować nawyk i artefakt, a nie tylko obejrzeć kurs.
+            Dobra proporcja startowa to 90% pracy na żywo i 10% materiałów pomocniczych. Nie traktuj jej jak naukowej
+            stałej, lecz jak zasadę projektową: uczestnik ma zbudować nawyk i działający artefakt, a nie tylko obejrzeć kurs.
         </Sidenote>
         <h2 className="toc">Strategia autonomii</h2>
         <Txt className="justify">

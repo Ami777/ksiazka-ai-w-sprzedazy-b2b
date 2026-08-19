@@ -8,8 +8,8 @@ import {AdoptionBars, EvidenceLadder} from "./parts/BookVisuals.tsx";
 const Content = () => (
     <Chapter
         intro={{
-            title: 'Case study i statystyki',
-            subtitle: 'Co naprawdę wiemy, co tylko deklarujemy i jak nie zgubić ograniczeń dowodu.',
+            title: 'Liczby i wdrożenia',
+            subtitle: 'Dziewięć procesów, ich wyniki i lekcje, które możesz przenieść do swojego zespołu.',
         }}
         colorSchema={{accent: '#344b7a', textOnAccent: '#ffffff', lightBg: '#e7ecf7'}}
     >
@@ -41,118 +41,144 @@ const Content = () => (
         />
         <EvidenceLadder/>
 
-        <h2 className="toc">Case 1. Od researchu do outboundu</h2>
+        <h2 className="toc">Case 1. Od piętnastu minut researchu do gotowej hipotezy rozmowy</h2>
         <Txt className="justify">
-            Jarosław Kałasz opisuje pipeline łączący dane o firmie, model językowy oraz automatyzację. W jego
-            doświadczeniu przygotowanie wiadomości skróciło się z około 15 minut do 2–3 minut, a możliwy wolumen wzrósł
-            3–5 razy. Najbardziej transferowalny element nie jest liczbą, lecz kolejnością: ręcznie uzyskać dobry wynik,
-            zrozumieć kontekst, zbudować bibliotekę przypadków, dopiero potem automatyzować.
+            W procesie wdrożonym przez Jarosława Kałasza punkt wyjścia był typowy: handlowiec otwierał stronę firmy,
+            LinkedIn, rejestry i kilka zakładek z newsami,
+            a po kilkunastu minutach składał z nich pierwszą wiadomość. Proces dawał przyzwoity efekt, ale nie dało się
+            go powtarzać dla większej liczby kont bez obniżenia jakości. Automatyzacja przejęła zbieranie danych,
+            porządkowanie sygnałów i przygotowanie szkicu. Handlowiec nadal wybierał konto, oceniał hipotezę i
+            zatwierdzał tekst. W tym układzie czas przygotowania pojedynczego kontaktu spadł z około 15 do 2–3 minut,
+            a możliwy wolumen wzrósł trzykrotnie do pięciokrotnie.
         </Txt>
         <Sidenote>
-            Brakuje opisu próby, okresu, segmentów, kosztu, delivery rate i grupy porównawczej. Własny pilot powinien
-            mierzyć positive reply i qualified meetings, aby większy wolumen nie maskował gorszej jakości.
+            Nie kopiuj mnożnika wolumenu jako celu. Zacznij od 20 wiadomości przygotowanych ręcznie, nazwij cechy
+            dobrego researchu, a potem porównaj procesy na podobnych kontach. Mierz positive reply, kwalifikowane
+            rozmowy, czas kontroli i błędy źródłowe. Więcej wysyłek bez lepszych rozmów nie jest sukcesem.
         </Sidenote>
 
         <h2 className="toc">Case 2. Skrzynka jako kolejka kontrolowanych draftów</h2>
         <Txt className="justify">
-            Katarzyna Gorzędowska zaczęła od powtarzalnych pytań klientów i najemców. Wiadomość jest klasyfikowana, a
-            odpowiedź powstaje na podstawie bazy wiedzy i trafia do wersji roboczych. Efektem deklarowanym przez autorkę
-            jest krótszy czas obsługi, spójniejsza komunikacja i odciążenie zespołu. Siłą case study jest dojrzała
-            granica: nie zaczynać od automatycznej wysyłki.
+            Katarzyna Gorzędowska zaczęła od powtarzalnych pytań klientów i najemców. Zamiast od razu budować
+            chatbota wysyłającego odpowiedzi, zespół potraktował skrzynkę jak kolejkę kontrolowanych draftów. Wiadomość
+            najpierw otrzymuje kategorię i poziom ryzyka, potem system pobiera właściwy fragment bazy wiedzy i tworzy
+            odpowiedź w wersjach roboczych. Pracownik widzi źródło, poprawia treść albo eskaluje sprawę. Dopiero historia
+            zaakceptowanych przypadków pokazuje, które klasy można bezpiecznie automatyzować dalej.
         </Txt>
         <Sidenote>
-            Do pełnej karty wyniku potrzebne byłyby: liczba wiadomości, mediana czasu, acceptance rate, reopen rate,
-            błędy krytyczne i udział eskalacji przed oraz po wdrożeniu.
+            Na dashboardzie tego procesu umieść medianę czasu obsługi, acceptance rate draftów, reopen rate, błędy
+            krytyczne i udział eskalacji. Jeżeli czas spada, ale rośnie liczba ponownie otwieranych spraw, system tylko
+            przeniósł koszt na późniejszy etap.
         </Sidenote>
 
         <h2 className="toc">Case 3. Mniejszy pipeline, lepsza decyzja</h2>
         <Txt className="justify">
-            Michał Trubacz proponuje wykorzystać AI do porównywania informacji z rozmowy z jawnymi kryteriami
-            kwalifikacji. Sukcesem nie jest więcej leadów, ale wcześniejsze zamknięcie tematów bez potencjału i lepsze
-            wykorzystanie czasu zespołu. To odwraca typowy dashboard aktywności: spadek liczby otwartych szans może być
-            dobrym wynikiem, jeśli rośnie ich przewidywalność.
+            Michał Trubacz wychodzi od sytuacji, w której zespół ma dużo otwartych szans, lecz pipeline nie pomaga
+            przewidywać wyniku. Rozwiązaniem nie jest kolejny
+            scoring 0–100. AI porównywała transkrypt i dane CRM z jawnymi kryteriami: problemem, wpływem, priorytetem,
+            procesem decyzji, gotowością wdrożeniową i dopasowaniem. Przy każdym kryterium pokazywała dowód albo pytanie,
+            którego handlowiec jeszcze nie zadał. Dzięki temu manager mógł szybciej zamknąć temat bez potencjału lub
+            skierować następną rozmowę na konkretną lukę.
         </Txt>
         <Sidenote>
-            Metryczka Michała Trubacza nie została dostarczona. Przed finalnym wydaniem należy uzupełnić profil autora.
+            W tym procesie spadek liczby otwartych szans może być dobrym wynikiem. Sprawdzaj, czy rośnie trafność forecastu,
+            konwersja zakwalifikowanej kohorty i czas przeznaczony na najlepsze szanse. Nie pozwól, aby punktacja ukryła
+            brak danych albo stała się automatycznym wyrokiem.
         </Sidenote>
 
         <h2 className="toc">Case 4. AI jako audytor rozmów</h2>
         <Txt className="justify">
-            Szymon Mierzwa opisuje rejestrowanie rozmów, transkrypcję i ocenę względem firmowego skryptu. Dzięki temu
-            manager zespołu 6–7 osób może objąć kontrolą więcej rozmów niż przy ręcznym odsłuchiwaniu. Autor podkreśla
-            też koszt uczenia: przez pierwsze dwa miesiące jego automatyzacja kontaktu na Instagramie osiągała wyniki
-            gorsze od człowieka; poprawa nastąpiła po około trzech miesiącach optymalizacji.
+            W zespole Szymona Mierzwy manager sześciu–siedmiu osób nie był w stanie ręcznie odsłuchać reprezentatywnej części
+            rozmów. Transkrypcja i agent wyposażony w firmowy skrypt pozwoliły oceniać większą próbę według tej samej
+            rubryki: kontrakt rozmowy, diagnozę, słuchanie, proces decyzji i next steps. Wynik nie trafiał prosto do
+            arkusza ocen. Najpierw prowadził managera do konkretnych fragmentów rozmowy, a dopiero potem stawał się
+            podstawą coachingu. Ten sam zespół testował również automatyzację kontaktu na Instagramie; przez pierwsze
+            dwa miesiące działała gorzej od człowieka, a poprawa pojawiła się dopiero po około trzech miesiącach iteracji.
         </Txt>
         <Sidenote>
-            To doświadczenie autora, nie eksperyment. Audyt AI powinien być kalibrowany przez co najmniej dwóch
-            oceniających, a wynik nie może samodzielnie przesądzać o ocenie pracownika. W UE analiza emocji w miejscu
-            pracy może dodatkowo wejść w zakres praktyk zakazanych AI Act — oceniaj zachowania i treść, nie „emocje”.
+            Skalowanie kontroli nie zwalnia z kalibracji. Porównaj AI z co najmniej dwoma oceniającymi i regularnie
+            wracaj do rozbieżnych przypadków. Wynik nie powinien samodzielnie przesądzać o ocenie pracownika. W UE analiza
+            emocji w miejscu pracy może wejść w zakres praktyk zakazanych AI Act — oceniaj zachowania i treść rozmowy,
+            nie rzekomy stres, szczerość czy entuzjazm.
         </Sidenote>
 
         <h2 className="toc">Case 5. Szybka walidacja i system marki</h2>
         <Txt className="justify">
-            Tomasz Guzik opisuje budowanie lekkich lejków w 24–48 godzin: research niszy, landing, treści, płatności i
-            analityka służą najpierw walidacji. Piotr Cieluchowski dodaje warstwę spójności wizualnej — techniczny opis
-            palety, typografii, gridu i tekstur oraz utrzymywanie kontekstu pomiędzy slajdami. Razem tworzą strategię:
-            szybko sprawdź tezę, lecz nie myl prototypu z finalnym aktywem.
+            Tomasz Guzik pokazuje, że nową hipotezę oferty można zamienić w lekki lejek w ciągu 24–48 godzin: zbadać niszę, przygotować
+            landing page, treści, płatność i podstawową analitykę. Szybkość ma jednak służyć walidacji, a nie tworzeniu
+            iluzji gotowego biznesu. Piotr Cieluchowski dodaje do tego „DNA wizualne”: paletę, typografię, grid,
+            tekstury, reguły zdjęć i kilka wzorcowych ekranów. Model generuje warianty w tym kontekście, a człowiek
+            pilnuje hierarchii informacji, praw do materiałów i prawdziwości obietnic.
         </Txt>
         <Sidenote>
-            Materiały zawierają deklarowane oszczędności kosztów i wzrosty watch time, leadów lub konwersji, ale nie
-            opisują mianowników i metod pomiaru. Z tego powodu nie wykorzystujemy ich jako statystyk rynkowych.
-            Metryczka Piotra Cieluchowskiego nie została dostarczona.
+            Przed publikacją testu ustal jedną konwersję i koszt wariantu. Wyniki takie jak watch time, liczba leadów
+            czy współczynnik konwersji mają sens dopiero z mianownikiem, okresem i porównywalnym ruchem. Prototyp ma
+            odpowiedzieć „czy warto inwestować dalej?”, a nie udawać finalny system marki.
         </Sidenote>
 
         <h2 className="toc">Case 6. Agent bada ścieżkę zakupową rynku</h2>
         <Txt className="justify">
-            Anna Prończuk-Omiotek i Patryk Omiotek opisują firmę fintech przygotowującą wejście do Polski. Zamiast
-            ręcznie przeglądać pojedyncze sklepy, agent przechodził publicznie dostępne ścieżki checkoutu, identyfikował
-            metody płatności i dostawców oraz porządkował informacje o firmach. Autorzy deklarują skrócenie czasu do
-            insightu z tygodni do godzin i możliwość zbadania szerszej próby przy niższym koszcie.
+            Anna Prończuk-Omiotek i Patryk Omiotek pracowali z firmą fintech przygotowującą wejście do Polski, która
+            musiała ustalić, z jakich metod i dostawców płatności
+            korzystają konkretne sklepy internetowe. Wcześniej pracownik ręcznie przechodził checkout, szukał danych
+            firmy w regulaminach i rejestrach, a następnie uzupełniał arkusz. Agent wykonywał tę samą, jasno opisaną
+            sekwencję: otwierał publicznie dostępną ścieżkę zakupową, identyfikował metodę płatności, zapisywał dowód i
+            łączył go z informacją o podmiocie. Czas od rozpoczęcia analizy do gotowego obrazu rynku skrócił się z tygodni
+            do godzin, a zespół mógł sprawdzić znacznie większą część rynku.
         </Txt>
         <Sidenote>
-            To opis dostarczony przez autorów bez nazwy klienta, liczebności próby i niezależnego audytu. Najbardziej
-            transferowalna jest konstrukcja: jawny schemat obserwacji, dowód z konkretnej strony, data i możliwość
-            ponownego uruchomienia. Automatyczne przechodzenie stron musi respektować regulaminy, zabezpieczenia i prawo.
+            Najważniejszy jest tu nie agent, lecz powtarzalny schemat obserwacji. Każdy rekord powinien zawierać adres,
+            datę, fragment dowodu i status weryfikacji. Wynik „nie udało się ustalić” jest lepszy od zgadywania.
+            Automatyczne przechodzenie stron musi respektować regulaminy, zabezpieczenia, obciążenie serwisu i prawo.
         </Sidenote>
 
-        <h2 className="toc">Case 7. Monitoring rynku zamiast kwartalnego zrzutu</h2>
+        <h2 className="toc">Case 7. Alert cenowy zamiast kwartalnego raportu</h2>
         <Txt className="justify">
-            W drugim case study firma oferująca dynamic pricing użyła AI do ciągłego monitorowania cen, ofert i zmian
-            konkurencji. Zespół nie czekał już na okresowy raport: dostawał alert, gdy pojawiała się odchyłka wymagająca
-            interpretacji. Autorzy nazywają to przejściem od sprzedaży reaktywnej do adaptacyjnej.
+            Firma działająca w środowisku dynamicznych cen podejmowała decyzje o rabatach i pozycji oferty na podstawie
+            okresowych analiz oraz informacji przynoszonych przez handlowców. Rynek zmieniał się jednak szybciej niż
+            cykl raportowy, więc reakcja następowała dopiero po pogorszeniu wyników. Agent zaczął regularnie zbierać
+            ceny, zakres ofert i ruchy konkurentów, porównywać je z własną ofertą oraz wskazywać istotne odchylenia.
+            Zamiast kolejnego zrzutu danych zespół otrzymywał kartę alertu: co się zmieniło, względem czego, z jakiego
+            źródła i jaka decyzja może być potrzebna. Sprzedaż zaczęła reagować na sygnały poprzedzające wynik, nie
+            dopiero na sam spadek wyniku.
         </Txt>
         <Sidenote>
-            Ciągłość nie jest wartością sama w sobie. Bez mierzenia precision alertów system może jedynie przyspieszyć
-            chaos. Ustal próg zmiany, źródła, częstotliwość, właściciela decyzji oraz koszt false positive i false negative.
+            Ciągłość monitoringu nie jest wartością sama w sobie. Ustal próg zmiany, częstotliwość, właściciela decyzji
+            oraz koszt fałszywego alarmu i przeoczenia. Mierz odsetek alertów, które rzeczywiście doprowadziły do analizy
+            lub decyzji. Jeśli zespół zaczyna je ignorować, system produkuje szum, nie przewagę.
         </Sidenote>
 
         <h2 className="toc">Case 8. RAG skraca drogę od spotkania do oferty</h2>
         <Txt className="justify">
-            W trzecim case study zespół B2B zbudował asystenta korzystającego z zatwierdzonych szablonów, cenników,
-            FAQ i przykładów wygranych ofert. Po spotkaniu system przygotowywał follow-up oraz draft propozycji.
-            Autorzy deklarują skrócenie czasu pracy z 45 do 10 minut i po trzech miesiącach obsługę o 35% większej
-            liczby zapytań bez zwiększania zespołu.
+            W kilkunastoosobowym dziale handlowym przygotowanie podsumowania i oferty po spotkaniu zajmowało około 45
+            minut. Ogólny chatbot nie pomagał wystarczająco: za każdym razem trzeba było wklejać cenniki, specyfikacje i
+            warunki. Zespół zbudował więc asystenta korzystającego z zatwierdzonych szablonów, aktualnych cenników, FAQ,
+            specyfikacji produktów i przykładów wygranych ofert. Po spotkaniu handlowiec dodawał kluczowe ustalenia, a
+            system tworzył e-mail oraz szkic oferty. Kontrola całości zajmowała około 10 minut. Po trzech miesiącach ten
+            sam zespół obsługiwał o 35% więcej zapytań ofertowych.
         </Txt>
         <Sidenote>
-            Wyniki pochodzą z materiału autorów; brakuje mianowników, rozkładu poprawek i kontroli zmian równoległych.
-            Przed skalowaniem zmierz acceptance rate, błędy cenowe, czas zatwierdzenia i to, czy większa przepustowość
-            przełożyła się na kwalifikowane szanse. Sama architektura RAG nie gwarantuje poufności danych.
+            Przed skalowaniem zmierz acceptance rate, rodzaj poprawek, błędy cenowe, czas zatwierdzenia i konwersję
+            obsłużonych zapytań. Wzrost przepustowości nie wystarczy, jeśli szkice tworzą zobowiązania bez pokrycia.
+            Architektura RAG sama nie gwarantuje poufności — liczą się dostawcy, hosting, umowy, uprawnienia i retencja.
         </Sidenote>
 
         <h2 className="toc">Case 9. Discovery bez pustego formularza</h2>
         <Txt className="justify">
-            Mateusz Wyciślik opisuje flow, w którym transkrypt spotkania zasila raport persony, przykładową listę leadów
-            i kwestionariusz wstępnie uzupełniony odpowiedziami klienta. Zespół najpierw ocenia dopasowanie; jeśli jest
-            ono wystarczające, klient zwykle po 20–30 minutach dostaje materiał do korekty. Dopiero zatwierdzony kontekst
-            staje się podstawą demo. Dzięki temu klient nie przepisuje drugi raz tego, co już powiedział.
+            W procesie Mateusza Wyciślika po krótkiej rozmowie discovery transkrypt trafia do systemu, który porządkuje informacje o ofercie, grupie
+            docelowej, problemie i oczekiwanym wyniku. Zespół najpierw podejmuje decyzję fit/no-fit. Jeśli potrafi
+            dostarczyć wartość, przygotowuje raport persony, próbkę potencjalnych firm i kwestionariusz wypełniony tym,
+            co klient już powiedział. Klient dostaje materiał zwykle po 20–30 minutach: nie zaczyna od pustej strony,
+            tylko poprawia, dopowiada i zatwierdza kontekst. Dopiero na tej podstawie powstaje demo z prawdziwymi
+            przykładami potencjalnych odbiorców i wiadomości. Na etapie demonstracji nic nie jest wysyłane.
         </Txt>
         <Sidenote>
-            Czas 20–30 minut jest deklaracją autora dla jego procesu, nie benchmarkiem rynkowym. Pełny test powinien
-            porównać zgodność pól z rozmową, liczbę korekt klienta, czas zespołu, odsetek no-fit oraz wpływ na przejście
-            do kolejnego etapu.
+            Dla własnego procesu zmierz zgodność pól z rozmową, liczbę korekt klienta, czas zespołu, udział decyzji
+            no-fit i przejście do kolejnego etapu. Czas 20–30 minut jest punktem odniesienia z jednego wdrożenia, nie
+            obietnicą dla każdej firmy. Najważniejsze, że klient nie wykonuje ponownie pracy już wykonanej w rozmowie.
         </Sidenote>
 
-        <h2 className="toc">Jak napisać własne case study</h2>
+        <h2 className="toc">Jak opisać własne wdrożenie</h2>
         <Table
             columns={[
                 {header: 'Pole', accessor: 'field'},

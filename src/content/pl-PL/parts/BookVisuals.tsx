@@ -51,7 +51,7 @@ export const WorkflowLoop = () => {
                     </div>
                 ))}
             </div>
-            <SourceCaption>Autorski model wdrożeniowy tej publikacji: cel → kontekst → wykonanie → bramka → pomiar.</SourceCaption>
+            <SourceCaption>Praktyczna pętla wdrożenia: cel → kontekst → wykonanie → bramka → pomiar.</SourceCaption>
         </figure>
     )
 }
@@ -74,7 +74,7 @@ export const EvidenceLadder = () => {
                     </div>
                 ))}
             </div>
-            <SourceCaption>Drabina dowodu używana w tej publikacji. Im niżej, tym ostrożniejszy powinien być język wniosku.</SourceCaption>
+            <SourceCaption>Im słabszy dowód, tym ostrożniejszy wniosek i mniejsza skala decyzji.</SourceCaption>
         </figure>
     )
 }
@@ -119,7 +119,7 @@ export const AutonomousAcquisitionFlow = () => {
                     </div>
                 ))}
             </div>
-            <SourceCaption>Model referencyjny tej publikacji: automatyzacja od celu do konwersji działa w pętli objętej nadzorem, a nie jako liniowa „maszyna do maili”.</SourceCaption>
+            <SourceCaption>Automatyzacja od celu do konwersji działa w pętli objętej nadzorem, a nie jako liniowa „maszyna do maili”.</SourceCaption>
         </figure>
     )
 }

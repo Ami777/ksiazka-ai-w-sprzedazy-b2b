@@ -79,20 +79,19 @@ Każda wersja ma zawierać:
 Nie używaj komplementów, danych prywatnych, presji, udawanej znajomości ani twierdzeń bez źródła. Jeżeli sygnał jest za słaby, nie twórz wiadomości i wyjaśnij dlaczego.`}
         />
         <Sidenote>
-            Jarosław Kałasz opisuje skrócenie przygotowania pojedynczego kontaktu z około 15 minut do 2–3 minut i
-            wzrost skali wysyłki 3–5 razy. Traktujemy to jako doświadczenie autora i hipotezę do własnego pomiaru, nie
-            jako gwarantowany wynik.
+            W jednym z wdrożeń taki układ skrócił przygotowanie pojedynczego kontaktu z około 15 minut do 2–3 minut i
+            pozwolił zwiększyć skalę wysyłki trzy- do pięciokrotnie. U Ciebie wynik może być inny. Porównuj podobne
+            konta i mierz nie tylko czas, lecz także positive reply oraz kwalifikowane rozmowy.
         </Sidenote>
 
         <h2 className="toc">Workflow 2. Discovery → raport potrzeb → demo</h2>
         <Fig src="/editorial-workflow-workshop.png" screen>
-            Workflow powinien być widoczny dla całego zespołu: wejście, decyzje, bramki i wyjątki. Ilustracja
-            redakcyjna wygenerowana na potrzeby tej publikacji.
+            Workflow powinien być widoczny dla całego zespołu: wejście, decyzje, bramki i wyjątki.
         </Fig>
         <Sidenote>
-            Poniższy proces pochodzi z praktyki opisanej przez Mateusza Wyciślika. W jego zespole łączy Google Meet,
-            Fireflies, wewnętrzny system raportowy i formularz klienta. Nazwy aplikacji są wymienne; istotna jest
-            kolejność walidacji i to, że demo nie powstaje przed potwierdzeniem dopasowania.
+            W działającym wdrożeniu ten proces łączy Google Meet, Fireflies, wewnętrzny system raportowy i formularz
+            klienta. Nazwy aplikacji są wymienne. Istotna jest kolejność walidacji i zasada, że demo nie powstaje przed
+            potwierdzeniem dopasowania.
         </Sidenote>
         <WorkflowCard
             goal="Zamienić rozmowę discovery w sprawdzony obraz potrzeb, raport dla klienta i demo odpowiadające priorytetom."
@@ -105,9 +104,9 @@ Nie używaj komplementów, danych prywatnych, presji, udawanej znajomości ani t
         <NumberedList items={[
             {title: 'Rozmowa discovery', description: <>Handlowiec bada potrzeby, obecny proces, ICP, propozycję wartości, ograniczenia i oczekiwany rezultat. Nie prowadzi rozmowy „pod formularz” — zachowuje naturalną diagnozę.</>},
             {title: 'Nagranie i transkrypcja', description: <>Po poinformowaniu uczestników Fireflies przygotowuje transkrypt i podsumowanie. Jakość nagrania oraz zgoda są bramką; przy braku zgody działa notatka ręczna.</>},
-            {title: 'Ekstrakcja do schematu', description: <>Wewnętrzny system dzieli treść na fakty, cytaty, hipotezy, luki i ryzyka. W praktyce Mateusza materiał jest przetwarzany automatycznie po spotkaniu.</>},
+            {title: 'Ekstrakcja do schematu', description: <>Wewnętrzny system automatycznie po spotkaniu dzieli treść na fakty, cytaty, hipotezy, luki i ryzyka.</>},
             {title: 'Ocena dopasowania', description: <>Zespół sprawdza, czy problem, skala, grupa docelowa i sposób zakupu pasują do rozwiązania. Jeżeli nie — proces kończy się uczciwą informacją, bez kosztownego demo.</>},
-            {title: 'Raport persony i próbka', description: <>Dla dopasowanego klienta powstaje raport opisujący personę oraz przykładowe leady. W doświadczeniu Mateusza klient otrzymuje materiał zwykle po 20–30 minutach od rozmowy.</>},
+            {title: 'Raport persony i próbka', description: <>Dla dopasowanego klienta powstaje raport opisujący personę oraz przykładowe leady. W tym wdrożeniu klient otrzymuje materiał zwykle po 20–30 minutach od rozmowy.</>},
             {title: 'Wstępnie uzupełniony kwestionariusz', description: <>AI wpisuje odpowiedzi, które padły podczas rozmowy. Klient nie zaczyna od pustej strony: poprawia, dopowiada i zatwierdza dane.</>},
             {title: 'Demo na potwierdzonym kontekście', description: <>Dopiero po akceptacji informacji zespół przygotowuje demonstrację na przykładowych odbiorcach, wiadomościach i scenariuszu klienta. Na etapie demo nic nie jest wysyłane do rynku.</>},
             {title: 'Ślad decyzji', description: <>W CRM pozostają źródła pól, poprawki klienta, decyzja fit/no-fit i następny krok. Ułatwia to analizę jakości discovery, a nie tylko produkcję ładnego raportu.</>},
@@ -169,9 +168,9 @@ Dla każdego pola zwróć JSON z:
 Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie twórz zobowiązań. Na końcu wypisz dane potencjalnie wrażliwe, których nie należy zapisywać w CRM.`}
         />
         <Txt className="justify">
-            Jarosław Kałasz opisuje w swoim materiale transkrypcję, automatyczne podsumowanie, uzupełnianie CRM i
-            generowanie follow-upu, po którym handlowiec dokonuje korekty. Najważniejszy element nie jest techniczny:
-            AI ma być warstwą pamięci i egzekucji, a nie źródłem nowych ustaleń.
+            Sekwencja transkrypcja → podsumowanie → pola CRM → follow-up usuwa znaczną część pracy administracyjnej po
+            rozmowie. Najważniejszy element nie jest jednak techniczny: AI ma być warstwą pamięci i egzekucji, a nie
+            źródłem nowych ustaleń. Dlatego handlowiec widzi dowody, różnice i zobowiązania przed zatwierdzeniem.
         </Txt>
 
         <h2 className="toc">Workflow 4. Skrzynka → klasyfikacja → draft odpowiedzi</h2>
@@ -192,9 +191,9 @@ Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie
             {title: 'Ucz bazę', description: <>Powtarzalne poprawki trafiają do kolejki przeglądu wiedzy, nie bezpośrednio do promptu produkcyjnego.</>},
         ]}/>
         <Txt className="justify">
-            W case study Katarzyny Gorzędowskiej wiadomości trafiają na wspólną skrzynkę, Make przekazuje treść do
-            modelu, a AI klasyfikuje temat i proponuje odpowiedź na podstawie bazy wiedzy. Autorka rekomenduje zacząć
-            od asystenta tworzącego drafty. To dobry wzorzec dojrzewania autonomii.
+            W praktycznym wariancie wiadomości trafiają na wspólną skrzynkę, Make przekazuje treść do modelu, a AI
+            klasyfikuje temat i proponuje odpowiedź na podstawie bazy wiedzy. Zacznij od asystenta tworzącego drafty.
+            Automatyczną wysyłkę rozważ dopiero dla dobrze rozpoznanych klas niskiego ryzyka.
         </Txt>
 
         <h2 className="toc">Workflow 5. Rozmowa → rubryka jakości → coaching</h2>
@@ -221,9 +220,9 @@ Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie
             ]}
         />
         <Txt className="justify">
-            Szymon Mierzwa opisuje wykorzystanie Fathom do transkrypcji i dedykowanego agenta z wgranym skryptem
-            sprzedażowym do punktacji rozmów zespołu. Wartość tego podejścia leży w pokryciu większej próby. Ryzyko
-            pojawia się, gdy punktacja zastępuje rozmowę managera albo ukrywa niepewność transkryptu.
+            Fathom może przygotować transkrypcję, a dedykowany agent z firmowym skryptem — wstępną ocenę rozmowy.
+            Wartość tego podejścia leży w objęciu kontrolą większej próby. Ryzyko pojawia się, gdy punktacja zastępuje
+            rozmowę managera albo ukrywa niepewność transkryptu.
         </Txt>
 
         <h2 className="toc">Workflow 6. Nowy rynek → lokalna hipoteza → test</h2>
@@ -257,9 +256,8 @@ Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie
 Po odpowiedziach przygotuj trzy scenariusze: wejść, wykonać mały test, nie wchodzić. Każdy wniosek poprzyj źródłem i datą; braki oznacz jako hipotezy.`}
         />
         <Txt className="justify">
-            Ten workflow rozwija materiał Jakuba Króla. Jego kluczowy punkt jest prosty: tłumaczenie treści nie jest
-            lokalizacją propozycji wartości. Najpierw trzeba zrozumieć odbiorcę i różnice w komunikacji, a dopiero
-            potem generować tekst.
+            Tłumaczenie treści nie jest lokalizacją propozycji wartości. Najpierw zrozum odbiorcę, lokalny sposób
+            kupowania, bariery zaufania i różnice w komunikacji, a dopiero potem generuj tekst.
         </Txt>
 
         <h2 className="toc break-before-page">Workflow 7. Treść → system wizualny → szybki test lejka</h2>
@@ -280,9 +278,9 @@ Po odpowiedziach przygotuj trzy scenariusze: wejść, wykonać mały test, nie w
             {title: 'Waliduj i dopiero utwardzaj', description: <>Po sygnale z rynku popraw SEO, wydajność, dostępność, analitykę i docelową implementację.</>},
         ]}/>
         <Txt className="justify">
-            Piotr Cieluchowski proponuje ekstrakcję parametrów stylu do ustrukturyzowanego opisu i zachowanie
-            kontekstu pomiędzy slajdami. Tomasz Guzik opisuje praktykę budowania lekkiego lejka w 24–48 godzin, a
-            dopiero po trakcji inwestowanie w perfekcję. Wspólny mianownik to nie „AI robi design”, lecz
+            Piotr Cieluchowski rozkłada styl na ustrukturyzowane parametry i zachowuje kontekst pomiędzy slajdami.
+            Tomasz Guzik buduje lekki lejek w 24–48 godzin, a dopiero po uzyskaniu trakcji inwestuje w perfekcję.
+            Wspólny mianownik to nie „AI robi design”, lecz
             <HL>oddzielenie walidacji hipotezy od budowy finalnego aktywa</HL>.
         </Txt>
 

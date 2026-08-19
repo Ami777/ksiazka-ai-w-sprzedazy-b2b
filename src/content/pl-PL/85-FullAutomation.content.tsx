@@ -6,6 +6,7 @@ import NumberedList from "@/book-elements/elements/NumberedList/NumberedList.tsx
 import {AiPrompt} from "@/book-elements/elements/AiPrompt/AiPrompt.tsx";
 import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
 import {CheckList} from "@/book-elements/elements/CheckList/CheckList.tsx";
+import {PB} from "@/book-elements/elements/PB/PB.tsx";
 import {AutonomousAcquisitionFlow} from "./parts/BookVisuals.tsx";
 
 const Content = () => (
@@ -18,10 +19,9 @@ const Content = () => (
         colorSchema={{accent: '#075e54', textOnAccent: '#ffffff', lightBg: '#dcf5ef'}}
     >
         <Sidenote>
-            <strong>Jawna informacja o powiązaniu.</strong> GigaSell.AI jest oprogramowaniem wydawcy tej publikacji.
-            Powstało po to, aby AI wspierała zespoły handlowe w problemach opisanych na wcześniejszych stronach.
-            Dlatego ten rozdział nie jest niezależną recenzją produktu. Używamy go jako konkretnego przykładu
-            architektury, a deklaracje z materiałów firmy wyraźnie oddzielamy od zewnętrznych badań i wyników klienta.
+            <strong>Ważne:</strong> GigaSell.AI jest oprogramowaniem wydawcy książki, dlatego nie traktuj tego rozdziału
+            jak niezależnej recenzji produktu. To konkretny przykład architektury pełnego procesu; jego możliwości i
+            zabezpieczenia zawsze zweryfikuj w aktualnej dokumentacji, umowie i pilotażu.
         </Sidenote>
 
         <h2 className="toc">„Pełna” nie znaczy „bez człowieka”</h2>
@@ -55,16 +55,22 @@ const Content = () => (
         <AutonomousAcquisitionFlow/>
 
         <h2 className="toc">Osiem warstw systemu od kontaktu do konwersji</h2>
-        <NumberedList items={[
-            {title: 'Cel kampanii', description: <>Zdefiniuj jedną końcową konwersję: rozmowę, dodatkową kwalifikację, zakup albo poprawny zapis w CRM. Agent nie powinien sam przesuwać celu.</>},
-            {title: 'ICP i polityka wykluczeń', description: <>Opisz nie tylko kogo szukać, ale także kogo nie kontaktować, jakie źródła są dozwolone i kiedy wynik ma być „brak dopasowania”.</>},
-            {title: 'Odkrycie i enrichment', description: <>System wyszukuje konta, czyta publiczne informacje i buduje kartę dowodów. Fakt, wniosek i niepewność pozostają osobnymi polami.</>},
-            {title: 'Wiedza o ofercie', description: <>Zatwierdzone produkty, przypadki użycia, FAQ, ceny, ograniczenia i zakazane obietnice tworzą wersjonowaną bazę wiedzy.</>},
-            {title: 'Strategia kontaktu', description: <>Kanał, kolejność, timing i treść wynikają z prawa, sygnału i segmentu. Personalizacja dotyczy sytuacji biznesowej, nie prywatnych ciekawostek.</>},
-            {title: 'Dialog i pamięć', description: <>Agent klasyfikuje intencję, odpowiada z wiedzy, zadaje pytania i planuje powrót w kontekście wcześniejszych ustaleń. Każdy stan ma limit czasu i liczbę prób.</>},
-            {title: 'Konwersja i hand-off', description: <>Po osiągnięciu progu gotowości system wykonuje uzgodnioną akcję i przekazuje człowiekowi historię, dowody, obiekcje oraz następny krok.</>},
-            {title: 'Nadzór', description: <>Logi, wersje, próbki jakości, limity wolumenu, opt-out, alerty i kill switch obejmują cały przepływ, nie tylko model.</>},
-        ]}/>
+        <Table
+            columns={[
+                {header: 'Warstwa', accessor: 'layer'},
+                {header: 'Co musi być zdefiniowane', accessor: 'definition'},
+            ]}
+            data={[
+                {layer: '1. Cel kampanii', definition: 'Jedna końcowa konwersja i zakaz samodzielnej zmiany celu przez agenta.'},
+                {layer: '2. ICP i wykluczenia', definition: 'Fit, no-fit, suppression list, dozwolone źródła i wynik „brak dopasowania”.'},
+                {layer: '3. Odkrycie', definition: 'Karta dowodów oddzielająca fakt, wniosek i niepewność.'},
+                {layer: '4. Wiedza', definition: 'Wersjonowane produkty, przykłady, ceny, ograniczenia i zakazane obietnice.'},
+                {layer: '5. Kontakt', definition: 'Kanał, kolejność, timing i treść wynikające z prawa, sygnału i segmentu.'},
+                {layer: '6. Dialog i pamięć', definition: 'Klasyfikacja intencji, odpowiedzi z wiedzy, kontekst, limit czasu i liczba prób.'},
+                {layer: '7. Konwersja', definition: 'Próg gotowości oraz komplet historii, dowodów, obiekcji i następnego kroku.'},
+                {layer: '8. Nadzór', definition: 'Logi, wersje, próbki jakości, limity, opt-out, alerty i kill switch.'},
+            ]}
+        />
 
         <h2 className="toc">Granica odpowiedzialności</h2>
         <Table
@@ -85,10 +91,9 @@ const Content = () => (
 
         <h2 className="toc">GigaSell.AI jako przykład implementacji</h2>
         <Txt className="justify">
-            Materiały GigaSell.AI opisują system, który wyszukuje potencjalne firmy, wzbogaca wiedzę o kontach,
-            przygotowuje dopasowaną komunikację, prowadzi wieloetapowy follow-up, odpowiada z wiedzy o produkcie i
-            przekazuje kontakt po osiągnięciu ustalonego celu. Z perspektywy tej publikacji najciekawsze nie są nazwy
-            funkcji, lecz trzy decyzje architektoniczne.
+            GigaSell.AI łączy wyszukiwanie potencjalnych firm, wzbogacanie wiedzy o kontach, przygotowanie dopasowanej
+            komunikacji, wieloetapowy follow-up, odpowiedzi z wiedzy o produkcie i przekazanie kontaktu po osiągnięciu
+            ustalonego celu. Niezależnie od wybranej platformy zwróć uwagę na trzy decyzje architektoniczne.
         </Txt>
         <NumberedList items={[
             {title: 'Najpierw próbka i dopasowanie', description: <>Przed kampanią zespół może pokazać przykładowe konta i komunikację. Demo nie powinno wysyłać wiadomości; służy zatwierdzeniu kierunku.</>},
@@ -96,9 +101,9 @@ const Content = () => (
             {title: 'Relacja ma stan i przyszłość', description: <>Brak gotowości dziś nie musi oznaczać serii mechanicznych przypomnień. System przechowuje kontekst i może wrócić w określonym momencie lub po sygnale.</>},
         ]}/>
         <Sidenote>
-            Prezentacja GigaSell.AI zawiera również hasła sprzedażowe, prognozy, deklaracje bezpieczeństwa i wyniki bez
-            pełnej metodologii. Nie traktujemy ich tutaj jako dowodu skuteczności produktu. Aktualne funkcje, kanały,
-            integracje, warunki prawne i zabezpieczenia trzeba zweryfikować w konkretnym wdrożeniu oraz umowie.
+            Nie kupuj pełnej automatyzacji na podstawie slajdu z prognozą lub wynikiem bez metodologii. Aktualne funkcje,
+            kanały, integracje, warunki prawne i zabezpieczenia zweryfikuj w konkretnym wdrożeniu oraz umowie. Poproś o
+            pokazanie logów, uprawnień, procedury usuwania danych, scenariusza awarii i wyników porównywalnego pilotażu.
         </Sidenote>
 
         <h2 className="toc">Kiedy taki model nie pasuje</h2>
@@ -136,6 +141,7 @@ const Content = () => (
             {title: 'Kill switch', description: 'Jedna osoba może zatrzymać wysyłkę, kolejkę i kolejne akcje.'},
         ]}/>
 
+        <PB/>
         <h2 className="toc">Karta autonomicznej kampanii</h2>
         <AiPrompt
             qr={{id: 'automation-charter'}}
@@ -144,21 +150,17 @@ const Content = () => (
 - oferta: [OFERTA],
 - ICP: [ICP],
 - rynek i kanały: [RYNEK, KANAŁY],
-- końcowa konwersja: [KONWERSJA],
-- CRM i systemy: [SYSTEMY].
+- konwersja i systemy: [KONWERSJA, SYSTEMY].
 
-Najpierw wskaż brakujące informacje. Następnie opisz:
-1. kryteria fit, no-fit i listę wykluczeń,
-2. dozwolone źródła oraz pola danych z okresem retencji,
-3. stany procesu od odkrycia konta do hand-offu,
-4. co robi reguła, model AI, integracja i człowiek,
-5. bramki prawne i jakościowe przed każdą nieodwracalną akcją,
-6. bazę wiedzy, zakazane obietnice i procedurę „nie wiem”,
-7. limity wolumenu, liczby prób, retry, timeout i kill switch,
-8. KPI prowadzące, wynikowe, ekonomiczne i guardraile,
-9. czterostopniowy plan: obserwacja → sugestia → ograniczona egzekucja → zarządzanie wyjątkami.
+Najpierw wypisz braki i hipotezy. Następnie przygotuj:
+1. cel, baseline oraz kryteria fit, no-fit i wykluczenia,
+2. dozwolone źródła, pola danych i retencję,
+3. stany procesu, role reguł, AI, integracji i człowieka,
+4. bramki prawne i jakościowe, bazę wiedzy oraz procedurę „nie wiem”,
+5. limity, retry, timeout, kill switch, KPI i guardraile,
+6. plan: obserwacja → sugestia → ograniczona egzekucja → zarządzanie wyjątkami.
 
-Nie zakładaj, że cold outreach jest dozwolony. Nie wymyślaj danych, zgód ani funkcji narzędzi. Każdą hipotezę oznacz i przypisz osobę odpowiedzialną za jej weryfikację.`}
+Dla każdej nieodwracalnej akcji podaj właściciela i wymagany dowód. Nie zakładaj, że cold outreach jest dozwolony. Nie wymyślaj danych, zgód ani funkcji narzędzi.`}
         />
         <Txt className="justify">
             Najlepszy test pełnej automatyzacji nie brzmi „ile osób zastąpi?”, lecz: czy system szybciej rozpoznaje

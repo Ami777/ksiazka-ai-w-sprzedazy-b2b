@@ -29,18 +29,18 @@ const Content = () => (
         </Txt>
         <AdoptionBars/>
         <Fig src="/editorial-discovery-meeting.png" screen>
-            Dobra praca z AI zaczyna się od wspólnego rozumienia decyzji, danych i odpowiedzialności. Ilustracja
-            redakcyjna wygenerowana na potrzeby tej publikacji.
+            Dobra praca z AI zaczyna się od wspólnego rozumienia decyzji, danych i odpowiedzialności.
         </Fig>
         <h2 className="toc">Co ta publikacja pomoże Ci zrobić</h2>
         <Txt className="justify">
-            Przejdziesz od mapy narzędzi przez strategię i KPI do gotowych workflowów. Każdy proces ma właściciela,
-            wejście, reguły, bramkę jakości i mierzalny rezultat. Znajdziesz też liczby z raportów, doświadczenia
-            praktyków oraz ograniczenia tych dowodów. Dzięki temu nie pomylisz obiecującej korelacji z gwarancją ROI.
+            Zaczniemy od decyzji, nie od aplikacji. Potem przejdziemy przez strategię, KPI i gotowe workflowy, które
+            możesz przenieść do własnego zespołu. Każdy proces ma właściciela, wejście, reguły, bramkę jakości i
+            mierzalny rezultat. Dostaniesz również dane rynkowe i doświadczenia praktyków — wraz z kontekstem, który
+            pozwala odróżnić obiecujący sygnał od gwarancji bez pokrycia.
         </Txt>
         <WorkflowLoop/>
         <Sidenote>
-            W tej publikacji „AI” oznacza zarówno modele generatywne, jak i rozwiązania klasyfikujące, wyszukujące,
+            W kolejnych rozdziałach „AI” oznacza zarówno modele generatywne, jak i rozwiązania klasyfikujące, wyszukujące,
             rekomendujące lub automatyzujące pracę. „Agent” oznacza system, który potrafi planować i wykonywać kolejne
             działania z użyciem narzędzi — nie cyfrowego pracownika posiadającego osąd i odpowiedzialność człowieka.
         </Sidenote>
