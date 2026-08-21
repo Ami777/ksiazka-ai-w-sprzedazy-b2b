@@ -8,7 +8,7 @@ import {Sidenote} from "@/book-elements/elements/Sidenote/Sidenote.tsx";
 import {CheckList} from "@/book-elements/elements/CheckList/CheckList.tsx";
 import {Fig} from "@/book-elements/elements/Img/Fig.tsx";
 import {PB} from "@/book-elements/elements/PB/PB.tsx";
-import {ProcessOverview} from "./parts/BookVisuals.tsx";
+import {FlowDiagram, ProcessOverview} from "./parts/BookVisuals.tsx";
 
 const WorkflowCard = ({goal, owner, input, gate, kpi, stop}: {
     goal: string,
@@ -65,6 +65,16 @@ const Content = () => (
             albo wysyłają podobne wiadomości do firm znajdujących się w zupełnie różnych sytuacjach. Wynikiem nie jest
             gotowa wysyłka. Jest nim krótki szkic z podanym źródłem, który handlowiec może szybko ocenić.
         </Txt>
+        <FlowDiagram
+            steps={[
+                {actor: 'Człowiek', title: 'Wybiera konto i sygnał', description: 'Określa firmę oraz zdarzenie warte kontaktu.'},
+                {actor: 'Automat', title: 'Zbiera źródła', description: 'Pobiera dozwolone informacje publiczne.'},
+                {actor: 'AI', title: 'Oddziela fakt od hipotezy', description: 'Wskazuje dowód, brak danych i możliwy kontekst.'},
+                {actor: 'AI', title: 'Tworzy krótki szkic', description: 'Pisze wiadomość z powodem kontaktu.'},
+                {actor: 'Człowiek', title: 'Sprawdza i decyduje', description: 'Poprawia, odrzuca albo wysyła wiadomość.'},
+            ]}
+            caption="Wynikiem procesu jest sprawdzalny szkic, nie automatyczna wysyłka."
+        />
         <WorkflowCard
             goal="Przygotować trafną hipotezę kontaktu dla wybranego konta bez masowej pseudo-personalizacji."
             owner="Handlowiec odpowiedzialny za pozyskanie klienta lub za dane konto."
@@ -108,6 +118,16 @@ Nie używaj komplementów, danych prywatnych, presji, udawanej znajomości ani t
             AI pomaga wyciągnąć z rozmowy fakty i braki. Handlowiec sprawdza zapis, klient uzupełnia kontekst, a dopiero
             później zespół przygotowuje pokaz odpowiadający potwierdzonym potrzebom.
         </Txt>
+        <FlowDiagram
+            steps={[
+                {actor: 'Klient', title: 'Opisuje sytuację', description: 'Rozmowa dostarcza faktów, celów i ograniczeń.'},
+                {actor: 'AI', title: 'Porządkuje zapis', description: 'Wydobywa fakty, braki oraz cytaty z czasem.'},
+                {actor: 'Człowiek', title: 'Ocena dopasowania', description: 'Zespół decyduje, czy może dostarczyć wartość.'},
+                {actor: 'System', title: 'Tworzy pakiet', description: 'Przygotowuje raport i wstępny kwestionariusz.'},
+                {actor: 'Klient', title: 'Potwierdza przed pokazem', description: 'Koryguje kontekst, na którym opiera się demo.'},
+            ]}
+            caption="Bramka dopasowania zatrzymuje kosztowny pokaz, gdy rozwiązanie nie odpowiada potrzebie."
+        />
         <Fig src="/editorial-workflow-workshop.png" screen>
             Cały zespół powinien widzieć wejście, decyzje, bramki i wyjątki procesu.
         </Fig>
@@ -166,6 +186,16 @@ Nie twórz budżetu, terminów, zgód ani danych klienta, których nie ma w rozm
             źródła: podsumowanie rozmowy, propozycje zmian w CRM i wiadomość dla klienta. Człowiek nadal zatwierdza
             zobowiązania, daty i osoby odpowiedzialne.
         </Txt>
+        <FlowDiagram
+            steps={[
+                {actor: 'Klient', title: 'Prowadzi rozmowę', description: 'Ustalenia powstają podczas spotkania.'},
+                {actor: 'AI', title: 'Układa strukturę', description: 'Przypisuje fakty do tematów i zachowuje dowody.'},
+                {actor: 'System', title: 'Porównuje z CRM', description: 'Pokazuje propozycje zmian i rozbieżności.'},
+                {actor: 'AI', title: 'Tworzy dwa szkice', description: 'Przygotowuje wpis do CRM i wiadomość po spotkaniu.'},
+                {actor: 'Człowiek', title: 'Zatwierdza zapis', description: 'Sprawdza terminy, osoby i zobowiązania.'},
+            ]}
+            caption="Jedno źródło zasila CRM i wiadomość, ale nic nie jest zapisywane bez zatwierdzenia handlowca."
+        />
         <WorkflowCard
             goal="Skrócić pracę administracyjną po rozmowie bez utraty ustaleń i odpowiedzialności."
             owner="Handlowiec prowadzący rozmowę."
@@ -209,6 +239,16 @@ Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie
             wiedzy. Nie powinna samodzielnie odpowiadać na reklamację, wypowiedzenie ani nietypowe zobowiązanie. Takie
             wiadomości trafiają do właściwego pracownika.
         </Txt>
+        <FlowDiagram
+            steps={[
+                {actor: 'Klient', title: 'Przesyła wiadomość', description: 'Pytanie trafia do skrzynki zespołu.'},
+                {actor: 'AI', title: 'Rozpoznaje temat i ryzyko', description: 'Oddziela prostą sprawę od wyjątku.'},
+                {actor: 'System', title: 'Pobiera wiedzę', description: 'Wybiera zatwierdzony fragment dokumentacji.'},
+                {actor: 'AI', title: 'Tworzy szkic ze źródłem', description: 'Pisze odpowiedź albo uzasadnia eskalację.'},
+                {actor: 'Człowiek', title: 'Zatwierdza lub przekazuje', description: 'Podejmuje ostateczną decyzję o odpowiedzi.'},
+            ]}
+            caption="Reklamacje, wypowiedzenia i nietypowe zobowiązania omijają automatyczną ścieżkę."
+        />
         <WorkflowCard
             goal="Przyspieszyć powtarzalną komunikację bez automatycznego wysyłania błędnych odpowiedzi."
             owner="Lider obsługi klienta lub właściciel procesu posprzedażowego."
@@ -238,6 +278,16 @@ Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie
             oceny człowiekowi. System ma pomóc menedżerowi znaleźć rozmowy warte odsłuchu i oprzeć rozmowę rozwojową na
             konkretnym zachowaniu oraz cytacie.
         </Txt>
+        <FlowDiagram
+            steps={[
+                {actor: 'System', title: 'Wybiera rozmowy', description: 'Buduje próbę do regularnego przeglądu.'},
+                {actor: 'AI', title: 'Tworzy transkrypt', description: 'Łączy fragmenty rozmowy z czasem nagrania.'},
+                {actor: 'AI', title: 'Sprawdza kryteria', description: 'Wskazuje zachowania, cytaty i braki.'},
+                {actor: 'Człowiek', title: 'Weryfikuje fragmenty', description: 'Menedżer kalibruje ocenę na nagraniu.'},
+                {actor: 'Człowiek', title: 'Ustala rozwój', description: 'Wybiera konkretne zachowanie do przećwiczenia.'},
+            ]}
+            caption="System pomaga znaleźć materiał do coachingu; nie wystawia samodzielnie oceny pracownikowi."
+        />
         <WorkflowCard
             goal="Objąć większą próbę rozmów spójnym audytem i skierować rozwój na konkretne zachowania."
             owner="Menedżer sprzedaży lub osoba odpowiedzialna za rozwój zespołu."
@@ -274,6 +324,16 @@ Nie wyprowadzaj budżetu, terminu, roli decyzyjnej ani zgody z tonu rozmowy. Nie
             odpowiedź. AI przyspiesza zbieranie źródeł. Lokalny ekspert sprawdza język, zwyczaje zakupowe, prawo i to,
             czy firma rzeczywiście potrafi obsłużyć klienta.
         </Txt>
+        <FlowDiagram
+            steps={[
+                {actor: 'Człowiek', title: 'Ustala ograniczenia', description: 'Określa marżę, obsługę, prawo i koszt próby.'},
+                {actor: 'AI', title: 'Zadaje brakujące pytania', description: 'Najpierw ujawnia luki w danych wejściowych.'},
+                {actor: 'AI', title: 'Bada rynek i źródła', description: 'Oddziela dane, deklaracje i przypuszczenia.'},
+                {actor: 'Człowiek', title: 'Sprawdza lokalnie', description: 'Ekspert ocenia język, zwyczaje i realność obsługi.'},
+                {actor: 'Człowiek', title: 'Uruchamia małą próbę', description: 'Testuje jedną grupę, hipotezę i kanał.'},
+            ]}
+            caption="Badanie prowadzi do ograniczonej próby, nie do pełnego wejścia na rynek w ciemno."
+        />
         <WorkflowCard
             goal="Wybrać rynek i dostosować propozycję wartości przed kosztowną ekspansją."
             owner="Lider ekspansji wspólnie ze sprzedażą i lokalnym ekspertem."
@@ -315,6 +375,16 @@ Po odpowiedziach przygotuj trzy scenariusze: wejść, wykonać małą próbę, n
             budowy docelowego materiału. Najpierw ustalasz jedną tezę, oczekiwany następny krok i zasady wizualne.
             Dopiero sygnał z rynku uzasadnia większą inwestycję.
         </Txt>
+        <FlowDiagram
+            steps={[
+                {actor: 'Człowiek', title: 'Ustala tezę', description: 'Wybiera odbiorcę, problem i następny krok.'},
+                {actor: 'Człowiek', title: 'Opisuje zasady marki', description: 'Przekazuje styl, dowody, przykłady i zakazy.'},
+                {actor: 'AI', title: 'Tworzy warianty', description: 'Przygotowuje materiały z jedną kontrolowaną zmianą.'},
+                {actor: 'Człowiek', title: 'Sprawdza i publikuje', description: 'Kontroluje prawa, liczby, obietnice i czytelność.'},
+                {actor: 'System', title: 'Mierzy małą próbę', description: 'Pomaga zdecydować: rozwinąć, poprawić czy zatrzymać.'},
+            ]}
+            caption="Najpierw sprawdzasz przekaz; dopiero potwierdzony sygnał uzasadnia budowę docelowego materiału."
+        />
         <WorkflowCard
             goal="Szybko przygotować spójny materiał sprzedażowy lub prostą stronę i sprawdzić przypuszczenie bez budowania docelowego systemu."
             owner="Marketing lub osoba wspierająca sprzedaż wspólnie z właścicielem marki."

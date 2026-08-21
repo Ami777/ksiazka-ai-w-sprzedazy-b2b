@@ -4,6 +4,53 @@ export const SourceCaption = ({children}: {children: ReactNode}) => (
     <figcaption className="mt-2 text-xs text-gray-500 hyphens-none!">{children}</figcaption>
 )
 
+type FlowActor = 'Człowiek' | 'AI' | 'Automat' | 'Klient' | 'System';
+
+type FlowStep = {
+    actor: FlowActor,
+    title: string,
+    description: string,
+};
+
+const actorStyles: Record<FlowActor, {background: string, color: string}> = {
+    Człowiek: {background: '#fff1e8', color: '#9a3412'},
+    AI: {background: '#ede9fe', color: '#5b21b6'},
+    Automat: {background: '#e0f2fe', color: '#075985'},
+    Klient: {background: '#ecfdf5', color: '#047857'},
+    System: {background: '#f1f5f9', color: '#334155'},
+};
+
+export const FlowDiagram = ({steps, caption}: {steps: FlowStep[], caption: ReactNode}) => (
+    <figure className="my-6 break-inside-avoid-page">
+        <div
+            className="grid gap-2 rounded-xl border border-slate-200 bg-slate-50 p-4"
+            style={{gridTemplateColumns: `repeat(${steps.length}, minmax(0, 1fr))`}}
+        >
+            {steps.map((step, index) => (
+                <div key={`${step.actor}-${step.title}`} className="relative min-h-32 rounded-lg border border-slate-200 bg-white p-3 shadow-sm">
+                    <div className="mb-2 flex items-center justify-between gap-2">
+                        <span
+                            className="rounded-full px-2 py-1 text-[0.65rem] font-bold uppercase tracking-wide"
+                            style={actorStyles[step.actor]}
+                        >
+                            {step.actor}
+                        </span>
+                        <span className="text-sm font-bold text-slate-400">{index + 1}</span>
+                    </div>
+                    <h3 className="mt-0 mb-1 text-sm leading-tight">{step.title}</h3>
+                    <p className="mb-0 text-left text-xs leading-snug">{step.description}</p>
+                    {index < steps.length - 1 && (
+                        <span className="absolute -right-3 top-1/2 z-10 flex h-5 w-5 items-center justify-center rounded-full bg-slate-800 text-xs text-white">
+                            →
+                        </span>
+                    )}
+                </div>
+            ))}
+        </div>
+        <SourceCaption>{caption}</SourceCaption>
+    </figure>
+)
+
 export const AdoptionBars = () => {
     const rows = [
         {label: 'Używa AI co najmniej raz w tygodniu', value: 88, color: '#123c69'},
@@ -30,6 +77,31 @@ export const AdoptionBars = () => {
         </figure>
     )
 }
+
+export const SalesTimeSplit = () => (
+    <figure className="my-8 break-inside-avoid-page">
+        <div className="rounded-xl border border-amber-200 bg-amber-50 p-6">
+            <h3 className="mt-0 mb-5 text-xl">Sprzedaż zajmuje 28% tygodnia</h3>
+            <div className="flex h-20 overflow-hidden rounded-xl border border-amber-200 bg-white text-center text-sm font-bold">
+                <div className="flex flex-col items-center justify-center bg-slate-900 px-3 text-white" style={{width: '28%'}}>
+                    <span className="text-2xl text-amber-300">28%</span>
+                    <span>sprzedaż</span>
+                </div>
+                <div className="flex flex-1 flex-col items-center justify-center px-3 text-slate-700">
+                    <span className="text-2xl">72%</span>
+                    <span>pozostałe zadania</span>
+                </div>
+            </div>
+            <p className="mt-4 mb-0 text-left text-sm">
+                Pozostałe 72% nie jest jednym zadaniem ani gotową pulą do automatyzacji. Najpierw trzeba zmierzyć,
+                które czynności zabierają czas i jaki mają wpływ na wynik sprzedaży.
+            </p>
+        </div>
+        <SourceCaption>
+            Źródło: Salesforce, „State of Sales”, 5. edycja, 2023. Dane deklaratywne; wynik nie oznacza, że pozostałe zadania są zbędne.
+        </SourceCaption>
+    </figure>
+)
 
 export const WorkflowLoop = () => {
     const steps = [
